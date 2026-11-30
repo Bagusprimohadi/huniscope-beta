@@ -1,0 +1,747 @@
+/* ==========================================================================
+   HUNISCOPE AI — ISOLATED DEVELOPER PARTNERSHIP & PROPERTY DOCS STYLES
+   Theme: Hijau Emerald & Navy Dongker (Gradasi Cerah - Gelap)
+   ========================================================================== */
+
+.hs-ks-main {
+  padding-bottom: 56px;
+}
+
+.hs-container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.hs-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.hs-eyebrow {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  color: var(--hs-emerald-dark);
+  background: var(--hs-emerald-soft);
+  padding: 4px 11px;
+  border-radius: 99px;
+  margin-bottom: 8px;
+}
+
+.hs-section-head h2 {
+  font-size: 1.54rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  letter-spacing: -0.3px;
+  margin-bottom: 5px;
+}
+
+.hs-section-head p {
+  font-size: 0.89rem;
+  color: var(--hs-muted);
+  max-width: 680px;
+}
+
+/* ==========================================================================
+   1. HERO BANNER
+   ========================================================================== */
+.hs-ks-hero {
+  background: linear-gradient(128deg, #040f22 0%, #0b2852 55%, #065f46 100%);
+  color: #ffffff;
+  padding: 42px 0 48px;
+  border-bottom: 3px solid var(--hs-emerald);
+}
+
+.hs-ks-hero-grid {
+  display: grid;
+  grid-template-columns: 1.32fr 0.98fr;
+  align-items: center;
+  gap: 30px;
+}
+
+.hs-legal-pill {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(5, 16, 33, 0.58);
+  border: 1px solid rgba(110, 231, 183, 0.45);
+  color: #6ee7b7;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  padding: 6px 13px;
+  border-radius: 99px;
+  margin-bottom: 16px;
+}
+
+.hs-ks-hero-text h1 {
+  font-size: 1.98rem;
+  font-weight: 800;
+  line-height: 1.24;
+  letter-spacing: -0.4px;
+  margin-bottom: 14px;
+}
+
+.hs-ks-hero-text p {
+  font-size: 0.94rem;
+  color: #d1fae5;
+  line-height: 1.65;
+  margin-bottom: 24px;
+  max-width: 650px;
+}
+
+.hs-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  flex-wrap: wrap;
+}
+
+.hs-btn-emerald {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: linear-gradient(135deg, #34d399 0%, #059669 100%);
+  color: #04151f;
+  font-size: 0.86rem;
+  font-weight: 800;
+  padding: 11px 18px;
+  border-radius: 10px;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(5, 150, 105, 0.32);
+  transition: transform 0.15s ease;
+}
+
+.hs-btn-emerald:hover {
+  transform: translateY(-2px);
+}
+
+.hs-btn-outline-light {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  font-size: 0.86rem;
+  font-weight: 700;
+  padding: 10px 16px;
+  border-radius: 10px;
+  text-decoration: none;
+  border: 1.5px solid rgba(110, 231, 183, 0.48);
+}
+
+.hs-btn-outline-light:hover {
+  background: rgba(16, 185, 129, 0.24);
+}
+
+.hs-btn-ghost-light {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: transparent;
+  color: #cbd5e1;
+  font-family: inherit;
+  font-size: 0.83rem;
+  font-weight: 700;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  cursor: pointer;
+}
+
+.hs-btn-ghost-light:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.hs-ks-hero-card {
+  background: rgba(5, 16, 33, 0.58);
+  border: 1px solid rgba(110, 231, 183, 0.35);
+  border-radius: 18px;
+  padding: 24px;
+  backdrop-filter: blur(8px);
+}
+
+.hs-card-eyebrow {
+  display: inline-block;
+  font-size: 0.69rem;
+  font-weight: 800;
+  background: #10b981;
+  color: #04151f;
+  padding: 3px 9px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.hs-ks-hero-card h3 {
+  font-size: 1.14rem;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.hs-step-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.hs-step-list li strong {
+  display: block;
+  font-size: 0.85rem;
+  color: #6ee7b7;
+  margin-bottom: 2px;
+}
+
+.hs-step-list li span {
+  display: block;
+  font-size: 0.79rem;
+  color: #cbd5e1;
+  line-height: 1.45;
+}
+
+/* ==========================================================================
+   2. 6 PASAL KETENTUAN UMUM
+   ========================================================================== */
+.hs-clauses-section {
+  padding-top: 42px;
+  margin-bottom: 52px;
+}
+
+.hs-clauses-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.hs-clause-card {
+  background: var(--hs-surface);
+  border: 1px solid var(--hs-border);
+  border-top: 4px solid var(--hs-navy-mid);
+  border-radius: 16px;
+  padding: 22px 20px;
+  box-shadow: var(--hs-shadow-sm);
+}
+
+.hs-clause-card.featured {
+  border-top-color: var(--hs-emerald);
+  background: linear-gradient(180deg, #ecfdf5 0%, #ffffff 34%);
+}
+
+.hs-clause-num {
+  display: inline-block;
+  font-size: 0.69rem;
+  font-weight: 800;
+  background: #eff6ff;
+  color: #1e40af;
+  padding: 3px 9px;
+  border-radius: 6px;
+  margin-bottom: 9px;
+}
+
+.hs-clause-num.emerald {
+  background: #065f46;
+  color: #6ee7b7;
+}
+
+.hs-clause-card h3 {
+  font-size: 1.04rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  margin-bottom: 8px;
+}
+
+.hs-clause-card p {
+  font-size: 0.84rem;
+  color: var(--hs-text);
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   3. TABEL SEMUA DOKUMEN PERSYARATAN PROPERTI
+   ========================================================================== */
+.hs-docs-section {
+  margin-bottom: 52px;
+}
+
+.hs-doc-tabs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hs-doc-tab {
+  background: var(--hs-surface);
+  border: 1.5px solid var(--hs-border);
+  color: var(--hs-navy-dark);
+  font-family: inherit;
+  font-size: 0.79rem;
+  font-weight: 700;
+  padding: 8px 13px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.hs-doc-tab:hover {
+  border-color: var(--hs-emerald);
+}
+
+.hs-doc-tab.active {
+  background: linear-gradient(135deg, #0a1f3d 0%, #059669 100%);
+  color: #ffffff;
+  border-color: #059669;
+}
+
+.hs-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  background: var(--hs-surface);
+  border: 1px solid var(--hs-border);
+  border-radius: 16px;
+  box-shadow: var(--hs-shadow-sm);
+}
+
+.hs-docs-table,
+.hs-pkg-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.84rem;
+}
+
+.hs-docs-table thead,
+.hs-pkg-table thead {
+  background: linear-gradient(90deg, #071933 0%, #0b2c52 65%, #065f46 100%);
+  color: #ffffff;
+}
+
+.hs-docs-table th,
+.hs-pkg-table th {
+  text-align: left;
+  padding: 13px 15px;
+  font-size: 0.79rem;
+  font-weight: 700;
+}
+
+.hs-docs-table td,
+.hs-pkg-table td {
+  padding: 13px 15px;
+  border-bottom: 1px solid #eef2f6;
+  color: var(--hs-text);
+  line-height: 1.5;
+  vertical-align: top;
+}
+
+.hs-docs-table tbody tr:nth-child(even),
+.hs-pkg-table tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.hs-docs-table tbody tr:last-child td,
+.hs-pkg-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.hs-doc-cat-pill {
+  display: inline-block;
+  font-size: 0.71rem;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 99px;
+  background: #eff6ff;
+  color: #1e40af;
+}
+
+.hs-doc-cat-pill.emerald {
+  background: #ecfdf5;
+  color: #065f46;
+}
+
+.hs-req-badge {
+  display: inline-block;
+  font-size: 0.71rem;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 6px;
+}
+
+.hs-req-badge.wajib {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.hs-req-badge.kondisional {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+/* ==========================================================================
+   4. RINGKASAN PAKET KERJA SAMA
+   ========================================================================== */
+.hs-packages-summary-section {
+  margin-bottom: 52px;
+}
+
+.hs-link-layanan {
+  background: #0a1f3d;
+  color: #6ee7b7;
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 9px 14px;
+  border-radius: 10px;
+  white-space: nowrap;
+}
+
+.hs-link-layanan:hover {
+  background: #102d56;
+}
+
+.hs-price-strike {
+  text-decoration: line-through;
+  color: var(--hs-muted);
+  font-size: 0.78rem;
+}
+
+.hs-promo-badge {
+  display: inline-block;
+  margin-top: 3px;
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fde68a;
+  font-size: 0.71rem;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 6px;
+}
+
+/* ==========================================================================
+   5. FORMULIR PENGAJUAN & CHECKLIST DOKUMEN INTERAKTIF
+   ========================================================================== */
+.hs-form-section {
+  background: linear-gradient(180deg, #eef3f8 0%, #e4ecea 100%);
+  border-top: 1px solid var(--hs-border);
+  padding: 48px 0;
+}
+
+.hs-form-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.hs-form-card,
+.hs-side-card {
+  background: var(--hs-surface);
+  border: 1px solid var(--hs-border);
+  border-radius: 18px;
+  padding: 26px;
+  box-shadow: var(--hs-shadow-md);
+}
+
+.hs-form-card {
+  border-top: 4px solid var(--hs-emerald);
+}
+
+.hs-form-head h2 {
+  font-size: 1.42rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  margin-bottom: 5px;
+}
+
+.hs-form-head p {
+  font-size: 0.86rem;
+  color: var(--hs-muted);
+  margin-bottom: 20px;
+}
+
+.hs-ks-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.hs-field-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.hs-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hs-field-group label {
+  font-size: 0.77rem;
+  font-weight: 700;
+  color: var(--hs-navy-dark);
+}
+
+.hs-input {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--hs-text);
+  background: #f8fafc;
+  border: 1.5px solid var(--hs-border);
+  border-radius: 10px;
+}
+
+.hs-input:focus {
+  outline: none;
+  background: #ffffff;
+  border-color: var(--hs-emerald);
+}
+
+/* Checklist Dokumen Dinamis */
+.hs-checklist-box {
+  background: #f8fafc;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 16px 18px;
+}
+
+.hs-checklist-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-bottom: 11px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.hs-checklist-head strong {
+  display: block;
+  font-size: 0.88rem;
+  color: var(--hs-navy-dark);
+}
+
+.hs-checklist-head small {
+  font-size: 0.76rem;
+  color: var(--hs-muted);
+}
+
+.hs-doc-progress-pill {
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 4px 11px;
+  border-radius: 99px;
+}
+
+.hs-checklist-items {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+}
+
+.hs-doc-check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 9px 11px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.hs-doc-check-item:hover {
+  border-color: var(--hs-emerald);
+}
+
+.hs-doc-check-item.checked {
+  background: #f0fdf4;
+  border-color: #86efac;
+}
+
+.hs-doc-check-item input[type="checkbox"] {
+  margin-top: 3px;
+  accent-color: #059669;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.hs-doc-check-item span {
+  font-size: 0.79rem;
+  font-weight: 600;
+  color: var(--hs-navy-dark);
+  line-height: 1.4;
+}
+
+.hs-doc-check-item em {
+  display: block;
+  font-style: normal;
+  font-size: 0.7rem;
+  color: var(--hs-muted);
+  margin-top: 2px;
+}
+
+.hs-agree-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.8rem;
+  color: var(--hs-text);
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.hs-agree-check input[type="checkbox"] {
+  margin-top: 3px;
+  accent-color: #059669;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.hs-btn-submit-ks {
+  margin-top: 4px;
+  width: 100%;
+  padding: 13px 16px;
+  background: linear-gradient(135deg, #10b981 0%, #046c4e 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 11px;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(5, 150, 105, 0.28);
+  transition: transform 0.15s ease;
+}
+
+.hs-btn-submit-ks:hover {
+  transform: translateY(-1px);
+}
+
+/* Kolom Kanan Panduan */
+.hs-form-side {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.hs-side-card {
+  border-top: 4px solid var(--hs-navy-dark);
+}
+
+.hs-side-card.navy {
+  background: linear-gradient(145deg, #071933 0%, #0b2c52 100%);
+  color: #ffffff;
+  border-top-color: var(--hs-emerald);
+}
+
+.hs-side-badge {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  background: #ecfdf5;
+  color: #065f46;
+  padding: 3px 9px;
+  border-radius: 6px;
+  margin-bottom: 9px;
+}
+
+.hs-side-badge.gold {
+  background: rgba(251, 191, 36, 0.2);
+  color: #fbbf24;
+}
+
+.hs-side-card h3 {
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  margin-bottom: 10px;
+}
+
+.hs-side-card.navy h3 {
+  color: #ffffff;
+}
+
+.hs-side-card ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.81rem;
+  color: var(--hs-text);
+  line-height: 1.55;
+}
+
+.hs-side-card.navy p {
+  font-size: 0.83rem;
+  color: #cbd5e1;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.hs-btn-side-kpr {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #34d399 0%, #059669 100%);
+  color: #04151f;
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: 800;
+  padding: 10px 14px;
+  border-radius: 9px;
+}
+
+/* ==========================================================================
+   RESPONSIVE & PRINT
+   ========================================================================== */
+@media (max-width: 1060px) {
+  .hs-clauses-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hs-ks-hero-grid,
+  .hs-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .hs-clauses-grid,
+  .hs-field-row-2,
+  .hs-checklist-items {
+    grid-template-columns: 1fr;
+  }
+
+  .hs-ks-hero-text h1 {
+    font-size: 1.54rem;
+  }
+}
+
+@media print {
+  #hs-global-header,
+  #hs-global-footer,
+  .hs-hero-actions,
+  .hs-doc-tabs,
+  .hs-form-section {
+    display: none !important;
+  }
+}
