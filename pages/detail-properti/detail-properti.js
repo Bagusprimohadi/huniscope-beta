@@ -324,3 +324,397 @@
     }
 
     // --- BLOK 2: PENJADWALAN SURVEI LOKASI ---
+    const surveyDateInput = document.getElementById("hs-survey-date");
+    const surveyTimeInput = document.getElementById("hs-survey-time");
+    const surveyNoteInput = document.getElementById("hs-survey-note");
+    const surveyForm = document.getElementById("hs-survey-form");
+
+    if (surveyDateInput) {
+      const tomorrow = new Date(Date.now() + 24 * 60 * 60 * 1000);
+      const isoDate = tomorrow.toISOString().split("T")[0];
+      surveyDateInput.min = new Date().toISOString().split("T")[0];
+      surveyDateInput.value = isoDate;
+    }
+
+    surveyForm?.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const tgl = surveyDateInput?.value || "-";
+      const jam = surveyTimeInput?.value || "10:00";
+      const catatan = surveyNoteInput?.value.trim() || "Tidak ada catatan tambahan";
+
+      const msgSurvey =
+        `Halo Tim Survei & Pemilik (${ownerName}), saya ${senderName} ingin menjadwalkan SURVEI LOKASI melalui HuniScope AI:\n` +
+        `• Properti: ${item.nama_properti} (${item.id})\n` +
+        `• Wilayah: Kec. ${item.lokasi?.kecamatan || "-"}, ${item.lokasi?.provinsi || "-"}\n` +
+        `• Tanggal Survei: ${tgl}\n` +
+        `• Jam Survei: ${jam} WIB/WITA\n` +
+        `• Catatan: ${catatan}\n` +
+        `Mohon konfirmasi jadwal dan titik temu lokasi.`;
+
+      window.open(buildAdminWaLink(msgSurvey), "_blank", "noopener,noreferrer");
+    });
+
+    // --- BLOK 3: SIMULASI KPR BANK BTN (KHUSUS PROPERTI DIJUAL) ---
+    const kprBlock = document.getElementById("hs-kpr-card-block");
+    const isForSale = String(item.tipe_komersil || "").toLowerCase() === "dijual";
+
+    if (!kprBlock || !isForSale) {
+      if (kprBlock) kprBlock.hidden = true;
+      return;
+    }
+
+    kprBlock.hidden = false;
+
+    const hargaInput = document.getElementById("hs-kpr-harga");
+    const dpPersenInput = document.getElementById("hs-kpr-dp-persen");
+    const dpNominalInput = document.getElementById("hs-kpr-dp-nominal");
+    const programSelect = document.getElementById("hs-kpr-program");
+    const tenorSelect = document.getElementById("hs-kpr-tenor");
+    const calcBtn = document.getElementById("hs-btn-calc-kpr");
+    const resultBox = document.getElementById("hs-kpr-result-box");
+
+    const basePrice = Number(item.harga) || 500000000;
+    if (hargaInput) hargaInput.value = basePrice;
+    if (dpNominalInput) dpNominalInput.value = Math.round(basePrice * 0.15);
+
+    // Sinkronisasi DP Persen <-> DP Nominal
+    dpPersenInput?.addEventListener("input", () => {
+      const h = Number(hargaInput?.value) || 0;
+      const pct = Math.min(90, Math.max(0, Number(dpPersenInput.value) || 0));
+      if (dpNominalInput) {
+        dpNominalInput.value = Math.round((h * pct) / 100);
+      }
+    });
+
+    dpNominalInput?.addEventListener("input", () => {
+      const h = Number(hargaInput?.value) || 1;
+      const nom = Math.max(0, Number(dpNominalInput.value) || 0);
+      if (dpPersenInput) {
+        dpPersenInput.value = ((nom / h) * 100).toFixed(1).replace(/\.0$/, "");
+      }
+    });
+
+    hargaInput?.addEventListener("input", () => {
+      const h = Number(hargaInput.value) || 0;
+      const pct = Number(dpPersenInput?.value) || 0;
+      if (dpNominalInput) {
+        dpNominalInput.value = Math.round((h * pct) / 100);
+      }
+    });
+
+    calcBtn?.addEventListener("click", () => {
+      const harga = Math.max(10000000, Number(hargaInput?.value) || basePrice);
+      const dpNominal = Math.min(harga * 0.9, Math.max(0, Number(dpNominalInput?.value) || 0));
+      const plafon = Math.max(0, harga - dpNominal);
+
+      const selectedOpt = programSelect?.options[programSelect.selectedIndex];
+      const programLabel = selectedOpt?.textContent || "KPR BTN Platinum";
+      const annualRate = Number(selectedOpt?.dataset.rate || 5.99);
+      const tenorYears = Number(tenorSelect?.value || 15);
+      const totalMonths = tenorYears * 12;
+
+      const monthlyRate = annualRate / 100 / 12;
+      let monthlyInstallment = 0;
+
+      if (plafon > 0 && monthlyRate > 0) {
+        const factor = Math.pow(1 + monthlyRate, totalMonths);
+        monthlyInstallment = (plafon * (monthlyRate * factor)) / (factor - 1);
+      } else if (plafon > 0) {
+        monthlyInstallment = plafon / totalMonths;
+      }
+
+      // Estimasi biaya akad, provisi, notaris, asuransi & pajak (±5% dari plafon)
+      const estBiayaAwal = Math.round(plafon * 0.05);
+      const estPembayaranPertama = Math.round(dpNominal + estBiayaAwal + monthlyInstallment);
+
+      const setKprTxt = (id, text) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = text;
+      };
+
+      setKprTxt("hs-kpr-monthly-val", `${formatRupiah(monthlyInstallment)} / bln`);
+      setKprTxt("hs-kpr-plafon-val", formatRupiah(plafon));
+      setKprTxt("hs-kpr-dp-display", formatRupiah(dpNominal));
+      setKprTxt("hs-kpr-biaya-awal-val", formatRupiah(estBiayaAwal));
+      setKprTxt("hs-kpr-first-pay-val", formatRupiah(estPembayaranPertama));
+
+      // Siapkan link WA ke 082268118842 (Admin HuniScope Mitra Lead Bank BTN)
+      const submitKprBtn = document.getElementById("hs-btn-submit-kpr");
+      if (submitKprBtn) {
+        const waKprMsg =
+          `Halo Admin HuniScope AI (Mitra Lead KPR Bank BTN), saya ${senderName} SETUJU PENGAJUAN KPR BANK BTN untuk aset berikut:\n` +
+          `• Properti: ${item.nama_properti} (ID: ${item.id})\n` +
+          `• Lokasi: Kec. ${item.lokasi?.kecamatan || "-"}, ${item.lokasi?.provinsi || "-"}\n` +
+          `• Harga Properti: ${formatRupiah(harga)}\n` +
+          `• Uang Muka (DP): ${formatRupiah(dpNominal)} (${dpPersenInput?.value || 15}%)\n` +
+          `• Plafon Kredit: ${formatRupiah(plafon)}\n` +
+          `• Program Pilihan: ${programLabel}\n` +
+          `• Tenor: ${tenorYears} Tahun\n` +
+          `• Estimasi Angsuran/Bln: ${formatRupiah(monthlyInstallment)}\n` +
+          `• Estimasi Pembayaran Pertama: ${formatRupiah(estPembayaranPertama)}\n` +
+          `Mohon dibantu proses verifikasi berkas KPR Bank BTN.`;
+
+        submitKprBtn.href = `https://wa.me/${BTN_LEAD_WA}?text=${encodeURIComponent(waKprMsg)}`;
+      }
+
+      if (resultBox) {
+        resultBox.hidden = false;
+      }
+    });
+  }
+
+  /* ========================================================================
+     5. INTERAKSI SOSIAL: STAR 5 BINTANG, LIKE/LOVE, COMMENT, SHARE & TERJUAL
+     ======================================================================== */
+  function initSocialAndReviews(item) {
+    const STORAGE_KEY = `huniscope_social_v1_${item.id}`;
+    const user = window.HuniAuth?.getUser ? window.HuniAuth.getUser() : null;
+    const isClosed = String(item.status || "").toLowerCase() === "closed";
+    const soldCount = item.terjual_tersewa_count ?? (isClosed ? 1 : Math.max(1, (item.id?.charCodeAt(item.id.length - 1) || 2) % 6));
+
+    const soldBadge = document.getElementById("hs-sold-rented-badge");
+    if (soldBadge) {
+      soldBadge.innerHTML = `🏆 <strong>${soldCount} Kali</strong> Terjual / Tersewa`;
+    }
+
+    const defaultState = {
+      liked: false,
+      likes: 14 + (item.id?.length || 3),
+      reviews: [
+        {
+          author: "Rizky Ramadhan (Pembeli Terverifikasi)",
+          rating: 5,
+          comment: `Data Huniscope Fingerprint sangat membantu! Kondisi drainase dan akses fasilitas umum di sekitar Kec. ${item.lokasi?.kecamatan || "ini"} sesuai dengan hasil analisis spasial.`,
+          date: "2 hari lalu"
+        },
+        {
+          author: "Nadia Putri",
+          rating: 5,
+          comment: "Harga penawarannya masuk akal setelah dibandingkan dengan kelas harga kecamatan di Price Analyzer.",
+          date: "1 minggu lalu"
+        }
+      ]
+    };
+
+    let state = defaultState;
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
+      if (saved && Array.isArray(saved.reviews)) {
+        state = saved;
+      }
+    } catch (e) {
+      state = defaultState;
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {
+        // Abaikan jika storage penuh
+      }
+    }
+
+    function renderSocialState() {
+      const likeBtn = document.getElementById("hs-btn-like");
+      const likeHeart = document.getElementById("hs-like-heart");
+      const likeCountEl = document.getElementById("hs-like-count");
+      const commentBtnCount = document.getElementById("hs-comment-count-btn");
+      const avgRatingEl = document.getElementById("hs-avg-rating-val");
+      const totalRevEl = document.getElementById("hs-total-reviews-count");
+      const listEl = document.getElementById("hs-review-list");
+
+      if (likeBtn) likeBtn.classList.toggle("liked", state.liked);
+      if (likeHeart) likeHeart.textContent = state.liked ? "❤️" : "🤍";
+      if (likeCountEl) likeCountEl.textContent = String(state.likes);
+      if (commentBtnCount) commentBtnCount.textContent = String(state.reviews.length);
+
+      const totalStars = state.reviews.reduce((acc, r) => acc + (Number(r.rating) || 5), 0);
+      const avg = state.reviews.length ? (totalStars / state.reviews.length).toFixed(1) : "5.0";
+      if (avgRatingEl) avgRatingEl.textContent = avg;
+      if (totalRevEl) totalRevEl.textContent = `(${state.reviews.length} Ulasan)`;
+
+      if (listEl) {
+        listEl.innerHTML = state.reviews
+          .map((rev) => {
+            const starsStr = "★".repeat(rev.rating) + "☆".repeat(Math.max(0, 5 - rev.rating));
+            return `
+              <div class="hs-review-item">
+                <div class="hs-review-item-head">
+                  <span class="hs-review-author">${escapeHtml(rev.author)}</span>
+                  <span class="hs-review-stars" aria-label="${rev.rating} dari 5 bintang">${starsStr}</span>
+                </div>
+                <p class="hs-review-comment">${escapeHtml(rev.comment)}</p>
+                <span class="hs-review-date">${escapeHtml(rev.date)}</span>
+              </div>
+            `;
+          })
+          .join("");
+      }
+    }
+
+    // Star Picker Handler
+    const starBtns = Array.from(document.querySelectorAll("#hs-star-picker .hs-star-btn"));
+    const starLabelEl = document.getElementById("hs-selected-star-label");
+    const starDescriptions = {
+      1: "1 / 5 Bintang (Kurang Memuaskan)",
+      2: "2 / 5 Bintang (Cukup)",
+      3: "3 / 5 Bintang (Baik)",
+      4: "4 / 5 Bintang (Sangat Baik)",
+      5: "5 / 5 Bintang (Sangat Memuaskan)"
+    };
+
+    starBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        selectedRating = Number(btn.dataset.star || 5);
+        starBtns.forEach((b) => {
+          b.classList.toggle("active", Number(b.dataset.star) <= selectedRating);
+        });
+        if (starLabelEl) {
+          starLabelEl.textContent = starDescriptions[selectedRating] || "5 / 5 Bintang";
+        }
+      });
+    });
+
+    // Like / Love Button
+    document.getElementById("hs-btn-like")?.addEventListener("click", () => {
+      state.liked = !state.liked;
+      state.likes += state.liked ? 1 : -1;
+      saveState();
+      renderSocialState();
+    });
+
+    // Focus Comment Button
+    document.getElementById("hs-btn-focus-comment")?.addEventListener("click", () => {
+      const textarea = document.getElementById("hs-review-text");
+      textarea?.scrollIntoView({ behavior: "smooth", block: "center" });
+      textarea?.focus();
+    });
+
+    // Share Button
+    document.getElementById("hs-btn-share")?.addEventListener("click", async () => {
+      const toastEl = document.getElementById("hs-share-toast");
+      try {
+        await navigator.clipboard.writeText(window.location.href);
+      } catch (e) {
+        // Fallback jika clipboard API dibatasi
+      }
+      if (toastEl) {
+        toastEl.hidden = false;
+        setTimeout(() => {
+          toastEl.hidden = true;
+        }, 3000);
+      }
+    });
+
+    // Submit Review Form
+    document.getElementById("hs-review-form")?.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const textarea = document.getElementById("hs-review-text");
+      const commentVal = textarea?.value.trim() || "";
+      if (!commentVal) return;
+
+      const authorName = user?.nama
+        ? `${user.nama} (${user.role === "pengembang" ? "Mitra" : "Pengguna"})`
+        : "Pengguna HuniScope AI";
+
+      state.reviews.unshift({
+        author: authorName,
+        rating: selectedRating,
+        comment: commentVal,
+        date: "Baru saja"
+      });
+
+      if (textarea) textarea.value = "";
+      saveState();
+      renderSocialState();
+    });
+
+    renderSocialState();
+  }
+
+  /* ========================================================================
+     6. PANEL BERGULIR OTOMATIS — RANDOM PROPERTI BERSTATUS TERSEDIA
+     ======================================================================== */
+  function initRandomAvailableMarquee(listings, currentId) {
+    const trackEl = document.getElementById("hs-marquee-track");
+    if (!trackEl) return;
+
+    let availablePool = listings.filter(
+      (it) => String(it.status || "").toLowerCase() === "tersedia" && it.id !== currentId
+    );
+
+    if (!availablePool.length) {
+      availablePool = listings.filter((it) => String(it.status || "").toLowerCase() === "tersedia");
+    }
+
+    // Acak urutan array (Fisher-Yates Shuffle)
+    for (let i = availablePool.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [availablePool[i], availablePool[j]] = [availablePool[j], availablePool[i]];
+    }
+
+    const selected = availablePool.slice(0, 10);
+    if (!selected.length) return;
+
+    const buildCard = (item) => {
+      const url = `./index.html?id=${encodeURIComponent(item.id)}`;
+      const fpScore = item.huniscope_fingerprint?.skor_livability_total ?? 8.5;
+      return `
+        <a href="${url}" class="hs-marquee-card">
+          <div class="hs-marquee-thumb">
+            <img
+              src="${escapeHtml(item.gambar)}"
+              alt="${escapeHtml(item.nama_properti)}"
+              loading="lazy"
+              onerror="this.onerror=null; this.src='${escapeHtml(item.fallback_gambar || "")}';"
+            />
+            <span class="hs-marquee-fp">🛰️ ${fpScore}/10</span>
+          </div>
+          <div class="hs-marquee-body">
+            <div class="hs-marquee-price">${escapeHtml(item.harga_label || formatRupiahRingkas(item.harga))}</div>
+            <div class="hs-marquee-title">${escapeHtml(item.nama_properti)}</div>
+            <div class="hs-marquee-loc">📍 Kec. ${escapeHtml(item.lokasi?.kecamatan || "-")}, ${escapeHtml(item.lokasi?.provinsi || "-")}</div>
+          </div>
+        </a>
+      `;
+    };
+
+    const cardsHtml = selected.map(buildCard).join("");
+    // Gandakan konten untuk animasi marquee seamless tanpa putus
+    trackEl.innerHTML = cardsHtml + cardsHtml;
+  }
+
+  /* ========================================================================
+     7. BOOTSTRAP HALAMAN DETAIL PROPERTI
+     ======================================================================== */
+  async function bootstrapDetailPage() {
+    const params = new URLSearchParams(window.location.search);
+    const targetId = params.get("id")?.trim();
+
+    try {
+      const res = await fetch(LISTINGS_URL);
+      if (res.ok) {
+        const json = await res.json();
+        allListings = Array.isArray(json) ? json : json.listings || [];
+      }
+    } catch (err) {
+      console.error("Gagal memuat listings.json pada Detail Properti:", err);
+      allListings = [];
+    }
+
+    if (!allListings.length) return;
+
+    currentAsset =
+      allListings.find((item) => String(item.id).toLowerCase() === String(targetId || "").toLowerCase()) ||
+      allListings[0];
+
+    renderHeroAndHeader(currentAsset);
+    renderFeatureTables(currentAsset);
+    initH3WebGisMap(currentAsset);
+    initRightActionPanels(currentAsset);
+    initSocialAndReviews(currentAsset);
+    initRandomAvailableMarquee(allListings, currentAsset.id);
+  }
+
+  bootstrapDetailPage();
+})();
