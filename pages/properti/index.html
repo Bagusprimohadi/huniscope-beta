@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katalog Properti &amp; Lahan Terverifikasi — HuniScope AI (huniscope.id)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../shared/css/shared-layout.css" />
+  <link rel="stylesheet" href="./properti.css" />
+</head>
+<body>
+
+  <!-- GLOBAL HEADER -->
+  <div id="hs-global-header"></div>
+
+  <main class="hs-properti-main">
+    <!-- HEADER RINGKAS HALAMAN KATALOG -->
+    <section class="hs-catalog-topbar">
+      <div class="hs-container">
+        <div class="hs-topbar-inner">
+          <div>
+            <nav class="hs-breadcrumb" aria-label="Breadcrumb">
+              <a href="../../pages/beranda/index.html">Beranda</a>
+              <span>/</span>
+              <strong>Katalog Properti</strong>
+            </nav>
+            <h1>Marketplace Properti &amp; Lahan Berbasis Sains Spasial</h1>
+            <p>
+              Filter aset berdasarkan kecamatan, kelas harga pasar, serta skor kelayakan lingkungan <strong>Huniscope Fingerprint</strong>.
+            </p>
+          </div>
+          <div class="hs-topbar-badge-box">
+            <span>🛰️ 11 Modul Spasial Aktif</span>
+            <small>Privasi Lokasi: 1 Sel Heksagon H3</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAYOUT UTAMA 2 KOLOM: FILTER KIRI & LISTING KANAN (ALA TOKOPEDIA) -->
+    <section class="hs-marketplace-layout">
+      <div class="hs-container">
+        <!-- Tombol Toggle Filter khusus Mobile/Tablet -->
+        <div class="hs-mobile-filter-bar">
+          <button type="button" id="hs-mobile-filter-toggle" class="hs-btn-mobile-filter">
+            🎛️ Filter &amp; Kontrol Pencarian
+          </button>
+          <span id="hs-mobile-result-count" class="hs-mobile-count">Memuat aset...</span>
+        </div>
+
+        <div class="hs-marketplace-grid">
+          <!-- ==============================================================
+               PANEL KIRI: FULL KONTROL FILTER (ALA TOKOPEDIA)
+               ============================================================== -->
+          <aside class="hs-filter-sidebar" id="hs-filter-sidebar" aria-label="Panel Kontrol Filter Properti">
+            <div class="hs-sidebar-header">
+              <h2>🎛️ Filter Properti</h2>
+              <button type="button" id="hs-reset-filters-btn" class="hs-btn-reset">Reset Semua</button>
+            </div>
+
+            <div class="hs-sidebar-body">
+              <!-- 1. Kata Kunci -->
+              <div class="hs-filter-block">
+                <label for="hs-filter-q" class="hs-filter-title">Cari Nama / Lokasi / ID</label>
+                <input
+                  type="text"
+                  id="hs-filter-q"
+                  class="hs-filter-input"
+                  placeholder="Contoh: Tamalanrea, MRT, UI..."
+                />
+              </div>
+
+              <!-- 2. Tipe Transaksi -->
+              <div class="hs-filter-block">
+                <span class="hs-filter-title">Tipe Transaksi</span>
+                <div class="hs-pill-radio-group" id="hs-filter-transaksi">
+                  <button type="button" class="hs-chip-btn active" data-val="all">Semua</button>
+                  <button type="button" class="hs-chip-btn" data-val="Dijual">Dijual</button>
+                  <button type="button" class="hs-chip-btn" data-val="Disewa">Disewa</button>
+                </div>
+              </div>
+
+              <!-- 3. Kategori Properti -->
+              <div class="hs-filter-block">
+                <label for="hs-filter-kategori" class="hs-filter-title">Kategori Properti</label>
+                <select id="hs-filter-kategori" class="hs-filter-select">
+                  <option value="all">Semua Kategori Aset</option>
+                  <option value="rumah">Rumah (Kluster &amp; Tunggal)</option>
+                  <option value="lahan">Lahan &amp; Kavling</option>
+                  <option value="ruko">Ruko &amp; Komersial</option>
+                  <option value="kos">Kosan &amp; Kontrakan</option>
+                  <option value="apartemen">Apartemen</option>
+                  <option value="gudang">Gudang &amp; Industri</option>
+                </select>
+              </div>
+
+              <!-- 4. Lokasi Provinsi & Kecamatan -->
+              <div class="hs-filter-block">
+                <label for="hs-filter-provinsi" class="hs-filter-title">Provinsi</label>
+                <select id="hs-filter-provinsi" class="hs-filter-select">
+                  <option value="all">Semua Provinsi (Jakarta &amp; Sulsel)</option>
+                  <option value="DKI Jakarta">DKI Jakarta</option>
+                  <option value="Sulawesi Selatan">Sulawesi Selatan</option>
+                </select>
+
+                <label for="hs-filter-kecamatan" class="hs-filter-title" style="margin-top: 10px;">Kecamatan</label>
+                <select id="hs-filter-kecamatan" class="hs-filter-select">
+                  <option value="all">Semua Kecamatan</option>
+                </select>
+              </div>
+
+              <!-- 5. Rentang Harga (Min & Max Rp) -->
+              <div class="hs-filter-block">
+                <span class="hs-filter-title">Rentang Harga (Rupiah)</span>
+                <div class="hs-price-inputs">
+                  <input
+                    type="number"
+                    id="hs-filter-min-harga"
+                    class="hs-filter-input"
+                    placeholder="Harga Minimum (Rp)"
+                    min="0"
+                    step="100000"
+                  />
+                  <input
+                    type="number"
+                    id="hs-filter-max-harga"
+                    class="hs-filter-input"
+                    placeholder="Harga Maksimum (Rp)"
+                    min="0"
+                    step="100000"
+                  />
+                </div>
+                <div class="hs-quick-price-chips">
+                  <button type="button" class="hs-mini-chip" data-min="0" data-max="2000000">&le; 2 Jt/bln</button>
+                  <button type="button" class="hs-mini-chip" data-min="0" data-max="1000000000">&le; 1 M</button>
+                  <button type="button" class="hs-mini-chip" data-min="1000000001" data-max="3000000000">1 M – 3 M</button>
+                  <button type="button" class="hs-mini-chip" data-min="3000000001" data-max="">&gt; 3 M</button>
+                </div>
+              </div>
+
+              <!-- 6. Minimum Skor Huniscope Fingerprint -->
+              <div class="hs-filter-block">
+                <label for="hs-filter-min-fp" class="hs-filter-title">Skor Huniscope Fingerprint</label>
+                <select id="hs-filter-min-fp" class="hs-filter-select">
+                  <option value="0">Semua Skor Kelayakan</option>
+                  <option value="8.0">🛰️ Minimal 8.0 / 10 (Sangat Baik)</option>
+                  <option value="8.5">🛰️ Minimal 8.5 / 10 (Unggul)</option>
+                  <option value="8.8">🛰️ Minimal 8.8 / 10 (Prima)</option>
+                </select>
+              </div>
+
+              <!-- 7. Evaluasi AI Market Price -->
+              <div class="hs-filter-block">
+                <label for="hs-filter-ai-price" class="hs-filter-title">Evaluasi AI Market Price</label>
+                <select id="hs-filter-ai-price" class="hs-filter-select">
+                  <option value="all">Semua Status Harga</option>
+                  <option value="under">📉 Di Bawah Harga Pasar</option>
+                  <option value="fair">✅ Normal / Harga Wajar</option>
+                  <option value="over">📈 Di Atas Harga Pasar</option>
+                </select>
+              </div>
+
+              <!-- 8. Status Ketersediaan Unit -->
+              <div class="hs-filter-block">
+                <label for="hs-filter-status" class="hs-filter-title">Status Ketersediaan</label>
+                <select id="hs-filter-status" class="hs-filter-select">
+                  <option value="all">Semua Status (Tersedia &amp; Closed)</option>
+                  <option value="Tersedia">Hanya Unit Tersedia</option>
+                  <option value="Closed">Sudah Terjual / Tersewa (Closed)</option>
+                </select>
+              </div>
+
+              <!-- Tombol Terapkan khusus Mobile -->
+              <button type="button" id="hs-close-mobile-filter" class="hs-btn-apply-mobile">
+                Tampilkan Hasil Filter
+              </button>
+            </div>
+          </aside>
+
+          <!-- ==============================================================
+               PANEL KANAN: BAR PENGURUTAN, TAG AKTIF & GRID LISTING PROPERTI
+               ============================================================== -->
+          <div class="hs-catalog-content">
+            <!-- Bar Hasil & Sorting -->
+            <div class="hs-results-toolbar">
+              <div class="hs-result-summary">
+                Menampilkan <strong id="hs-result-count">0</strong> properti sesuai kriteria
+              </div>
+
+              <div class="hs-sort-box">
+                <label for="hs-sort-select">Urutkan:</label>
+                <select id="hs-sort-select" class="hs-filter-select hs-sort-select">
+                  <option value="terbaru">Terbaru Diunggah</option>
+                  <option value="fp_desc">Skor Huniscope Fingerprint Tertinggi</option>
+                  <option value="harga_asc">Harga Terendah &rarr; Tertinggi</option>
+                  <option value="harga_desc">Harga Tertinggi &rarr; Terendah</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Bar Tag Filter Aktif (Muncul otomatis jika ada filter / dari Price Analyzer) -->
+            <div class="hs-active-tags-bar" id="hs-active-tags-bar" hidden></div>
+
+            <!-- Grid Kartu Properti Marketplace -->
+            <div class="hs-properti-grid" id="hs-properti-grid">
+              <div class="hs-empty-state">Memuat katalog properti HuniScope AI...</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- GLOBAL FOOTER -->
+  <div id="hs-global-footer"></div>
+
+  <script src="../../shared/js/config.js"></script>
+  <script src="../../shared/js/auth-guard.js"></script>
+  <script src="../../shared/js/header.js"></script>
+  <script src="../../shared/js/footer.js"></script>
+  <script src="./properti.js"></script>
+</body>
+</html>
