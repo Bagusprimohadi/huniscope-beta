@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detail Properti &amp; Analisis Spasial H3 — HuniScope AI (huniscope.id)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="../../shared/css/shared-layout.css" />
+  <link rel="stylesheet" href="./detail-properti.css" />
+</head>
+<body>
+
+  <!-- GLOBAL HEADER -->
+  <div id="hs-global-header"></div>
+
+  <main class="hs-detail-main">
+    <!-- ====================================================================
+         1. HEADER RINGKAS ASET & BREADCRUMB
+         ==================================================================== -->
+    <section class="hs-detail-topbar">
+      <div class="hs-container">
+        <nav class="hs-breadcrumb" aria-label="Breadcrumb">
+          <a href="../../pages/beranda/index.html">Beranda</a>
+          <span>/</span>
+          <a href="../../pages/properti/index.html">Katalog Properti</a>
+          <span>/</span>
+          <strong id="hs-breadcrumb-title">Memuat Detail Properti...</strong>
+        </nav>
+
+        <div class="hs-asset-header-grid">
+          <div class="hs-asset-title-block">
+            <div class="hs-asset-badges-row">
+              <span class="hs-status-pill tersedia" id="hs-detail-status-badge">TERSEDIA</span>
+              <span class="hs-type-pill" id="hs-detail-type-badge">Properti</span>
+              <span class="hs-id-pill" id="hs-detail-id-badge">ID: -</span>
+              <span class="hs-sold-count-pill" id="hs-detail-sold-top-badge">🏷️ 0x Terjual/Tersewa</span>
+            </div>
+            <h1 id="hs-detail-title">Memuat Nama Properti...</h1>
+            <p class="hs-asset-location" id="hs-detail-location">📍 Memuat lokasi kecamatan &amp; provinsi...</p>
+          </div>
+
+          <div class="hs-asset-price-block">
+            <span class="hs-price-caption">Harga Penawaran Resmi</span>
+            <div class="hs-asset-price" id="hs-detail-price">Rp -</div>
+            <div class="hs-ai-price-chip" id="hs-detail-ai-price-chip">📊 Evaluasi AI Market Price</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. SEGMEN GAMBAR PROPERTI PALING ATAS
+         ==================================================================== -->
+    <section class="hs-gallery-section" aria-label="Galeri Foto Properti">
+      <div class="hs-container">
+        <div class="hs-hero-gallery-card">
+          <div class="hs-hero-image-stage">
+            <img
+              id="hs-detail-main-img"
+              src=""
+              alt="Foto Utama Properti HuniScope AI"
+            />
+            <div class="hs-gallery-overlay-top">
+              <span class="hs-fp-hero-badge" id="hs-detail-fp-badge">
+                🛰️ Huniscope Fingerprint: - / 10
+              </span>
+              <a href="#hs-detail-webgis-section" class="hs-jump-map-btn">
+                ⬡ Lihat Lokasi Grid H3
+              </a>
+            </div>
+            <div class="hs-gallery-overlay-bottom">
+              <span>🛡️ Lokasi persil dilindungi dalam <strong>1 Sel Heksagon H3</strong> untuk menjaga privasi pemilik.</span>
+            </div>
+          </div>
+
+          <div class="hs-gallery-side-highlights" id="hs-gallery-highlights">
+            <div class="hs-highlight-box">
+              <span class="hs-hl-icon">🛰️</span>
+              <div>
+                <small>Skor Kelayakan Hunian</small>
+                <strong id="hs-hl-livability">- / 10</strong>
+              </div>
+            </div>
+            <div class="hs-highlight-box">
+              <span class="hs-hl-icon">🌊</span>
+              <div>
+                <small>Keamanan Banjir &amp; Drainase</small>
+                <strong id="hs-hl-flood">-</strong>
+              </div>
+            </div>
+            <div class="hs-highlight-box">
+              <span class="hs-hl-icon">🌳</span>
+              <div>
+                <small>Indeks Vegetasi &amp; Iklim Mikro</small>
+                <strong id="hs-hl-climate">-</strong>
+              </div>
+            </div>
+            <div class="hs-highlight-box">
+              <span class="hs-hl-icon">🏥</span>
+              <div>
+                <small>Akses Fasilitas Publik</small>
+                <strong id="hs-hl-facility">-</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. LAYOUT DUA KOLOM: DETAIL PRODUK (KIRI) & PANEL AKSI PENTING (KANAN)
+         ==================================================================== -->
+    <section class="hs-detail-body-section">
+      <div class="hs-container">
+        <div class="hs-detail-two-col">
+
+          <!-- ==============================================================
+               KOLOM KIRI: DESKRIPSI, TABEL FITUR, WEBGIS H3 & ULASAN 5 BINTANG
+               ============================================================== -->
+          <div class="hs-detail-left-col">
+
+            <!-- A. Deskripsi Properti -->
+            <article class="hs-detail-card">
+              <div class="hs-card-section-head">
+                <span class="hs-card-eyebrow">RINGKASAN ASET</span>
+                <h2>📝 Deskripsi &amp; Keunggulan Properti</h2>
+              </div>
+              <p class="hs-detail-description" id="hs-detail-description">
+                Memuat deskripsi lengkap properti...
+              </p>
+            </article>
+
+            <!-- B. Tabel-Tabel Fitur Ciamik Lengkap dengan Pic/Emot Relevan -->
+            <article class="hs-detail-card">
+              <div class="hs-card-section-head">
+                <span class="hs-card-eyebrow">SPESIFIKASI TEKNIS &amp; LEGALITAS</span>
+                <h2>🏠 Tabel Spesifikasi Fisik &amp; Kelengkapan Unit</h2>
+              </div>
+              <div class="hs-table-responsive">
+                <table class="hs-feature-table" id="hs-table-spesifikasi">
+                  <thead>
+                    <tr>
+                      <th>Parameter Fitur</th>
+                      <th>Keterangan Detail</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <!-- Diisi dinamis oleh detail-properti.js -->
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <!-- C. Tabel Analisis 11 Modul Spasial (Huniscope Fingerprint) -->
+            <article class="hs-detail-card">
+              <div class="hs-card-section-head">
+                <span class="hs-card-eyebrow">ALGORITHMIC INTEGRITY &bull; 11 MODUL SPASIAL</span>
+                <h2>🛰️ Tabel Analisis Sains Atmosfer &amp; Lingkungan</h2>
+                <p>
+                  Skor dihasilkan murni oleh algoritma geospasial HuniScope AI tanpa intervensi pengiklan.
+                </p>
+              </div>
+              <div class="hs-table-responsive">
+                <table class="hs-feature-table" id="hs-table-spasial">
+                  <thead>
+                    <tr>
+                      <th>Modul Spasial</th>
+                      <th>Hasil Analisis Lingkungan</th>
+                      <th>Indikator</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <!-- Diisi dinamis oleh detail-properti.js -->
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <!-- D. Tabel Evaluasi AI Market Price -->
+            <article class="hs-detail-card">
+              <div class="hs-card-section-head">
+                <span class="hs-card-eyebrow">VALUASI PASAR KECAMATAN</span>
+                <h2>📊 Tabel Evaluasi Harga Pasar AI (AI Market Price)</h2>
+              </div>
+              <div class="hs-table-responsive">
+                <table class="hs-feature-table" id="hs-table-market-price">
+                  <thead>
+                    <tr>
+                      <th>Komponen Valuasi</th>
+                      <th>Data &amp; Analisis AI</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <!-- Diisi dinamis oleh detail-properti.js -->
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <!-- E. WebGIS Tipe A: Lokasi Properti dengan Hexagon H3 -->
+            <article class="hs-detail-card" id="hs-detail-webgis-section">
+              <div class="hs-card-section-head">
+                <span class="hs-card-eyebrow">WEBGIS TIPE A &bull; PRIVACY-PRESERVING GEOLOCATION</span>
+                <h2>⬡ Peta Lokasi Properti dalam 1 Sel Heksagon H3</h2>
+                <p>
+                  Basemap OpenStreetMap menampilkan fasilitas publik sekitar (rumah sakit, sekolah, transportasi, pusat belanja) sementara koordinat eksak penjual dilindungi dalam batas poligon <strong>Heksagon H3 Resolusi 9</strong>.
+                </p>
+              </div>
+
+              <div class="hs-h3-meta-bar">
+                <span class="hs-h3-code-pill" id="hs-h3-cell-code">⬡ H3 Index: Memuat...</span>
+                <button type="button" class="hs-btn-recenter-h3" id="hs-btn-recenter-h3">
+                  🎯 Fokus ke Heksagon H3
+                </button>
+              </div>
+
+              <div id="hs-detail-h3-map" class="hs-detail-map-canvas" role="region" aria-label="Peta Lokasi Heksagon H3 Properti"></div>
+            </article>
+
+            <!-- F. Interaksi Sosial: Star Testimoni 5 Bintang, Like/Love, Comment, Share & Terjual/Tersewa -->
+            <article class="hs-detail-card" id="hs-social-review-section">
+              <div class="hs-card-section-head">
+                <span class="hs-card-eyebrow">ULASAN &amp; INTERAKSI KOMUNITAS</span>
+                <h2>⭐ Rating 5 Bintang, Ulasan &amp; Rekam Transaksi</h2>
+              </div>
+
+              <!-- Bar Aksi Sosial & Tanda Terjual/Tersewa -->
+              <div class="hs-social-action-bar">
+                <div class="hs-social-metrics">
+                  <div class="hs-rating-summary-box">
+                    <span class="hs-big-star">⭐ <strong id="hs-avg-rating-val">4.9</strong> / 5.0</span>
+                    <small id="hs-total-reviews-count">(0 Ulasan)</small>
+                  </div>
+                  <div class="hs-sold-badge-box" id="hs-sold-rented-badge">
+                    🏆 <strong>0 Kali</strong> Terjual / Tersewa
+                  </div>
+                </div>
+
+                <div class="hs-social-buttons">
+                  <button type="button" class="hs-social-btn" id="hs-btn-like" aria-pressed="false">
+                    <span id="hs-like-heart">🤍</span>
+                    <span>Suka (<strong id="hs-like-count">0</strong>)</span>
+                  </button>
+                  <button type="button" class="hs-social-btn" id="hs-btn-focus-comment">
+                    <span>💬 Komentar (<strong id="hs-comment-count-btn">0</strong>)</span>
+                  </button>
+                  <button type="button" class="hs-social-btn" id="hs-btn-share">
+                    <span>🔗 Bagikan</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="hs-share-toast" id="hs-share-toast" hidden>
+                ✅ Tautan properti berhasil disalin ke clipboard!
+              </div>
+
+              <!-- Formulir Tambah Ulasan 5 Bintang -->
+              <form class="hs-review-form" id="hs-review-form">
+                <h3>Tulis Ulasan &amp; Beri Penilaian Bintang</h3>
+                <div class="hs-star-picker" id="hs-star-picker" role="radiogroup" aria-label="Pilih Rating Bintang">
+                  <button type="button" class="hs-star-btn active" data-star="1" aria-label="1 Bintang">★</button>
+                  <button type="button" class="hs-star-btn active" data-star="2" aria-label="2 Bintang">★</button>
+                  <button type="button" class="hs-star-btn active" data-star="3" aria-label="3 Bintang">★</button>
+                  <button type="button" class="hs-star-btn active" data-star="4" aria-label="4 Bintang">★</button>
+                  <button type="button" class="hs-star-btn active" data-star="5" aria-label="5 Bintang">★</button>
+                  <span class="hs-star-label" id="hs-selected-star-label">5 / 5 Bintang (Sangat Memuaskan)</span>
+                </div>
+
+                <textarea
+                  id="hs-review-text"
+                  class="hs-review-textarea"
+                  rows="3"
+                  placeholder="Bagikan pendapat Anda tentang lingkungan, akses jalan, atau hasil analisis spasial properti ini..."
+                  required
+                ></textarea>
+
+                <button type="submit" class="hs-btn-submit-review">
+                  Kirim Ulasan &amp; Rating &rarr;
+                </button>
+              </form>
+
+              <!-- Daftar Komentar / Testimoni -->
+              <div class="hs-review-list" id="hs-review-list">
+                <!-- Diisi dinamis oleh detail-properti.js -->
+              </div>
+            </article>
+
+          </div>
+
+          <!-- ==============================================================
+               KOLOM KANAN: PANEL TOMBOL PENTING (3 BLOK SESUAI BRIEFING)
+               ============================================================== -->
+          <aside class="hs-detail-right-col" aria-label="Panel Konsultasi, Survei, dan Simulasi KPR">
+
+            <!-- BLOK 1: KONSULTASI KE PEMILIK/DEVELOPER & ADMIN HUNISCOPE -->
+            <div class="hs-action-card">
+              <div class="hs-action-card-head">
+                <span class="hs-block-step">BLOK 1 &bull; KONSULTASI LANGSUNG</span>
+                <h3>Hubungi Pemilik / Developer</h3>
+              </div>
+
+              <div class="hs-owner-profile">
+                <div class="hs-owner-avatar" id="hs-owner-avatar">🏢</div>
+                <div class="hs-owner-meta">
+                  <strong id="hs-owner-name">Mitra Pengembang HuniScope</strong>
+                  <span id="hs-owner-role">Developer / Pemilik Terverifikasi</span>
+                  <small class="hs-verified-chip">✅ Identitas &amp; Legalitas Terverifikasi</small>
+                </div>
+              </div>
+
+              <div class="hs-action-btn-stack">
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="hs-btn-wa-primary"
+                  id="hs-btn-wa-owner"
+                >
+                  💬 Konsultasi Pemilik / Developer
+                </a>
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="hs-btn-wa-secondary"
+                  id="hs-btn-wa-admin"
+                >
+                  🛡️ Konsultasi Admin HuniScope AI
+                </a>
+              </div>
+            </div>
+
+            <!-- BLOK 2: PENJADWALAN SURVEI LOKASI -->
+            <div class="hs-action-card">
+              <div class="hs-action-card-head">
+                <span class="hs-block-step">BLOK 2 &bull; KUNJUNGAN LAPANGAN</span>
+                <h3>Jadwalkan Survei Lokasi</h3>
+                <p>Pilih tanggal &amp; jam survei untuk membuka titik koordinat presisi bersama pendamping lapangan.</p>
+              </div>
+
+              <form id="hs-survey-form" class="hs-sidebar-form">
+                <div class="hs-form-row-2">
+                  <div class="hs-field-box">
+                    <label for="hs-survey-date">Tanggal Survei</label>
+                    <input type="date" id="hs-survey-date" class="hs-sidebar-input" required />
+                  </div>
+                  <div class="hs-field-box">
+                    <label for="hs-survey-time">Jam Survei</label>
+                    <input type="time" id="hs-survey-time" class="hs-sidebar-input" value="10:00" required />
+                  </div>
+                </div>
+
+                <div class="hs-field-box">
+                  <label for="hs-survey-note">Catatan Survei (Opsional)</label>
+                  <input
+                    type="text"
+                    id="hs-survey-note"
+                    class="hs-sidebar-input"
+                    placeholder="Contoh: Ingin cek akses jalan &amp; batas kavling"
+                  />
+                </div>
+
+                <button type="submit" class="hs-btn-navy-emerald" id="hs-btn-schedule-survey">
+                  📅 Jadwal Survei Sekarang
+                </button>
+              </form>
+            </div>
+
+            <!-- BLOK 3: SIMULASI KPR BANK BTN (HANYA MUNCUL JIKA PROPERTI DIJUAL) -->
+            <div class="hs-action-card hs-kpr-card" id="hs-kpr-card-block" hidden>
+              <div class="hs-action-card-head kpr-head">
+                <div class="hs-btn-bank-badge">
+                  <span>🏦 MITRA UTAMA KPR</span>
+                  <strong>BANK BTN</strong>
+                </div>
+                <h3>Simulasi KPR Bank BTN</h3>
+                <p>Hitung estimasi cicilan bulanan &amp; pembayaran pertama sebelum mengajukan KPR.</p>
+              </div>
+
+              <div class="hs-sidebar-form">
+                <!-- Harga Properti Otomatis -->
+                <div class="hs-field-box">
+                  <label for="hs-kpr-harga">Harga Properti (Rp)</label>
+                  <input type="number" id="hs-kpr-harga" class="hs-sidebar-input" min="10000000" step="1000000" />
+                </div>
+
+                <!-- Uang Muka (DP): Persen atau Nominal Langsung -->
+                <div class="hs-form-row-2">
+                  <div class="hs-field-box">
+                    <label for="hs-kpr-dp-persen">Uang Muka / DP (%)</label>
+                    <input
+                      type="number"
+                      id="hs-kpr-dp-persen"
+                      class="hs-sidebar-input"
+                      value="15"
+                      min="0"
+                      max="90"
+                      step="1"
+                    />
+                  </div>
+                  <div class="hs-field-box">
+                    <label for="hs-kpr-dp-nominal">Atau Nominal DP (Rp)</label>
+                    <input
+                      type="number"
+                      id="hs-kpr-dp-nominal"
+                      class="hs-sidebar-input"
+                      min="0"
+                      step="1000000"
+                    />
+                  </div>
+                </div>
+
+                <!-- Pilihan Program KPR Bank BTN -->
+                <div class="hs-field-box">
+                  <label for="hs-kpr-program">Program KPR Bank BTN</label>
+                  <select id="hs-kpr-program" class="hs-sidebar-input">
+                    <option value="platinum_fix5" data-rate="5.99">KPR BTN Platinum — Fix 5 Thn (5,99% p.a.)</option>
+                    <option value="gaess_milenial" data-rate="4.75">KPR BTN Gaess Milenial — Fix 3 Thn (4,75% p.a.)</option>
+                    <option value="flpp_subsidi" data-rate="5.00">KPR BTN Sejahtera FLPP / Subsidi (5,00% Flat)</option>
+                    <option value="syariah_hits" data-rate="6.25">KPR BTN Syariah Hits — Margin Setara (6,25% p.a.)</option>
+                  </select>
+                </div>
+
+                <!-- Pilihan Tenor -->
+                <div class="hs-field-box">
+                  <label for="hs-kpr-tenor">Jangka Waktu (Tenor)</label>
+                  <select id="hs-kpr-tenor" class="hs-sidebar-input">
+                    <option value="10">10 Tahun (120 Bulan)</option>
+                    <option value="15" selected>15 Tahun (180 Bulan)</option>
+                    <option value="20">20 Tahun (240 Bulan)</option>
+                    <option value="25">25 Tahun (300 Bulan)</option>
+                  </select>
+                </div>
+
+                <button type="button" class="hs-btn-calc-kpr" id="hs-btn-calc-kpr">
+                  🧮 Simulasikan Kredit
+                </button>
+
+                <!-- Hasil Simulasi Kredit Bank BTN -->
+                <div class="hs-kpr-result-box" id="hs-kpr-result-box" hidden>
+                  <div class="hs-kpr-monthly">
+                    <span>Angsuran / Bulan (Fix Bank BTN)</span>
+                    <strong id="hs-kpr-monthly-val">Rp 0 / bln</strong>
+                  </div>
+
+                  <div class="hs-kpr-breakdown">
+                    <div>
+                      <span>Plafon Pinjaman KPR:</span>
+                      <strong id="hs-kpr-plafon-val">Rp 0</strong>
+                    </div>
+                    <div>
+                      <span>Uang Muka (DP):</span>
+                      <strong id="hs-kpr-dp-display">Rp 0</strong>
+                    </div>
+                    <div>
+                      <span>Est. Biaya Akad, Provisi &amp; Asuransi (±5%):</span>
+                      <strong id="hs-kpr-biaya-awal-val">Rp 0</strong>
+                    </div>
+                    <div class="hs-kpr-total-first">
+                      <span>Estimasi Pembayaran Pertama:</span>
+                      <strong id="hs-kpr-first-pay-val">Rp 0</strong>
+                    </div>
+                  </div>
+
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="hs-btn-approve-kpr"
+                    id="hs-btn-submit-kpr"
+                  >
+                    ✅ Setuju Pengajuan KPR (WA Lead BTN)
+                  </a>
+                </div>
+              </div>
+            </div>
+
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. SEGMEN TERAKHIR: PANEL BERGULIR OTOMATIS PROPERTI TERSEDIA ACAK
+         ==================================================================== -->
+    <section class="hs-random-marquee-section" id="hs-random-marquee-section" aria-label="Rekomendasi Properti Tersedia Lainnya">
+      <div class="hs-container">
+        <div class="hs-marquee-header">
+          <div>
+            <span class="hs-card-eyebrow">EKSPLORASI ASET TERSEDIA</span>
+            <h2>Properti Pilihan Lainnya yang Masih Tersedia</h2>
+            <p>Panel bergulir otomatis menampilkan unit berstatus <strong>Tersedia</strong> dari berbagai kecamatan.</p>
+          </div>
+          <a href="../../pages/properti/index.html?status=Tersedia" class="hs-link-catalog">
+            Lihat Semua Unit Tersedia &rarr;
+          </a>
+        </div>
+      </div>
+
+      <div class="hs-marquee-viewport" id="hs-marquee-viewport">
+        <div class="hs-marquee-track" id="hs-marquee-track">
+          <!-- Diisi otomatis & digandakan untuk loop seamless oleh detail-properti.js -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- GLOBAL FOOTER -->
+  <div id="hs-global-footer"></div>
+
+  <script src="../../shared/js/config.js"></script>
+  <script src="../../shared/js/auth-guard.js"></script>
+  <script src="../../shared/js/header.js"></script>
+  <script src="../../shared/js/footer.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="./detail-properti.js"></script>
+</body>
+</html>
