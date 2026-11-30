@@ -1,6 +1,6 @@
 /* ==========================================================================
    HUNISCOPE AI — ISOLATED GLOBAL HEADER COMPONENT
-   Menu: Beranda | Inspeksi Lahan | Seputar Properti (5 Sub-menu) | Tentang | Search | Auth
+   Menu: Beranda | Properti | Inspeksi Lahan | Seputar Properti (5 Sub-menu) | Tentang | Search | Auth
    ========================================================================== */
 
 (() => {
@@ -53,6 +53,11 @@
           <li>
             <a href="../../pages/beranda/index.html" class="hs-nav-link ${isActive("beranda")}">
               Beranda
+            </a>
+          </li>
+          <li>
+            <a href="../../pages/properti/index.html" class="hs-nav-link ${isActive("properti")}">
+              Properti
             </a>
           </li>
           <li>
@@ -128,13 +133,13 @@
     </header>
   `;
 
-  // Handler Searchbar Global -> arahkan ke Beranda dengan query pencarian
+  // Handler Searchbar Global -> arahkan ke Katalog Properti dengan query pencarian
   const searchForm = document.getElementById("hs-header-search-form");
   if (searchForm) {
     searchForm.addEventListener("submit", (e) => {
       e.preventDefault();
       const q = document.getElementById("hs-header-search-input")?.value.trim() || "";
-      window.location.href = `../../pages/beranda/index.html?q=${encodeURIComponent(q)}`;
+      window.location.href = `../../pages/properti/index.html?q=${encodeURIComponent(q)}`;
     });
   }
 
