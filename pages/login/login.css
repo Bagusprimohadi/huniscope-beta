@@ -1,0 +1,479 @@
+/* ==========================================================================
+   HUNISCOPE AI — ISOLATED LOGIN GATEWAY STYLES
+   Theme: Hijau Emerald & Navy Dongker (Gradasi Cerah - Gelap)
+   ========================================================================== */
+
+[hidden] {
+  display: none !important;
+}
+
+body.hs-login-body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top right, #e6f7f1 0%, #eef3f8 48%, #e2ebe9 100%);
+  color: var(--hs-text);
+  display: flex;
+  flex-direction: column;
+}
+
+.hs-login-wrapper {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1.08fr 1fr;
+  min-height: 100vh;
+}
+
+/* ==========================================================================
+   1. PANEL KIRI: IDENTITAS BRAND & VALUE PROPOSITION
+   ========================================================================== */
+.hs-login-brand-panel {
+  background: linear-gradient(155deg, #10b981 0%, #0b5d56 34%, #082347 72%, #040e1f 100%);
+  color: #ffffff;
+  padding: 44px 52px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.hs-login-brand-panel::before {
+  content: "";
+  position: absolute;
+  top: -110px;
+  right: -110px;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(52, 211, 153, 0.26) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.hs-brand-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  position: relative;
+  z-index: 1;
+}
+
+.hs-login-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.38rem;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+}
+
+.hs-login-logo span:first-child {
+  background: linear-gradient(90deg, #ffffff 0%, #a7f3d0 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hs-domain-pill {
+  background: rgba(5, 16, 33, 0.45);
+  border: 1px solid rgba(110, 231, 183, 0.4);
+  color: #a7f3d0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 99px;
+  letter-spacing: 0.3px;
+}
+
+.hs-brand-hero {
+  max-width: 540px;
+  margin: 36px 0;
+  position: relative;
+  z-index: 1;
+}
+
+.hs-brand-hero h1 {
+  font-size: 2.15rem;
+  font-weight: 800;
+  line-height: 1.22;
+  letter-spacing: -0.5px;
+  margin-bottom: 16px;
+  color: #ffffff;
+}
+
+.hs-brand-hero > p {
+  font-size: 0.98rem;
+  color: #d1fae5;
+  line-height: 1.65;
+  margin-bottom: 30px;
+}
+
+.hs-feature-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hs-feature-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: rgba(5, 16, 33, 0.38);
+  border: 1px solid rgba(110, 231, 183, 0.22);
+  border-radius: 12px;
+  padding: 14px 16px;
+  backdrop-filter: blur(6px);
+}
+
+.hs-feat-icon {
+  font-size: 1.35rem;
+  line-height: 1;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.hs-feature-list strong {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #6ee7b7;
+  margin-bottom: 3px;
+}
+
+.hs-feature-list span {
+  display: block;
+  font-size: 0.82rem;
+  color: #cbd5e1;
+  line-height: 1.48;
+}
+
+.hs-brand-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.8rem;
+  color: #94a3b8;
+  border-top: 1px solid rgba(110, 231, 183, 0.2);
+  padding-top: 16px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ==========================================================================
+   2. PANEL KANAN: KARTU FORMULIR LOGIN & PILIH ROLE
+   ========================================================================== */
+.hs-login-form-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 36px 28px;
+}
+
+.hs-login-card {
+  width: 100%;
+  max-width: 480px;
+  background: var(--hs-surface);
+  border: 1px solid var(--hs-border);
+  border-top: 4px solid var(--hs-emerald);
+  border-radius: 18px;
+  padding: 34px 32px;
+  box-shadow: var(--hs-shadow-md);
+}
+
+.hs-card-header {
+  margin-bottom: 22px;
+}
+
+.hs-step-tag {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+  color: var(--hs-emerald-dark);
+  background: var(--hs-emerald-soft);
+  padding: 4px 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.hs-card-header h2 {
+  font-size: 1.52rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  margin-bottom: 6px;
+}
+
+.hs-card-header p {
+  font-size: 0.88rem;
+  color: var(--hs-muted);
+}
+
+/* Banner Sesi Aktif (Saat Ganti Akun) */
+.hs-active-session-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: linear-gradient(90deg, #ecfdf5 0%, #eff6ff 100%);
+  border: 1px solid #6ee7b7;
+  border-radius: 10px;
+  padding: 11px 14px;
+  margin-bottom: 20px;
+}
+
+.hs-active-session-box small {
+  display: block;
+  font-size: 0.74rem;
+  color: var(--hs-muted);
+}
+
+.hs-active-session-box strong {
+  font-size: 0.85rem;
+  color: var(--hs-navy-dark);
+}
+
+.hs-btn-continue {
+  background: var(--hs-navy-dark);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 7px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+  transition: background 0.2s ease;
+}
+
+.hs-btn-continue:hover {
+  background: var(--hs-emerald-dark);
+}
+
+/* Form Elements */
+.hs-form-group {
+  margin-bottom: 18px;
+}
+
+.hs-field-label {
+  display: block;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--hs-navy-dark);
+  margin-bottom: 7px;
+}
+
+.hs-req {
+  color: #dc2626;
+}
+
+/* Role Selector Cards */
+.hs-role-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.hs-role-option {
+  position: relative;
+  cursor: pointer;
+  display: block;
+}
+
+.hs-role-option input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.hs-role-card-inner {
+  height: 100%;
+  border: 2px solid var(--hs-border);
+  border-radius: 12px;
+  padding: 13px 12px;
+  background: #f8fafc;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hs-role-option:hover .hs-role-card-inner {
+  border-color: var(--hs-emerald);
+  background: #ffffff;
+}
+
+.hs-role-option input[type="radio"]:focus-visible + .hs-role-card-inner {
+  outline: 3px solid rgba(16, 185, 129, 0.35);
+}
+
+.hs-role-option input[type="radio"]:checked + .hs-role-card-inner {
+  border-color: var(--hs-emerald);
+  background: linear-gradient(160deg, #ecfdf5 0%, #f0f9ff 100%);
+  box-shadow: 0 4px 14px rgba(16, 185, 129, 0.16);
+}
+
+.hs-role-emoji {
+  font-size: 1.35rem;
+  margin-bottom: 2px;
+}
+
+.hs-role-card-inner strong {
+  font-size: 0.86rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+}
+
+.hs-role-card-inner small {
+  font-size: 0.74rem;
+  color: var(--hs-muted);
+  line-height: 1.38;
+}
+
+/* Text Inputs */
+.hs-text-input {
+  width: 100%;
+  padding: 11px 14px;
+  font-size: 0.9rem;
+  font-family: inherit;
+  color: var(--hs-text);
+  background: #f8fafc;
+  border: 1.5px solid var(--hs-border);
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+
+.hs-text-input:focus {
+  outline: none;
+  background: #ffffff;
+  border-color: var(--hs-emerald);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.18);
+}
+
+/* Error Alert */
+.hs-form-error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 10px 12px;
+  border-radius: 9px;
+  margin-bottom: 16px;
+}
+
+/* Primary Submit Button */
+.hs-btn-submit {
+  width: 100%;
+  padding: 13px 18px;
+  background: linear-gradient(135deg, #10b981 0%, #059669 48%, #0a1f3d 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.94rem;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(5, 150, 105, 0.28);
+  transition: transform 0.15s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.hs-btn-submit:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 22px rgba(5, 150, 105, 0.36);
+}
+
+.hs-btn-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Demo Quick Access */
+.hs-demo-divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 20px 0 14px;
+  color: var(--hs-muted);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.hs-demo-divider::before,
+.hs-demo-divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid var(--hs-border);
+}
+
+.hs-demo-divider span {
+  padding: 0 10px;
+}
+
+.hs-demo-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.hs-btn-demo {
+  background: #f1f5f9;
+  border: 1px solid var(--hs-border);
+  color: var(--hs-navy-dark);
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 9px 10px;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.hs-btn-demo:hover {
+  background: var(--hs-navy-dark);
+  border-color: var(--hs-navy-dark);
+  color: #6ee7b7;
+}
+
+.hs-privacy-note {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 0.76rem;
+  color: var(--hs-muted);
+  line-height: 1.5;
+}
+
+/* ==========================================================================
+   3. RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 920px) {
+  .hs-login-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .hs-login-brand-panel {
+    padding: 32px 24px;
+  }
+
+  .hs-brand-hero {
+    margin: 24px 0;
+  }
+
+  .hs-brand-hero h1 {
+    font-size: 1.72rem;
+  }
+
+  .hs-login-form-panel {
+    padding: 28px 16px 44px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hs-login-card {
+    padding: 26px 20px;
+  }
+
+  .hs-role-grid,
+  .hs-demo-actions {
+    grid-template-columns: 1fr;
+  }
+}
