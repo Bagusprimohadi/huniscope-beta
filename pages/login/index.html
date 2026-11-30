@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masuk &amp; Akses Beta — HuniScope AI (huniscope.id)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../shared/css/shared-layout.css" />
+  <link rel="stylesheet" href="./login.css" />
+</head>
+<body class="hs-login-body">
+
+  <main class="hs-login-wrapper">
+    <!-- PANEL KIRI: IDENTITAS BRAND & VALUE PROPOSITION -->
+    <section class="hs-login-brand-panel" aria-label="Tentang HuniScope AI">
+      <div class="hs-brand-top">
+        <div class="hs-login-logo">
+          <span>🌐 HuniScope AI</span>
+          <span class="hs-brand-badge">BETA</span>
+        </div>
+        <span class="hs-domain-pill">huniscope.id</span>
+      </div>
+
+      <div class="hs-brand-hero">
+        <h1>Dari Sekadar &ldquo;Katanya&rdquo; Menjadi &ldquo;Nyatanya&rdquo;.</h1>
+        <p>
+          Platform intelijen geospasial dan marketplace properti berbasis sains atmosfer. Evaluasi risiko lingkungan dan potensi lahan secara objektif sebelum mengambil keputusan besar.
+        </p>
+
+        <ul class="hs-feature-list">
+          <li>
+            <span class="hs-feat-icon">🛰️</span>
+            <div>
+              <strong>11 Modul Spasial &amp; Huniscope Fingerprint</strong>
+              <span>Analisis mikro-iklim, kerentanan banjir, vegetasi, hingga konektivitas kawasan.</span>
+            </div>
+          </li>
+          <li>
+            <span class="hs-feat-icon">⬡</span>
+            <div>
+              <strong>Privasi Grid Heksagonal H3</strong>
+              <span>Koordinat eksak penjual terlindungi dalam 1 sel heksagon hingga tahap survei resmi.</span>
+            </div>
+          </li>
+          <li>
+            <span class="hs-feat-icon">⚖️</span>
+            <div>
+              <strong>Algorithmic Integrity</strong>
+              <span>Skor kelayakan dihasilkan murni oleh algoritma ilmiah tanpa intervensi iklan.</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="hs-brand-footer">
+        <span>📍 Panakkukang, Makassar, Sulawesi Selatan</span>
+        <span>📸 IG: @huniscope.id &bull; 💬 WA: +62 811-9944-511</span>
+      </div>
+    </section>
+
+    <!-- PANEL KANAN: FORM GERBANG LOGIN & PILIH ROLE -->
+    <section class="hs-login-form-panel" aria-label="Formulir Akses Pengguna">
+      <div class="hs-login-card">
+        <div class="hs-card-header">
+          <span class="hs-step-tag">GERBANG AKSES BETA</span>
+          <h2>Masuk ke HuniScope AI</h2>
+          <p>Lengkapi identitas singkat dan pilih peran Anda untuk menyesuaikan tampilan fitur.</p>
+        </div>
+
+        <!-- Banner Sesi Aktif (Muncul otomatis jika user klik "Ganti Akun") -->
+        <div class="hs-active-session-box" id="hs-active-session-box" hidden>
+          <div>
+            <small>Sesi aktif saat ini:</small>
+            <strong id="hs-current-user-info">-</strong>
+          </div>
+          <a href="../../pages/beranda/index.html" class="hs-btn-continue">
+            Lanjut ke Beranda &rarr;
+          </a>
+        </div>
+
+        <form id="hs-login-form" novalidate>
+          <!-- Pilihan Peran Pengguna -->
+          <div class="hs-form-group">
+            <label class="hs-field-label">Pilih Peran Akses Anda <span class="hs-req">*</span></label>
+            <div class="hs-role-grid">
+              <label class="hs-role-option" for="role-pembeli">
+                <input type="radio" id="role-pembeli" name="hs-role" value="pembeli" checked />
+                <div class="hs-role-card-inner">
+                  <span class="hs-role-emoji">🏠</span>
+                  <strong>Pembeli / Penyewa</strong>
+                  <small>Cari hunian aman, cek skor spasial &amp; simulasi KPR</small>
+                </div>
+              </label>
+
+              <label class="hs-role-option" for="role-pengembang">
+                <input type="radio" id="role-pengembang" name="hs-role" value="pengembang" />
+                <div class="hs-role-card-inner">
+                  <span class="hs-role-emoji">🏢</span>
+                  <strong>Penjual / Pengembang</strong>
+                  <small>Pasarkan kavling/properti &amp; audit lahan komersial</small>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Input Nama Lengkap -->
+          <div class="hs-form-group">
+            <label for="hs-input-nama" class="hs-field-label">
+              Nama Lengkap / Nama Perusahaan <span class="hs-req">*</span>
+            </label>
+            <input
+              type="text"
+              id="hs-input-nama"
+              class="hs-text-input"
+              placeholder="Contoh: Andi Pratama atau PT Griya Celebes"
+              autocomplete="name"
+              required
+            />
+          </div>
+
+          <!-- Input WhatsApp / Email -->
+          <div class="hs-form-group">
+            <label for="hs-input-kontak" class="hs-field-label">
+              Nomor WhatsApp atau Email <span class="hs-req">*</span>
+            </label>
+            <input
+              type="text"
+              id="hs-input-kontak"
+              class="hs-text-input"
+              placeholder="Contoh: 081234567890 atau nama@email.com"
+              autocomplete="tel"
+              required
+            />
+          </div>
+
+          <!-- Pesan Error Validasi -->
+          <div class="hs-form-error" id="hs-form-error" role="alert" hidden></div>
+
+          <!-- Tombol Submit Utama -->
+          <button type="submit" class="hs-btn-submit" id="hs-submit-login-btn">
+            Masuk &amp; Mulai Eksplorasi &rarr;
+          </button>
+        </form>
+
+        <!-- Akses Cepat Demo (Untuk Pengujian / Presentasi) -->
+        <div class="hs-demo-divider">
+          <span>Atau uji cepat tanpa mengetik</span>
+        </div>
+        <div class="hs-demo-actions">
+          <button type="button" class="hs-btn-demo" id="hs-demo-pembeli-btn">
+            ⚡ Demo Pembeli
+          </button>
+          <button type="button" class="hs-btn-demo" id="hs-demo-pengembang-btn">
+            ⚡ Demo Pengembang
+          </button>
+        </div>
+
+        <p class="hs-privacy-note">
+          🔒 Data akses beta tercatat untuk evaluasi kualitas layanan <strong>huniscope.id</strong> dan tidak diperjualbelikan.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../shared/js/config.js"></script>
+  <script src="../../shared/js/auth-guard.js"></script>
+  <script src="./login.js"></script>
+</body>
+</html>
