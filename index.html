@@ -3,38 +3,1900 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="refresh" content="0; url=pages/beranda/index.html" />
-  <title>HuniScope AI — Property GeoAI Marketplace</title>
+  <title>HuniScope AI (beta.huniscope.id) — Marketplace Properti Berbasis Data Sains Geospasial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
   <style>
+    :root {
+      --hs-navy-dark: #06152d;
+      --hs-navy-mid: #0d2b57;
+      --hs-emerald: #10b981;
+      --hs-emerald-dark: #059669;
+      --hs-emerald-soft: #ecfdf5;
+      --hs-surface: #ffffff;
+      --hs-bg: #f1f5f9;
+      --hs-text: #1e293b;
+      --hs-muted: #64748b;
+      --hs-border: #cbd5e1;
+      --hs-shadow-sm: 0 4px 12px rgba(6, 21, 45, 0.06);
+      --hs-shadow-md: 0 12px 28px rgba(6, 21, 45, 0.12);
+      --hs-shadow-lg: 0 24px 54px rgba(4, 15, 34, 0.34);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: #f8fafc;
-      color: #0f172a;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--hs-bg);
+      color: var(--hs-text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    .hs-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ======================================================================
+       1. TOP NAVBAR TEASER
+       ====================================================================== */
+    .hs-teaser-nav {
+      background: #040f22;
+      border-bottom: 1px solid rgba(110, 231, 183, 0.25);
+      position: sticky;
+      top: 0;
+      z-index: 900;
+    }
+
+    .hs-nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 66px;
+    }
+
+    .hs-brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      color: #ffffff;
+    }
+
+    .hs-brand-logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #34d399 0%, #059669 100%);
+      color: #04151f;
+      font-weight: 800;
+      font-size: 1.05rem;
       display: flex;
       align-items: center;
       justify-content: center;
-      height: 100vh;
-      margin: 0;
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35);
+    }
+
+    .hs-brand-text strong {
+      display: block;
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+    }
+
+    .hs-brand-text small {
+      display: block;
+      font-size: 0.7rem;
+      color: #6ee7b7;
+      font-weight: 600;
+    }
+
+    .hs-nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .hs-beta-tag {
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(110, 231, 183, 0.4);
+      color: #6ee7b7;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 99px;
+    }
+
+    .hs-btn-nav-login {
+      background: linear-gradient(135deg, #34d399 0%, #059669 100%);
+      color: #04151f;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 800;
+      padding: 9px 16px;
+      border-radius: 9px;
+      box-shadow: 0 4px 14px rgba(16, 185, 129, 0.32);
+      transition: transform 0.15s ease;
+    }
+
+    .hs-btn-nav-login:hover {
+      transform: translateY(-1px);
+    }
+
+    /* ======================================================================
+       2. WELCOME HERO BANNER & SEARCH BAR
+       ====================================================================== */
+    .hs-welcome-hero {
+      background: linear-gradient(130deg, #040f22 0%, #0b2852 54%, #065f46 100%);
+      color: #ffffff;
+      padding: 40px 0 44px;
+      border-bottom: 3px solid var(--hs-emerald);
+    }
+
+    .hs-hero-top-grid {
+      display: grid;
+      grid-template-columns: 1.38fr 0.92fr;
+      gap: 28px;
+      align-items: center;
+      margin-bottom: 28px;
+    }
+
+    .hs-welcome-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(5, 16, 33, 0.62);
+      border: 1px solid rgba(110, 231, 183, 0.48);
+      color: #6ee7b7;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 6px 14px;
+      border-radius: 99px;
+      margin-bottom: 14px;
+    }
+
+    .hs-welcome-hero h1 {
+      font-size: 2.08rem;
+      font-weight: 800;
+      line-height: 1.22;
+      letter-spacing: -0.45px;
+      margin-bottom: 13px;
+    }
+
+    .hs-welcome-hero h1 span {
+      color: #34d399;
+    }
+
+    .hs-welcome-desc {
+      font-size: 0.95rem;
+      color: #e2e8f0;
+      line-height: 1.65;
+      max-width: 710px;
+      margin-bottom: 18px;
+    }
+
+    .hs-welcome-desc strong {
+      color: #6ee7b7;
+    }
+
+    .hs-feature-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .hs-f-pill {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #f8fafc;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 8px;
+    }
+
+    .hs-hero-spill-card {
+      background: rgba(5, 16, 33, 0.62);
+      border: 1px solid rgba(110, 231, 183, 0.36);
+      border-radius: 18px;
+      padding: 22px 22px;
+      backdrop-filter: blur(8px);
+    }
+
+    .hs-spill-tag {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 800;
+      background: #fbbf24;
+      color: #04151f;
+      padding: 3px 9px;
+      border-radius: 6px;
+      margin-bottom: 9px;
+    }
+
+    .hs-hero-spill-card h2 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      margin-bottom: 11px;
+      color: #ffffff;
+    }
+
+    .hs-spill-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      font-size: 0.81rem;
+      color: #cbd5e1;
+      margin-bottom: 15px;
+    }
+
+    .hs-spill-list strong {
+      color: #6ee7b7;
+    }
+
+    .hs-btn-spill-cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      background: linear-gradient(135deg, #34d399 0%, #059669 100%);
+      color: #04151f;
+      text-decoration: none;
+      font-size: 0.83rem;
+      font-weight: 800;
+      padding: 10px 14px;
+      border-radius: 10px;
+    }
+
+    /* Search Bar Utama */
+    .hs-search-bar-wrap {
+      background: rgba(255, 255, 255, 0.98);
+      border-radius: 16px;
+      padding: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 14px 34px rgba(4, 15, 34, 0.32);
+    }
+
+    .hs-search-input {
+      flex: 1;
+      border: none;
+      background: transparent;
+      padding: 10px 14px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--hs-navy-dark);
+    }
+
+    .hs-search-input:focus {
+      outline: none;
+    }
+
+    .hs-btn-search {
+      background: linear-gradient(135deg, #0a1f3d 0%, #059669 100%);
+      color: #ffffff;
+      border: none;
+      padding: 12px 22px;
+      border-radius: 11px;
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .hs-btn-search:hover {
+      opacity: 0.94;
+    }
+
+    /* ======================================================================
+       3. SPLIT-SCREEN WORKSPACE: KIRI (KATALOG 3x3) | KANAN (WEBGIS TIPE A)
+       ====================================================================== */
+    .hs-workspace-section {
+      padding: 28px 0 44px;
+    }
+
+    .hs-split-layout {
+      display: grid;
+      grid-template-columns: 1.28fr 0.92fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    /* Panel Kiri: Filter & Katalog 3x3 */
+    .hs-left-catalog-panel {
+      background: var(--hs-surface);
+      border: 1px solid var(--hs-border);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: var(--hs-shadow-sm);
+    }
+
+    .hs-catalog-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .hs-catalog-top h2 {
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: var(--hs-navy-dark);
+    }
+
+    .hs-catalog-count-pill {
+      background: var(--hs-emerald-soft);
+      border: 1px solid #a7f3d0;
+      color: #065f46;
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 5px 11px;
+      border-radius: 99px;
+    }
+
+    /* Simple Filter Bar (Provinsi, Kecamatan, Tipe Properti) */
+    .hs-simple-filters {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr) auto;
+      gap: 9px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 10px;
+      margin-bottom: 18px;
+    }
+
+    .hs-filter-select {
+      width: 100%;
+      padding: 8px 10px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--hs-navy-dark);
+      background: #ffffff;
+      border: 1.5px solid var(--hs-border);
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .hs-filter-select:focus {
+      outline: none;
+      border-color: var(--hs-emerald);
+    }
+
+    .hs-btn-reset-filter {
+      background: #e2e8f0;
+      color: var(--hs-navy-dark);
+      border: none;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .hs-btn-reset-filter:hover {
+      background: #cbd5e1;
+    }
+
+    /* Grid Kartu 3 x 3 */
+    .hs-grid-3x3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .hs-prop-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .hs-prop-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--hs-emerald);
+      box-shadow: var(--hs-shadow-md);
+    }
+
+    .hs-card-thumb {
+      position: relative;
+      height: 142px;
+      background: #0f172a;
+      overflow: hidden;
+    }
+
+    .hs-card-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .hs-prop-card:hover .hs-card-thumb img {
+      transform: scale(1.04);
+    }
+
+    .hs-card-status {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      font-size: 0.64rem;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 6px;
+      text-transform: uppercase;
+    }
+
+    .hs-card-status.tersedia {
+      background: #10b981;
+      color: #04151f;
+    }
+
+    .hs-card-status.closed {
+      background: #ef4444;
+      color: #ffffff;
+    }
+
+    .hs-card-fp-pill {
+      position: absolute;
+      bottom: 8px;
+      right: 8px;
+      background: rgba(4, 15, 34, 0.84);
+      border: 1px solid rgba(110, 231, 183, 0.5);
+      color: #6ee7b7;
+      font-size: 0.67rem;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 99px;
+    }
+
+    .hs-card-body {
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .hs-card-type {
+      font-size: 0.67rem;
+      font-weight: 700;
+      color: var(--hs-emerald-dark);
+      margin-bottom: 3px;
+    }
+
+    .hs-card-price {
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: var(--hs-navy-dark);
+      margin-bottom: 4px;
+    }
+
+    .hs-card-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--hs-text);
+      line-height: 1.35;
+      margin-bottom: 5px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .hs-card-loc {
+      font-size: 0.72rem;
+      color: var(--hs-muted);
+      margin-bottom: 8px;
+    }
+
+    .hs-card-footer-hint {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px dashed #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.69rem;
+      font-weight: 700;
+      color: var(--hs-navy-mid);
+    }
+
+    /* Pagination 3x3 */
+    .hs-pagination-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 12px;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    .hs-page-info {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--hs-muted);
+    }
+
+    .hs-page-btns {
+      display: flex;
+      gap: 8px;
+    }
+
+    .hs-btn-page {
+      background: #0a1f3d;
+      color: #ffffff;
+      border: none;
+      padding: 9px 15px;
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .hs-btn-page.next {
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+      color: #04151f;
+    }
+
+    .hs-btn-page:disabled {
+      opacity: 0.42;
+      cursor: not-allowed;
+    }
+
+    /* Panel Kanan: WebGIS Tipe A + Price Analyzer */
+    .hs-right-webgis-panel {
+      position: sticky;
+      top: 82px;
+      background: var(--hs-surface);
+      border: 1px solid var(--hs-border);
+      border-top: 4px solid var(--hs-navy-dark);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: var(--hs-shadow-md);
+    }
+
+    .hs-webgis-header {
+      background: linear-gradient(90deg, #06152d 0%, #0d2b57 65%, #065f46 100%);
+      color: #ffffff;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .hs-webgis-header h3 {
+      font-size: 0.96rem;
+      font-weight: 800;
+    }
+
+    .hs-webgis-header small {
+      display: block;
+      font-size: 0.72rem;
+      color: #6ee7b7;
+    }
+
+    .hs-pa-toggle-btn {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(110, 231, 183, 0.55);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 6px 11px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .hs-pa-toggle-btn.active {
+      background: #10b981;
+      color: #04151f;
+    }
+
+    #hs-teaser-map {
+      width: 100%;
+      height: 500px;
+      z-index: 1;
+    }
+
+    .hs-price-analyzer-legend {
+      padding: 12px 16px;
+      background: #f8fafc;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    .hs-pa-title {
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--hs-navy-dark);
+      margin-bottom: 7px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .hs-pa-tiers {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 7px;
+      margin-bottom: 7px;
+    }
+
+    .hs-pa-tier {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      padding: 5px 8px;
+      border-radius: 7px;
+      font-size: 0.71rem;
+      font-weight: 700;
+    }
+
+    .hs-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .hs-dot.murah {
+      background: #10b981;
+    }
+
+    .hs-dot.sedang {
+      background: #f59e0b;
+    }
+
+    .hs-dot.mahal {
+      background: #ef4444;
+    }
+
+    .hs-pa-hint {
+      font-size: 0.71rem;
+      color: var(--hs-muted);
+    }
+
+    /* Styling Leaflet Pop-up Clickable -> Redirect ke Login */
+    .hs-map-popup-clickable {
+      cursor: pointer;
+      font-family: "Inter", sans-serif;
+      width: 215px;
+    }
+
+    .hs-map-popup-clickable img {
+      width: 100%;
+      height: 96px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 7px;
+      display: block;
+    }
+
+    .hs-map-popup-clickable .pop-badge {
+      display: inline-block;
+      font-size: 0.65rem;
+      font-weight: 800;
+      background: #ecfdf5;
+      color: #065f46;
+      padding: 2px 7px;
+      border-radius: 5px;
+      margin-bottom: 4px;
+    }
+
+    .hs-map-popup-clickable h4 {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: #06152d;
+      margin-bottom: 3px;
+      line-height: 1.3;
+    }
+
+    .hs-map-popup-clickable .pop-price {
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: #059669;
+      margin-bottom: 4px;
+    }
+
+    .hs-map-popup-clickable .pop-cta {
+      display: block;
+      text-align: center;
+      background: linear-gradient(135deg, #0a1f3d 0%, #059669 100%);
+      color: #ffffff;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 6px 8px;
+      border-radius: 7px;
+      margin-top: 6px;
+    }
+
+    /* ======================================================================
+       4. INSTAGRAM-STYLE LIGHTBOX MODAL (GAMBAR KIRI + DETAIL KANAN)
+       ====================================================================== */
+    .hs-ig-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(4, 15, 34, 0.78);
+      backdrop-filter: blur(5px);
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .hs-ig-modal {
+      background: #ffffff;
+      width: 100%;
+      max-width: 960px;
+      max-height: 90vh;
+      border-radius: 18px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      box-shadow: var(--hs-shadow-lg);
+      position: relative;
+    }
+
+    .hs-ig-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(4, 15, 34, 0.78);
+      color: #ffffff;
+      border: none;
+      font-size: 1rem;
+      font-weight: 800;
+      cursor: pointer;
+      z-index: 10;
+    }
+
+    .hs-ig-media {
+      background: #040f22;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 440px;
+    }
+
+    .hs-ig-media img {
+      width: 100%;
+      height: 100%;
+      max-height: 90vh;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hs-ig-media-overlay {
+      position: absolute;
+      bottom: 14px;
+      left: 14px;
+      right: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .hs-ig-pill-dark {
+      background: rgba(4, 15, 34, 0.84);
+      border: 1px solid rgba(110, 231, 183, 0.5);
+      color: #6ee7b7;
+      font-size: 0.73rem;
+      font-weight: 800;
+      padding: 5px 11px;
+      border-radius: 99px;
+    }
+
+    .hs-ig-content {
+      display: flex;
+      flex-direction: column;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 20px 22px;
+    }
+
+    .hs-ig-author-bar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #e2e8f0;
+      margin-bottom: 14px;
+    }
+
+    .hs-ig-avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #0a1f3d 0%, #059669 100%);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .hs-ig-author-bar strong {
+      display: block;
+      font-size: 0.84rem;
+      color: var(--hs-navy-dark);
+    }
+
+    .hs-ig-author-bar span {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--hs-emerald-dark);
+      font-weight: 700;
+    }
+
+    .hs-ig-title {
+      font-size: 1.14rem;
+      font-weight: 800;
+      color: var(--hs-navy-dark);
+      line-height: 1.3;
+      margin-bottom: 6px;
+    }
+
+    .hs-ig-price {
+      font-size: 1.26rem;
+      font-weight: 800;
+      color: var(--hs-emerald-dark);
+      margin-bottom: 10px;
+    }
+
+    .hs-ig-desc {
+      font-size: 0.82rem;
+      color: var(--hs-text);
+      line-height: 1.55;
+      margin-bottom: 14px;
+    }
+
+    .hs-ig-specs-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 12px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      margin-bottom: 14px;
+    }
+
+    .hs-ig-spec-item small {
+      display: block;
+      font-size: 0.68rem;
+      color: var(--hs-muted);
+      font-weight: 600;
+    }
+
+    .hs-ig-spec-item strong {
+      font-size: 0.8rem;
+      color: var(--hs-navy-dark);
+    }
+
+    .hs-ig-lock-notice {
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      border-radius: 11px;
+      padding: 11px 12px;
+      font-size: 0.77rem;
+      color: #065f46;
+      line-height: 1.48;
+      margin-bottom: 14px;
+    }
+
+    .hs-btn-ig-register {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      background: linear-gradient(135deg, #10b981 0%, #046c4e 100%);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 800;
+      padding: 13px 16px;
+      border-radius: 11px;
+      box-shadow: 0 8px 20px rgba(5, 150, 105, 0.3);
       text-align: center;
     }
-    a {
-      color: #0f4c81;
-      font-weight: 600;
-      text-decoration: none;
+
+    .hs-btn-ig-register:hover {
+      opacity: 0.94;
     }
-    a:hover {
-      text-decoration: underline;
+
+    /* ======================================================================
+       5. BOTTOM DEVELOPER CTA SECTION
+       ====================================================================== */
+    .hs-dev-cta-section {
+      padding: 10px 0 56px;
+    }
+
+    .hs-dev-cta-box {
+      background: linear-gradient(128deg, #040f22 0%, #0b2852 55%, #065f46 100%);
+      border: 2px solid var(--hs-emerald);
+      border-radius: 22px;
+      padding: 36px 38px;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      flex-wrap: wrap;
+      box-shadow: var(--hs-shadow-md);
+    }
+
+    .hs-dev-cta-text {
+      max-width: 780px;
+    }
+
+    .hs-dev-eyebrow {
+      display: inline-block;
+      background: #fbbf24;
+      color: #04151f;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 4px 11px;
+      border-radius: 99px;
+      margin-bottom: 11px;
+    }
+
+    .hs-dev-cta-text h2 {
+      font-size: 1.64rem;
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+
+    .hs-dev-cta-text p {
+      font-size: 0.92rem;
+      color: #d1fae5;
+      line-height: 1.62;
+      margin-bottom: 14px;
+    }
+
+    .hs-dev-perks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.79rem;
+      font-weight: 700;
+      color: #6ee7b7;
+    }
+
+    .hs-dev-cta-action {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hs-btn-dev-register {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #34d399 0%, #059669 100%);
+      color: #04151f;
+      text-decoration: none;
+      font-size: 0.94rem;
+      font-weight: 800;
+      padding: 15px 26px;
+      border-radius: 12px;
+      box-shadow: 0 10px 26px rgba(16, 185, 129, 0.36);
+      white-space: nowrap;
+      transition: transform 0.15s ease;
+    }
+
+    .hs-btn-dev-register:hover {
+      transform: translateY(-2px);
+    }
+
+    .hs-dev-cta-action small {
+      font-size: 0.74rem;
+      color: #cbd5e1;
+    }
+
+    /* ======================================================================
+       6. SIMPLE FOOTER TEASER
+       ====================================================================== */
+    .hs-teaser-footer {
+      background: #040f22;
+      color: #94a3b8;
+      border-top: 1px solid rgba(110, 231, 183, 0.22);
+      padding: 22px 0;
+      font-size: 0.8rem;
+    }
+
+    .hs-footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .hs-footer-inner strong {
+      color: #ffffff;
+    }
+
+    /* ======================================================================
+       RESPONSIVE BREAKPOINTS
+       ====================================================================== */
+    @media (max-width: 1140px) {
+      .hs-split-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .hs-right-webgis-panel {
+        position: static;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .hs-hero-top-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hs-grid-3x3 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .hs-ig-modal {
+        grid-template-columns: 1fr;
+        max-height: 92vh;
+        overflow-y: auto;
+      }
+
+      .hs-ig-media {
+        min-height: 240px;
+        max-height: 300px;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .hs-welcome-hero h1 {
+        font-size: 1.54rem;
+      }
+
+      .hs-simple-filters,
+      .hs-grid-3x3 {
+        grid-template-columns: 1fr;
+      }
+
+      .hs-search-bar-wrap {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .hs-dev-cta-box {
+        padding: 26px 22px;
+      }
     }
   </style>
 </head>
 <body>
-  <div>
-    <p>Mengarahkan ke platform <strong>HuniScope AI</strong>...</p>
-    <p><a href="pages/beranda/index.html">Klik di sini jika halaman tidak berpindah otomatis</a></p>
+
+  <!-- ======================================================================
+       1. TOP NAVBAR TEASER
+       ====================================================================== -->
+  <header class="hs-teaser-nav">
+    <div class="hs-container hs-nav-inner">
+      <a href="./index.html" class="hs-brand">
+        <div class="hs-brand-logo">HS</div>
+        <div class="hs-brand-text">
+          <strong>HuniScope AI</strong>
+          <small>Property GeoAI Marketplace &bull; beta.huniscope.id</small>
+        </div>
+      </a>
+
+      <div class="hs-nav-actions">
+        <span class="hs-beta-tag">🛰️ GeoAI Public Preview</span>
+        <a href="pages/login/index.html" id="hs-nav-auth-btn" class="hs-btn-nav-login">
+          Masuk / Daftar Gratis &rarr;
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================================================================
+       2. WELCOME HERO BANNER & SEARCH BAR
+       ====================================================================== -->
+  <section class="hs-welcome-hero">
+    <div class="hs-container">
+      <div class="hs-hero-top-grid">
+        <div>
+          <div class="hs-welcome-pill">
+            <span>👋 SELAMAT DATANG DI BETA.HUNISCOPE.ID</span>
+          </div>
+          <h1>
+            Beli Properti &amp; Lahan Bukan Lagi Soal <span>&ldquo;Katanya&rdquo;</span>, Tapi <span>&ldquo;Nyatanya&rdquo;</span> Berbasis Data Sains Geospasial
+          </h1>
+          <p class="hs-welcome-desc">
+            Selamat datang di <strong>HuniScope AI</strong>—platform marketplace properti pertama yang memadukan penginderaan jauh satelit, kecerdasan buatan, dan pemodelan iklim. Sebelum memutuskan membeli rumah, kos, ruko, atau tanah, Anda dapat langsung mengecek <strong>potensi 7 risiko bencana</strong> (banjir, gempa, banjir bandang, longsor, erupsi, likuifaksi, angin kencang), kualitas udara &amp; air, kewajaran harga pasar, hingga fitur <strong>WebGIS Inspeksi Lahan</strong> khusus bagi warga maupun pengembang yang ingin membeli lahan atau membangun proyek!
+          </p>
+          <div class="hs-feature-pills">
+            <span class="hs-f-pill">🛡️ Audit 7 Risiko Bencana</span>
+            <span class="hs-f-pill">🛰️ Huniscope Fingerprint (16 Indikator)</span>
+            <span class="hs-f-pill">🗺️ WebGIS Inspeksi Lahan &amp; Proyeksi 2100</span>
+            <span class="hs-f-pill">🏦 Simulasi KPR Bank BTN</span>
+          </div>
+        </div>
+
+        <div class="hs-hero-spill-card">
+          <span class="hs-spill-tag">APA YANG BISA ANDA CEK DI SINI?</span>
+          <h2>Intelijen Lokasi Lengkap Sebelum Transaksi</h2>
+          <ul class="hs-spill-list">
+            <li>✅ <strong>Cek 7 Bahaya Bencana &amp; Iklim Mikro:</strong> Ketahui elevasi rawan banjir, kerentanan gempa, hingga kualitas udara di sekitar aset.</li>
+            <li>✅ <strong>Inspeksi Lahan Warga &amp; Developer:</strong> Uji kesesuaian tata ruang, pertumbuhan kawasan, dan valuasi tanah Rp/m&sup2; hingga 2100.</li>
+            <li>✅ <strong>Price Analyzer Kecamatan:</strong> Pantau peta sebaran zona harga murah, sedang, dan mahal secara transparan.</li>
+          </ul>
+          <a href="pages/login/index.html" class="hs-btn-spill-cta">
+            🔓 Masuk ke Pendaftaran untuk Akses Penuh &rarr;
+          </a>
+        </div>
+      </div>
+
+      <!-- Search Bar Utama -->
+      <div class="hs-search-bar-wrap">
+        <input
+          type="text"
+          id="hs-teaser-search"
+          class="hs-search-input"
+          placeholder="🔍 Cari nama perumahan, lahan kavling, kos, kecamatan (misal: Panakkukang, Tebet, Gowa), atau pengembang..."
+        />
+        <button type="button" id="hs-btn-teaser-search" class="hs-btn-search">
+          Cari Properti &amp; Lahan
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       3. SPLIT-SCREEN WORKSPACE: KIRI (KATALOG 3x3) | KANAN (WEBGIS TIPE A)
+       ====================================================================== -->
+  <main class="hs-workspace-section">
+    <div class="hs-container">
+      <div class="hs-split-layout">
+        <!-- PANEL KIRI: KATALOG PROPERTI 3x3 + SIMPLE FILTER -->
+        <section class="hs-left-catalog-panel" aria-label="Katalog Properti Terkurasi">
+          <div class="hs-catalog-top">
+            <h2>🏠 Katalog Properti &amp; Lahan Terverifikasi</h2>
+            <span class="hs-catalog-count-pill" id="hs-teaser-total-count">Memuat aset...</span>
+          </div>
+
+          <!-- Simple Filter: Provinsi, Kecamatan, Tipe Properti -->
+          <div class="hs-simple-filters">
+            <select id="hs-filter-provinsi" class="hs-filter-select" aria-label="Filter Provinsi">
+              <option value="all">Semua Provinsi</option>
+            </select>
+
+            <select id="hs-filter-kecamatan" class="hs-filter-select" aria-label="Filter Kecamatan">
+              <option value="all">Semua Kecamatan</option>
+            </select>
+
+            <select id="hs-filter-tipe" class="hs-filter-select" aria-label="Filter Tipe Properti">
+              <option value="all">Semua Tipe Properti</option>
+            </select>
+
+            <button type="button" id="hs-btn-reset-filters" class="hs-btn-reset-filter">
+              Reset
+            </button>
+          </div>
+
+          <!-- Grid 3 x 3 (9 Card per Halaman) -->
+          <div class="hs-grid-3x3" id="hs-teaser-cards-grid">
+            <!-- Diisi otomatis oleh JavaScript -->
+          </div>
+
+          <!-- Navigasi Halaman (Next / Prev) -->
+          <div class="hs-pagination-bar">
+            <span class="hs-page-info" id="hs-pagination-info">Halaman 1 dari 1</span>
+            <div class="hs-page-btns">
+              <button type="button" id="hs-btn-prev-page" class="hs-btn-page" disabled>
+                &larr; Sebelumnya
+              </button>
+              <button type="button" id="hs-btn-next-page" class="hs-btn-page next">
+                Next (Lihat Properti Lainnya) &rarr;
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- PANEL KANAN: WEBGIS TIPE A + PRICE ANALYZER + BALON PIN -->
+        <aside class="hs-right-webgis-panel" aria-label="WebGIS Tipe A dan Price Analyzer">
+          <div class="hs-webgis-header">
+            <div>
+              <h3>🗺️ WebGIS Tipe A &bull; Price Analyzer</h3>
+              <small>Klik balon pin informasi di peta untuk masuk ke pendaftaran &amp; buka data penuh</small>
+            </div>
+            <button type="button" id="hs-btn-toggle-pa" class="hs-pa-toggle-btn active">
+              📊 Price Analyzer: ON
+            </button>
+          </div>
+
+          <div id="hs-teaser-map"></div>
+
+          <div class="hs-price-analyzer-legend">
+            <div class="hs-pa-title">
+              <span>Dominansi Kelas Harga Kecamatan (Price Analyzer):</span>
+              <span>H3 Privacy Grid</span>
+            </div>
+            <div class="hs-pa-tiers">
+              <div class="hs-pa-tier"><span class="hs-dot murah"></span> Harga Murah</div>
+              <div class="hs-pa-tier"><span class="hs-dot sedang"></span> Harga Sedang</div>
+              <div class="hs-pa-tier"><span class="hs-dot mahal"></span> Harga Mahal</div>
+            </div>
+            <p class="hs-pa-hint">
+              💡 Klik ikon pin properti pada peta lalu klik balon informasinya untuk langsung menuju halaman Pendaftaran / Login.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- ======================================================================
+       4. BOTTOM CTA UNTUK PARA PENGEMBANG (DEVELOPER)
+       ====================================================================== -->
+  <section class="hs-dev-cta-section">
+    <div class="hs-container">
+      <div class="hs-dev-cta-box">
+        <div class="hs-dev-cta-text">
+          <span class="hs-dev-eyebrow">🏢 KHUSUS PENGEMBANG PROPERTI, AGEN &amp; PEMILIK LAHAN</span>
+          <h2>Punya Proyek Perumahan, Kavling, atau Aset Komersial? Tingkatkan Nilai Jualnya di HuniScope AI!</h2>
+          <p>
+            Jangan biarkan proyek berkualitas Anda tenggelam oleh perang harga tanpa bukti! Dengan bergabung di <strong>HuniScope AI</strong>, setiap proyek Anda dibekali sertifikat spasial <em>Huniscope Fingerprint</em>, peta cetak resolusi tinggi <strong>Spatial Marketing Kit</strong> berlogo proyek untuk brosur &amp; Instagram, perlindungan titik persil dalam <strong>1 Sel Heksagon H3</strong> agar bebas perantara liar, serta jalur simulasi <strong>KPR Bank BTN</strong> langsung bagi calon pembeli Anda.
+          </p>
+          <div class="hs-dev-perks">
+            <span>🎉 Promo Peluncuran: GRATIS Biaya Iklan Dasar</span>
+            <span>🎨 Tersedia Spatial Marketing Kit (PDF/PNG)</span>
+            <span>🏦 Terhubung ke Lead KPR Bank BTN</span>
+          </div>
+        </div>
+
+        <div class="hs-dev-cta-action">
+          <a href="pages/login/index.html" class="hs-btn-dev-register">
+            🚀 Masuk ke Pendaftaran &rarr;
+          </a>
+          <small>Daftar sebagai Mitra Pengembang atau Pemilik Aset dalam 1 menit</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       5. FOOTER RINGKAS
+       ====================================================================== -->
+  <footer class="hs-teaser-footer">
+    <div class="hs-container hs-footer-inner">
+      <div>
+        <strong>HuniScope AI (beta.huniscope.id)</strong> &mdash; Property GeoAI Marketplace &amp; Land Intelligence System.
+      </div>
+      <div>
+        &copy; 2026 HuniScope AI &bull; DKI Jakarta &amp; Sulawesi Selatan
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       6. INSTAGRAM-STYLE LIGHTBOX MODAL (GAMBAR KIRI + RANGKUMAN DETAIL KANAN)
+       ====================================================================== -->
+  <div class="hs-ig-backdrop" id="hs-ig-modal-backdrop" hidden>
+    <div class="hs-ig-modal" role="dialog" aria-modal="true" aria-labelledby="hs-ig-modal-title">
+      <button type="button" class="hs-ig-close" id="hs-ig-modal-close" aria-label="Tutup pratinjau">&times;</button>
+
+      <!-- Kolom Kiri: Gambar Utama Properti -->
+      <div class="hs-ig-media">
+        <img id="hs-ig-img" src="" alt="Foto Properti" />
+        <div class="hs-ig-media-overlay">
+          <span class="hs-ig-pill-dark" id="hs-ig-status-pill">TERSEDIA</span>
+          <span class="hs-ig-pill-dark" id="hs-ig-fp-pill">🛰️ Fingerprint: 8.8 / 10</span>
+        </div>
+      </div>
+
+      <!-- Kolom Kanan: Rangkuman Informasi Detail & CTA Masuk ke Pendaftaran -->
+      <div class="hs-ig-content">
+        <div class="hs-ig-author-bar">
+          <div class="hs-ig-avatar" id="hs-ig-avatar">🏢</div>
+          <div>
+            <strong id="hs-ig-owner">Mitra Pengembang Terverifikasi</strong>
+            <span id="hs-ig-loc">📍 Kec. -, Provinsi -</span>
+          </div>
+        </div>
+
+        <h3 class="hs-ig-title" id="hs-ig-modal-title">Nama Properti</h3>
+        <div class="hs-ig-price" id="hs-ig-price">Rp 0</div>
+        <p class="hs-ig-desc" id="hs-ig-desc">Deskripsi singkat properti.</p>
+
+        <div class="hs-ig-specs-box" id="hs-ig-specs-grid">
+          <!-- Diisi otomatis oleh JavaScript -->
+        </div>
+
+        <div class="hs-ig-lock-notice">
+          🔒 <strong>Ingin melihat datanya full?</strong> Masuk ke Pendaftaran untuk membuka rincian <strong>16 indikator mitigasi 7 bencana</strong>, estimasi rute fasilitas terdekat, analisis kewajaran <em>AI Market Price</em>, proyeksi nilai 2030–2100, serta simulasi KPR Bank BTN.
+        </div>
+
+        <a href="pages/login/index.html" class="hs-btn-ig-register">
+          Masuk ke Pendaftaran &rarr;
+        </a>
+      </div>
+    </div>
   </div>
 
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <script>
-    window.location.replace("pages/beranda/index.html");
+    (() => {
+      const LISTINGS_URL = "shared/data/listings.json";
+      const LOGIN_URL = "pages/login/index.html";
+      const BERANDA_URL = "pages/beranda/index.html";
+      const ITEMS_PER_PAGE = 9; // Grid 3 x 3
+
+      let allListings = [];
+      let filteredListings = [];
+      let currentPage = 1;
+      let map = null;
+      let markersLayer = null;
+      let priceAnalyzerLayer = null;
+      let isPriceAnalyzerOn = true;
+
+      // Cek jika user sudah punya sesi aktif -> ubah tombol header jadi pintasan ke Beranda
+      try {
+        const existingUser = localStorage.getItem("huniscope_user");
+        const navAuthBtn = document.getElementById("hs-nav-auth-btn");
+        if (existingUser && navAuthBtn) {
+          navAuthBtn.href = BERANDA_URL;
+          navAuthBtn.textContent = "Masuk ke Dashboard Beranda →";
+        }
+      } catch (e) {
+        // Abaikan jika localStorage tidak tersedia
+      }
+
+      function escapeHtml(str) {
+        return String(str ?? "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function formatRupiah(num) {
+        const val = Math.round(Number(num) || 0);
+        return `Rp ${val.toLocaleString("id-ID")}`;
+      }
+
+      /* ====================================================================
+         1. INISIALISASI FILTER PROVINSI, KECAMATAN & TIPE PROPERTI
+         ==================================================================== */
+      const searchInput = document.getElementById("hs-teaser-search");
+      const searchBtn = document.getElementById("hs-btn-teaser-search");
+      const provSelect = document.getElementById("hs-filter-provinsi");
+      const kecSelect = document.getElementById("hs-filter-kecamatan");
+      const tipeSelect = document.getElementById("hs-filter-tipe");
+      const resetBtn = document.getElementById("hs-btn-reset-filters");
+
+      function populateFilterOptions(listings) {
+        const provinces = Array.from(
+          new Set(listings.map((x) => x.lokasi?.provinsi).filter(Boolean))
+        ).sort();
+
+        const types = Array.from(
+          new Set(listings.map((x) => x.tipe_properti).filter(Boolean))
+        ).sort();
+
+        if (provSelect) {
+          provSelect.innerHTML = `<option value="all">Semua Provinsi</option>`;
+          provinces.forEach((p) => {
+            const opt = document.createElement("option");
+            opt.value = p;
+            opt.textContent = p;
+            provSelect.appendChild(opt);
+          });
+        }
+
+        if (tipeSelect) {
+          tipeSelect.innerHTML = `<option value="all">Semua Tipe Properti</option>`;
+          types.forEach((t) => {
+            const opt = document.createElement("option");
+            opt.value = t;
+            opt.textContent = t;
+            tipeSelect.appendChild(opt);
+          });
+        }
+
+        updateKecamatanOptions(listings, "all");
+      }
+
+      function updateKecamatanOptions(listings, selectedProv) {
+        if (!kecSelect) return;
+        const pool =
+          selectedProv === "all"
+            ? listings
+            : listings.filter((x) => x.lokasi?.provinsi === selectedProv);
+
+        const kecamatans = Array.from(
+          new Set(pool.map((x) => x.lokasi?.kecamatan).filter(Boolean))
+        ).sort();
+
+        kecSelect.innerHTML = `<option value="all">Semua Kecamatan</option>`;
+        kecamatans.forEach((k) => {
+          const opt = document.createElement("option");
+          opt.value = k;
+          opt.textContent = `Kec. ${k}`;
+          kecSelect.appendChild(opt);
+        });
+      }
+
+      function applyFilters(resetPage = true) {
+        const q = (searchInput?.value || "").trim().toLowerCase();
+        const prov = provSelect?.value || "all";
+        const kec = kecSelect?.value || "all";
+        const tipe = tipeSelect?.value || "all";
+
+        filteredListings = allListings.filter((item) => {
+          if (prov !== "all" && item.lokasi?.provinsi !== prov) return false;
+          if (kec !== "all" && item.lokasi?.kecamatan !== kec) return false;
+          if (tipe !== "all" && item.tipe_properti !== tipe) return false;
+
+          if (q) {
+            const haystack = [
+              item.nama_properti,
+              item.tipe_properti,
+              item.tipe_komersil,
+              item.lokasi?.kecamatan,
+              item.lokasi?.kabupaten_kota,
+              item.lokasi?.provinsi,
+              item.spesifikasi?.developer_pemilik
+            ]
+              .filter(Boolean)
+              .join(" ")
+              .toLowerCase();
+
+            if (!haystack.includes(q)) return false;
+          }
+
+          return true;
+        });
+
+        if (resetPage) currentPage = 1;
+        renderCardsGrid();
+        renderMapMarkers(filteredListings);
+      }
+
+      /* ====================================================================
+         2. RENDER GRID 3 x 3 (9 KARTU PER HALAMAN) + PAGINATION
+         ==================================================================== */
+      function renderCardsGrid() {
+        const gridEl = document.getElementById("hs-teaser-cards-grid");
+        const totalPill = document.getElementById("hs-teaser-total-count");
+        const pageInfo = document.getElementById("hs-pagination-info");
+        const prevBtn = document.getElementById("hs-btn-prev-page");
+        const nextBtn = document.getElementById("hs-btn-next-page");
+
+        if (!gridEl) return;
+
+        const totalItems = filteredListings.length;
+        const totalPages = Math.max(1, Math.ceil(totalItems / ITEMS_PER_PAGE));
+        if (currentPage > totalPages) currentPage = totalPages;
+
+        const startIdx = (currentPage - 1) * ITEMS_PER_PAGE;
+        const pageSlice = filteredListings.slice(startIdx, startIdx + ITEMS_PER_PAGE);
+
+        if (totalPill) {
+          totalPill.textContent = `${totalItems} Properti Tersedia & Terarsip`;
+        }
+
+        if (pageInfo) {
+          pageInfo.textContent = `Halaman ${currentPage} dari ${totalPages} (Menampilkan ${pageSlice.length} dari ${totalItems} aset)`;
+        }
+
+        if (prevBtn) prevBtn.disabled = currentPage <= 1;
+        if (nextBtn) nextBtn.disabled = currentPage >= totalPages;
+
+        if (!pageSlice.length) {
+          gridEl.innerHTML = `
+            <div style="grid-column:1/-1; text-align:center; padding:36px 16px; color:#64748b; font-size:0.88rem;">
+              Tidak ada properti yang cocok dengan pencarian atau filter Anda. Silakan klik <strong>Reset</strong>.
+            </div>
+          `;
+          return;
+        }
+
+        gridEl.innerHTML = pageSlice
+          .map((item) => {
+            const isClosed = String(item.status || "").toLowerCase() === "closed";
+            const fpScore = item.huniscope_fingerprint?.skor_livability_total ?? 8.5;
+            return `
+              <article class="hs-prop-card" data-id="${escapeHtml(item.id)}">
+                <div class="hs-card-thumb">
+                  <img
+                    src="${escapeHtml(item.gambar)}"
+                    alt="${escapeHtml(item.nama_properti)}"
+                    loading="lazy"
+                    onerror="this.onerror=null; this.src='${escapeHtml(item.fallback_gambar || "")}';"
+                  />
+                  <span class="hs-card-status ${isClosed ? "closed" : "tersedia"}">
+                    ${isClosed ? "CLOSED" : "TERSEDIA"}
+                  </span>
+                  <span class="hs-card-fp-pill">🛰️ ${fpScore}/10</span>
+                </div>
+                <div class="hs-card-body">
+                  <div class="hs-card-type">${escapeHtml(item.tipe_properti)} &bull; ${escapeHtml(item.tipe_komersil)}</div>
+                  <div class="hs-card-price">${escapeHtml(item.harga_label || formatRupiah(item.harga))}</div>
+                  <h3 class="hs-card-title">${escapeHtml(item.nama_properti)}</h3>
+                  <div class="hs-card-loc">📍 Kec. ${escapeHtml(item.lokasi?.kecamatan || "-")}, ${escapeHtml(item.lokasi?.provinsi || "-")}</div>
+                  <div class="hs-card-footer-hint">
+                    <span>Klik untuk Pratinjau</span>
+                    <span>Lihat Detail &rarr;</span>
+                  </div>
+                </div>
+              </article>
+            `;
+          })
+          .join("");
+
+        gridEl.querySelectorAll(".hs-prop-card").forEach((card) => {
+          card.addEventListener("click", () => {
+            const targetId = card.dataset.id;
+            const found = allListings.find((x) => String(x.id) === String(targetId));
+            if (found) openInstagramModal(found);
+          });
+        });
+      }
+
+      /* ====================================================================
+         3. INSTAGRAM-STYLE LIGHTBOX POP-UP MODAL
+         ==================================================================== */
+      function openInstagramModal(item) {
+        const backdrop = document.getElementById("hs-ig-modal-backdrop");
+        if (!backdrop) return;
+
+        const spec = item.spesifikasi || {};
+        const fp = item.huniscope_fingerprint || {};
+        const isClosed = String(item.status || "").toLowerCase() === "closed";
+
+        const imgEl = document.getElementById("hs-ig-img");
+        if (imgEl) {
+          imgEl.src = item.gambar || "";
+          imgEl.alt = item.nama_properti;
+          imgEl.onerror = function () {
+            this.onerror = null;
+            if (item.fallback_gambar) this.src = item.fallback_gambar;
+          };
+        }
+
+        const ownerName =
+          spec.developer_pemilik ||
+          item.kontak_penjual?.nama ||
+          "Mitra Pengembang HuniScope AI";
+        const isCorporate = /\b(pt|cv|tbk|developer|land)\b/i.test(ownerName);
+
+        document.getElementById("hs-ig-avatar").textContent = isCorporate ? "🏢" : "👤";
+        document.getElementById("hs-ig-owner").textContent = ownerName;
+        document.getElementById("hs-ig-loc").textContent =
+          `📍 Kec. ${item.lokasi?.kecamatan || "-"}, ${item.lokasi?.provinsi || "-"}`;
+        document.getElementById("hs-ig-status-pill").textContent = isClosed
+          ? "CLOSED (TERJUAL / TERSEWA)"
+          : "TERSEDIA";
+        document.getElementById("hs-ig-fp-pill").textContent =
+          `🛰️ Huniscope Fingerprint: ${fp.skor_livability_total ?? 8.5} / 10`;
+
+        document.getElementById("hs-ig-modal-title").textContent = item.nama_properti;
+        document.getElementById("hs-ig-price").textContent =
+          item.harga_label || formatRupiah(item.harga);
+        document.getElementById("hs-ig-desc").textContent =
+          spec.deskripsi ||
+          item.deskripsi ||
+          "Aset terverifikasi geospasial HuniScope AI dengan perlindungan zona privasi 1 Sel Heksagon H3.";
+
+        const banjirObj = fp.risiko_banjir;
+        const banjirLabel =
+          banjirObj && typeof banjirObj === "object"
+            ? `${banjirObj.label} (${banjirObj.skor}/10)`
+            : banjirObj || "Terverifikasi";
+
+        const specsHtml = [
+          {
+            label: "Tipe & Transaksi",
+            val: `${item.tipe_properti} (${item.tipe_komersil})`
+          },
+          {
+            label: "Legalitas Sertifikat",
+            val: spec.sertifikat || "Terverifikasi"
+          },
+          {
+            label: "Luas Tanah / Bangunan",
+            val: spec.luas_tanah
+              ? `LT ${spec.luas_tanah} m²${spec.luas_bangunan ? ` / LB ${spec.luas_bangunan} m²` : ""}`
+              : spec.luas_unit
+              ? `Unit ${spec.luas_unit} m²`
+              : spec.ukuran_kamar || "Sesuai Spesifikasi"
+          },
+          {
+            label: "Mitigasi Banjir (7 Bencana)",
+            val: banjirLabel
+          },
+          {
+            label: "Kewajaran AI Market Price",
+            val: item.ai_market_price?.status_harga || "Harga Wajar Pasar"
+          },
+          {
+            label: "Proyeksi CAGR s.d. 2100",
+            val: fp.proyeksi_2100?.cagr || "Terkunci (Login untuk lihat)"
+          }
+        ]
+          .map(
+            (s) => `
+              <div class="hs-ig-spec-item">
+                <small>${escapeHtml(s.label)}</small>
+                <strong>${escapeHtml(s.val)}</strong>
+              </div>
+            `
+          )
+          .join("");
+
+        document.getElementById("hs-ig-specs-grid").innerHTML = specsHtml;
+        backdrop.hidden = false;
+      }
+
+      function closeInstagramModal() {
+        const backdrop = document.getElementById("hs-ig-modal-backdrop");
+        if (backdrop) backdrop.hidden = true;
+      }
+
+      /* ====================================================================
+         4. WEBGIS TIPE A (KANAN) + PRICE ANALYZER + BALON PIN -> LOGIN
+         ==================================================================== */
+      function initTeaserWebGis() {
+        const mapEl = document.getElementById("hs-teaser-map");
+        if (!mapEl || typeof L === "undefined") return;
+
+        map = L.map("hs-teaser-map", {
+          center: [-5.1489, 119.4482],
+          zoom: 11,
+          scrollWheelZoom: false
+        });
+
+        L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+          maxZoom: 19,
+          attribution: "&copy; OpenStreetMap | HuniScope AI WebGIS"
+        }).addTo(map);
+
+        priceAnalyzerLayer = L.layerGroup().addTo(map);
+        markersLayer = L.layerGroup().addTo(map);
+
+        document.getElementById("hs-btn-toggle-pa")?.addEventListener("click", (e) => {
+          isPriceAnalyzerOn = !isPriceAnalyzerOn;
+          const btn = e.currentTarget;
+          btn.classList.toggle("active", isPriceAnalyzerOn);
+          btn.textContent = isPriceAnalyzerOn
+            ? "📊 Price Analyzer: ON"
+            : "📊 Price Analyzer: OFF";
+
+          if (isPriceAnalyzerOn) {
+            priceAnalyzerLayer.addTo(map);
+          } else {
+            map.removeLayer(priceAnalyzerLayer);
+          }
+        });
+      }
+
+      function renderPriceAnalyzerZones(listings) {
+        if (!priceAnalyzerLayer) return;
+        priceAnalyzerLayer.clearLayers();
+
+        // Kelompokkan per kecamatan untuk menghitung rata-rata harga & zona warna 3 level
+        const kecMap = new Map();
+        listings.forEach((item) => {
+          if (typeof item.lat !== "number" || typeof item.lng !== "number") return;
+          const kec = item.lokasi?.kecamatan || "Kawasan";
+          if (!kecMap.has(kec)) {
+            kecMap.set(kec, {
+              kec,
+              prov: item.lokasi?.provinsi || "",
+              lats: [],
+              lngs: [],
+              prices: []
+            });
+          }
+          const g = kecMap.get(kec);
+          g.lats.push(item.lat);
+          g.lngs.push(item.lng);
+          g.prices.push(Number(item.harga) || 0);
+        });
+
+        kecMap.forEach((g) => {
+          const avgLat = g.lats.reduce((a, b) => a + b, 0) / g.lats.length;
+          const avgLng = g.lngs.reduce((a, b) => a + b, 0) / g.lngs.length;
+          const avgPrice = g.prices.reduce((a, b) => a + b, 0) / g.prices.length;
+
+          // Klasifikasi 3 Level Price Analyzer: Murah (< 800jt), Sedang (800jt - 2.2M), Mahal (> 2.2M)
+          let color = "#10b981";
+          let tierLabel = "Dominasi Harga Murah / Terjangkau";
+          if (avgPrice > 2_200_000_000) {
+            color = "#ef4444";
+            tierLabel = "Dominasi Harga Mahal / Premium";
+          } else if (avgPrice >= 800_000_000) {
+            color = "#f59e0b";
+            tierLabel = "Dominasi Harga Sedang / Menengah";
+          }
+
+          const zoneCircle = L.circle([avgLat, avgLng], {
+            radius: 1450,
+            color,
+            weight: 2,
+            fillColor: color,
+            fillOpacity: 0.18
+          });
+
+          zoneCircle.bindPopup(`
+            <div class="hs-map-popup-clickable" onclick="window.location.href='${LOGIN_URL}'">
+              <span class="pop-badge">📊 Price Analyzer Kecamatan</span>
+              <h4>Kec. ${escapeHtml(g.kec)} (${escapeHtml(g.prov)})</h4>
+              <div class="pop-price">${escapeHtml(tierLabel)}</div>
+              <small style="color:#475569;">Klik untuk masuk ke pendaftaran &amp; buka matriks harga lengkap.</small>
+              <span class="pop-cta">Masuk ke Pendaftaran &rarr;</span>
+            </div>
+          `);
+
+          priceAnalyzerLayer.addLayer(zoneCircle);
+        });
+      }
+
+      function renderMapMarkers(listings) {
+        if (!map || !markersLayer) return;
+        markersLayer.clearLayers();
+
+        const bounds = [];
+
+        listings.forEach((item) => {
+          if (typeof item.lat !== "number" || typeof item.lng !== "number") return;
+          bounds.push([item.lat, item.lng]);
+
+          const fpScore = item.huniscope_fingerprint?.skor_livability_total ?? 8.5;
+          const isClosed = String(item.status || "").toLowerCase() === "closed";
+
+          const pinIcon = L.divIcon({
+            className: "hs-custom-pin",
+            html: `<div style="background:${isClosed ? "#ef4444" : "#059669"}; color:#ffffff; border:2px solid #ffffff; border-radius:99px; padding:3px 8px; font-size:11px; font-weight:800; box-shadow:0 4px 10px rgba(0,0,0,0.28); white-space:nowrap;">🛰️ ${fpScore}</div>`,
+            iconSize: [54, 24],
+            iconAnchor: [27, 12]
+          });
+
+          const marker = L.marker([item.lat, item.lng], { icon: pinIcon });
+
+          const popupHtml = `
+            <div class="hs-map-popup-clickable" onclick="window.location.href='${LOGIN_URL}'">
+              <img src="${escapeHtml(item.gambar)}" alt="${escapeHtml(item.nama_properti)}" onerror="this.style.display='none';" />
+              <span class="pop-badge">🛰️ Fingerprint ${fpScore}/10 &bull; ${escapeHtml(item.tipe_properti)}</span>
+              <h4>${escapeHtml(item.nama_properti)}</h4>
+              <div class="pop-price">${escapeHtml(item.harga_label || formatRupiah(item.harga))}</div>
+              <small style="color:#475569;">📍 Kec. ${escapeHtml(item.lokasi?.kecamatan || "-")}, ${escapeHtml(item.lokasi?.provinsi || "-")}</small>
+              <span class="pop-cta">🔒 Masuk ke Pendaftaran untuk Detail Full &rarr;</span>
+            </div>
+          `;
+
+          marker.bindPopup(popupHtml, { maxWidth: 240 });
+          markersLayer.addLayer(marker);
+        });
+
+        if (bounds.length) {
+          map.fitBounds(bounds, { padding: [36, 36], maxZoom: 13 });
+        }
+      }
+
+      /* ====================================================================
+         5. EVENT BINDINGS & BOOTSTRAP
+         ==================================================================== */
+      function bindEvents() {
+        searchBtn?.addEventListener("click", () => applyFilters(true));
+        searchInput?.addEventListener("input", () => applyFilters(true));
+
+        provSelect?.addEventListener("change", () => {
+          updateKecamatanOptions(allListings, provSelect.value);
+          applyFilters(true);
+        });
+
+        kecSelect?.addEventListener("change", () => applyFilters(true));
+        tipeSelect?.addEventListener("change", () => applyFilters(true));
+
+        resetBtn?.addEventListener("click", () => {
+          if (searchInput) searchInput.value = "";
+          if (provSelect) provSelect.value = "all";
+          updateKecamatanOptions(allListings, "all");
+          if (tipeSelect) tipeSelect.value = "all";
+          applyFilters(true);
+        });
+
+        document.getElementById("hs-btn-prev-page")?.addEventListener("click", () => {
+          if (currentPage > 1) {
+            currentPage -= 1;
+            renderCardsGrid();
+            document.querySelector(".hs-left-catalog-panel")?.scrollIntoView({ behavior: "smooth" });
+          }
+        });
+
+        document.getElementById("hs-btn-next-page")?.addEventListener("click", () => {
+          const totalPages = Math.max(1, Math.ceil(filteredListings.length / ITEMS_PER_PAGE));
+          if (currentPage < totalPages) {
+            currentPage += 1;
+            renderCardsGrid();
+            document.querySelector(".hs-left-catalog-panel")?.scrollIntoView({ behavior: "smooth" });
+          }
+        });
+
+        // Modal Instagram close handlers
+        document.getElementById("hs-ig-modal-close")?.addEventListener("click", closeInstagramModal);
+        document.getElementById("hs-ig-modal-backdrop")?.addEventListener("click", (e) => {
+          if (e.target.id === "hs-ig-modal-backdrop") closeInstagramModal();
+        });
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape") closeInstagramModal();
+        });
+      }
+
+      async function bootstrapTeaser() {
+        bindEvents();
+        initTeaserWebGis();
+
+        try {
+          const res = await fetch(LISTINGS_URL);
+          if (res.ok) {
+            const json = await res.json();
+            allListings = Array.isArray(json) ? json : json.listings || [];
+          }
+        } catch (err) {
+          console.error("Gagal memuat listings.json pada root teaser:", err);
+          allListings = [];
+        }
+
+        filteredListings = [...allListings];
+        populateFilterOptions(allListings);
+        renderCardsGrid();
+        renderPriceAnalyzerZones(allListings);
+        renderMapMarkers(filteredListings);
+      }
+
+      bootstrapTeaser();
+    })();
   </script>
 </body>
 </html>
