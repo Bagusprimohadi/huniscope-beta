@@ -1,0 +1,872 @@
+/* ==========================================================================
+   HUNISCOPE AI — ISOLATED ABOUT BRAND & CONTACT PAGE STYLES
+   Theme: Hijau Emerald & Navy Dongker (Gradasi Cerah - Gelap)
+   ========================================================================== */
+
+[hidden] {
+  display: none !important;
+}
+
+.hs-about-main {
+  padding-bottom: 56px;
+}
+
+.hs-container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.hs-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.hs-eyebrow {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  color: var(--hs-emerald-dark);
+  background: var(--hs-emerald-soft);
+  padding: 4px 11px;
+  border-radius: 99px;
+  margin-bottom: 8px;
+}
+
+.hs-section-head h2 {
+  font-size: 1.56rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  letter-spacing: -0.3px;
+  margin-bottom: 5px;
+}
+
+.hs-section-head p {
+  font-size: 0.9rem;
+  color: var(--hs-muted);
+  max-width: 720px;
+  line-height: 1.55;
+}
+
+/* ==========================================================================
+   1. HERO BRAND IDENTITY
+   ========================================================================== */
+.hs-about-hero {
+  background: linear-gradient(128deg, #040f22 0%, #0b2852 55%, #065f46 100%);
+  color: #ffffff;
+  padding: 44px 0 50px;
+  border-bottom: 3px solid var(--hs-emerald);
+}
+
+.hs-about-hero-grid {
+  display: grid;
+  grid-template-columns: 1.32fr 0.98fr;
+  align-items: center;
+  gap: 30px;
+}
+
+.hs-brand-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(5, 16, 33, 0.58);
+  border: 1px solid rgba(110, 231, 183, 0.45);
+  padding: 6px 13px;
+  border-radius: 99px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.hs-brand-pill span {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #6ee7b7;
+}
+
+.hs-brand-pill strong {
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: #fbbf24;
+  letter-spacing: 0.4px;
+}
+
+.hs-about-hero-text h1 {
+  font-size: 1.98rem;
+  font-weight: 800;
+  line-height: 1.24;
+  letter-spacing: -0.4px;
+  margin-bottom: 14px;
+}
+
+.hs-about-hero-text p {
+  font-size: 0.94rem;
+  color: #d1fae5;
+  line-height: 1.65;
+  margin-bottom: 24px;
+  max-width: 650px;
+}
+
+.hs-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hs-btn-emerald {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #34d399 0%, #059669 100%);
+  color: #04151f;
+  font-size: 0.87rem;
+  font-weight: 800;
+  padding: 12px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(5, 150, 105, 0.32);
+  transition: transform 0.15s ease;
+}
+
+.hs-btn-emerald:hover {
+  transform: translateY(-2px);
+}
+
+.hs-btn-outline-light {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.11);
+  color: #ffffff;
+  font-size: 0.87rem;
+  font-weight: 700;
+  padding: 11px 18px;
+  border-radius: 10px;
+  text-decoration: none;
+  border: 1.5px solid rgba(110, 231, 183, 0.45);
+}
+
+.hs-btn-outline-light:hover {
+  background: rgba(16, 185, 129, 0.22);
+}
+
+.hs-about-hero-card {
+  background: rgba(5, 16, 33, 0.58);
+  border: 1px solid rgba(110, 231, 183, 0.35);
+  border-radius: 18px;
+  padding: 24px;
+  backdrop-filter: blur(8px);
+}
+
+.hs-card-eyebrow {
+  display: inline-block;
+  font-size: 0.69rem;
+  font-weight: 800;
+  background: #10b981;
+  color: #04151f;
+  padding: 3px 9px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.hs-about-hero-card h3 {
+  font-size: 1.14rem;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.hs-meta-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hs-meta-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-bottom: 9px;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.16);
+}
+
+.hs-meta-list li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.hs-meta-list span {
+  font-size: 0.72rem;
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+.hs-meta-list strong {
+  font-size: 0.85rem;
+  color: #6ee7b7;
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   2. 3 TUJUAN STRATEGIS & 2 LINI EKOSISTEM LAYANAN
+   ========================================================================== */
+.hs-strategy-section {
+  padding-top: 44px;
+  margin-bottom: 52px;
+}
+
+.hs-goals-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.hs-goal-card {
+  background: var(--hs-surface);
+  border: 1px solid var(--hs-border);
+  border-top: 4px solid var(--hs-emerald);
+  border-radius: 16px;
+  padding: 22px 20px;
+  box-shadow: var(--hs-shadow-sm);
+}
+
+.hs-goal-num {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 800;
+  background: var(--hs-emerald-soft);
+  color: var(--hs-emerald-dark);
+  padding: 4px 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.hs-goal-card h3 {
+  font-size: 1.04rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  margin-bottom: 8px;
+  line-height: 1.35;
+}
+
+.hs-goal-card p {
+  font-size: 0.84rem;
+  color: var(--hs-text);
+  line-height: 1.6;
+}
+
+.hs-lines-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.hs-line-card {
+  background: linear-gradient(145deg, #f8fafc 0%, #ecfdf5 100%);
+  border: 1px solid #a7f3d0;
+  border-radius: 18px;
+  padding: 24px 24px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--hs-shadow-sm);
+}
+
+.hs-line-card.navy {
+  background: linear-gradient(145deg, #071933 0%, #0b2c52 100%);
+  border-color: #1e3a8a;
+  color: #ffffff;
+}
+
+.hs-line-badge {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.69rem;
+  font-weight: 800;
+  background: #065f46;
+  color: #6ee7b7;
+  padding: 4px 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.hs-line-badge.gold {
+  background: rgba(251, 191, 36, 0.2);
+  color: #fbbf24;
+}
+
+.hs-line-card h3 {
+  font-size: 1.18rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  margin-bottom: 8px;
+}
+
+.hs-line-card.navy h3 {
+  color: #ffffff;
+}
+
+.hs-line-card p {
+  font-size: 0.85rem;
+  color: var(--hs-text);
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.hs-line-card.navy p {
+  color: #cbd5e1;
+}
+
+.hs-line-link {
+  margin-top: auto;
+  align-self: flex-start;
+  background: #0a1f3d;
+  color: #6ee7b7;
+  text-decoration: none;
+  font-size: 0.81rem;
+  font-weight: 700;
+  padding: 9px 14px;
+  border-radius: 9px;
+}
+
+.hs-line-link.emerald {
+  background: linear-gradient(135deg, #34d399 0%, #059669 100%);
+  color: #04151f;
+  font-weight: 800;
+}
+
+/* ==========================================================================
+   3. 6 KEUNGGULAN KOMPETITIF (UVP)
+   ========================================================================== */
+.hs-uvp-section {
+  margin-bottom: 52px;
+}
+
+.hs-uvp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.hs-uvp-card {
+  background: var(--hs-surface);
+  border: 1px solid var(--hs-border);
+  border-top: 4px solid var(--hs-navy-mid);
+  border-radius: 16px;
+  padding: 22px 20px;
+  box-shadow: var(--hs-shadow-sm);
+}
+
+.hs-uvp-card.featured {
+  border-top-color: var(--hs-emerald);
+  background: linear-gradient(180deg, #ecfdf5 0%, #ffffff 34%);
+}
+
+.hs-uvp-icon {
+  font-size: 1.65rem;
+  margin-bottom: 10px;
+}
+
+.hs-uvp-card h3 {
+  font-size: 1.02rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  margin-bottom: 7px;
+}
+
+.hs-uvp-card p {
+  font-size: 0.83rem;
+  color: var(--hs-text);
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   4. ARSITEKTUR DATA GEOSPASIAL: 4 PILAR & 11 MODUL
+   ========================================================================== */
+.hs-arch-section {
+  margin-bottom: 52px;
+}
+
+.hs-pillar-tabs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hs-p-tab {
+  background: var(--hs-surface);
+  border: 1.5px solid var(--hs-border);
+  color: var(--hs-navy-dark);
+  font-family: inherit;
+  font-size: 0.79rem;
+  font-weight: 700;
+  padding: 8px 13px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.hs-p-tab:hover {
+  border-color: var(--hs-emerald);
+}
+
+.hs-p-tab.active {
+  background: linear-gradient(135deg, #0a1f3d 0%, #059669 100%);
+  color: #ffffff;
+  border-color: #059669;
+}
+
+.hs-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  background: var(--hs-surface);
+  border: 1px solid var(--hs-border);
+  border-radius: 16px;
+  box-shadow: var(--hs-shadow-sm);
+}
+
+.hs-arch-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.83rem;
+}
+
+.hs-arch-table thead {
+  background: linear-gradient(90deg, #071933 0%, #0b2c52 65%, #065f46 100%);
+  color: #ffffff;
+}
+
+.hs-arch-table th {
+  text-align: left;
+  padding: 13px 15px;
+  font-size: 0.79rem;
+  font-weight: 700;
+}
+
+.hs-arch-table td {
+  padding: 13px 15px;
+  border-bottom: 1px solid #eef2f6;
+  color: var(--hs-text);
+  line-height: 1.5;
+  vertical-align: top;
+}
+
+.hs-arch-table tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.hs-arch-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.hs-pillar-pill {
+  display: inline-block;
+  font-size: 0.71rem;
+  font-weight: 800;
+  padding: 4px 9px;
+  border-radius: 7px;
+}
+
+.hs-pillar-pill.p1 {
+  background: #eff6ff;
+  color: #1e40af;
+}
+
+.hs-pillar-pill.p2 {
+  background: #ecfdf5;
+  color: #065f46;
+}
+
+.hs-pillar-pill.p3 {
+  background: #f0f9ff;
+  color: #0369a1;
+}
+
+.hs-pillar-pill.p4 {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.hs-rel-badge {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 0.69rem;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: #e2e8f0;
+  color: #1e293b;
+}
+
+.hs-rel-badge.v1 {
+  background: #dcfce7;
+  color: #166534;
+}
+
+/* ==========================================================================
+   5. PETA JALAN EVOLUSI PRODUK (V1.0 - V3.0)
+   ========================================================================== */
+.hs-roadmap-section {
+  margin-bottom: 52px;
+}
+
+.hs-roadmap-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.hs-road-card {
+  background: var(--hs-surface);
+  border: 1px solid var(--hs-border);
+  border-top: 4px solid var(--hs-navy-mid);
+  border-radius: 16px;
+  padding: 22px 20px;
+  box-shadow: var(--hs-shadow-sm);
+}
+
+.hs-road-card.active {
+  border-top-color: var(--hs-emerald);
+}
+
+.hs-road-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 11px;
+}
+
+.hs-ver-badge {
+  font-size: 0.71rem;
+  font-weight: 800;
+  background: #065f46;
+  color: #6ee7b7;
+  padding: 3px 9px;
+  border-radius: 6px;
+}
+
+.hs-ver-badge.navy {
+  background: #071933;
+  color: #93c5fd;
+}
+
+.hs-status-chip {
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: var(--hs-muted);
+}
+
+.hs-road-card h3 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  margin-bottom: 8px;
+}
+
+.hs-road-card p {
+  font-size: 0.83rem;
+  color: var(--hs-text);
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   6. PUSAT INFORMASI KONTAK & FORMULIR KONSULTASI
+   ========================================================================== */
+.hs-contact-section {
+  background: linear-gradient(180deg, #eef3f8 0%, #e4ecea 100%);
+  border-top: 1px solid var(--hs-border);
+  padding: 48px 0;
+}
+
+.hs-contact-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 26px;
+  align-items: start;
+}
+
+.hs-contact-info-col h2 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  margin-bottom: 6px;
+}
+
+.hs-contact-info-col > p {
+  font-size: 0.88rem;
+  color: var(--hs-muted);
+  line-height: 1.55;
+  margin-bottom: 20px;
+}
+
+.hs-contact-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.hs-c-card {
+  background: var(--hs-surface);
+  border: 1px solid var(--hs-border);
+  border-left: 5px solid var(--hs-emerald);
+  border-radius: 15px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  box-shadow: var(--hs-shadow-sm);
+}
+
+.hs-c-card.navy {
+  border-left-color: var(--hs-navy-dark);
+}
+
+.hs-c-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 11px;
+  background: #ecfdf5;
+  font-size: 1.35rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.hs-c-card.navy .hs-c-icon {
+  background: #eff6ff;
+}
+
+.hs-c-tag {
+  display: inline-block;
+  font-size: 0.67rem;
+  font-weight: 800;
+  background: #ecfdf5;
+  color: #065f46;
+  padding: 2px 8px;
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
+
+.hs-c-tag.gold {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.hs-c-card h3 {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  margin-bottom: 4px;
+}
+
+.hs-c-card p {
+  font-size: 0.81rem;
+  color: var(--hs-text);
+  line-height: 1.5;
+  margin-bottom: 11px;
+}
+
+.hs-c-actions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+
+.hs-btn-wa-direct {
+  background: linear-gradient(135deg, #10b981 0%, #046c4e 100%);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.79rem;
+  font-weight: 800;
+  padding: 8px 13px;
+  border-radius: 8px;
+}
+
+.hs-btn-wa-direct:hover {
+  opacity: 0.92;
+}
+
+.hs-btn-copy {
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  color: var(--hs-navy-dark);
+  font-family: inherit;
+  font-size: 0.77rem;
+  font-weight: 700;
+  padding: 7px 11px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.hs-btn-copy:hover {
+  border-color: var(--hs-emerald);
+}
+
+.hs-c-meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.hs-meta-box {
+  background: var(--hs-surface);
+  border: 1px solid var(--hs-border);
+  border-radius: 13px;
+  padding: 15px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hs-meta-box > strong {
+  font-size: 0.85rem;
+  color: var(--hs-navy-dark);
+  margin-bottom: 2px;
+}
+
+.hs-meta-box span {
+  font-size: 0.79rem;
+  color: var(--hs-muted);
+}
+
+/* Form Kontak Kanan */
+.hs-contact-form-card {
+  background: var(--hs-surface);
+  border: 1px solid var(--hs-border);
+  border-top: 4px solid var(--hs-emerald);
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: var(--hs-shadow-md);
+}
+
+.hs-cf-badge {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  background: #071933;
+  color: #6ee7b7;
+  padding: 3px 9px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.hs-cf-head h3 {
+  font-size: 1.18rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  margin-bottom: 4px;
+}
+
+.hs-cf-head p {
+  font-size: 0.82rem;
+  color: var(--hs-muted);
+  margin-bottom: 16px;
+}
+
+.hs-cf-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.hs-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hs-field-group label {
+  font-size: 0.77rem;
+  font-weight: 700;
+  color: var(--hs-navy-dark);
+}
+
+.hs-input {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--hs-text);
+  background: #f8fafc;
+  border: 1.5px solid var(--hs-border);
+  border-radius: 10px;
+}
+
+.hs-input:focus {
+  outline: none;
+  background: #ffffff;
+  border-color: var(--hs-emerald);
+}
+
+.hs-btn-send-cf {
+  margin-top: 4px;
+  width: 100%;
+  padding: 12px 16px;
+  background: linear-gradient(135deg, #10b981 0%, #046c4e 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(5, 150, 105, 0.28);
+}
+
+.hs-btn-send-cf:hover {
+  opacity: 0.94;
+}
+
+.hs-copy-toast {
+  margin-top: 12px;
+  background: #ecfdf5;
+  border: 1px solid #86efac;
+  color: #065f46;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 9px 12px;
+  border-radius: 9px;
+  text-align: center;
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 1060px) {
+  .hs-goals-grid,
+  .hs-uvp-grid,
+  .hs-roadmap-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hs-about-hero-grid,
+  .hs-contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .hs-goals-grid,
+  .hs-lines-grid,
+  .hs-uvp-grid,
+  .hs-roadmap-grid,
+  .hs-c-meta-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hs-about-hero-text h1 {
+    font-size: 1.54rem;
+  }
+}
