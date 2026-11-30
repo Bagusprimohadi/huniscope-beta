@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "version": "1.0-beta",
+    "total_testimoni": 4,
+    "composition": {
+      "pt": 2,
+      "pelanggan": 1,
+      "pemilik_tunggal": 1
+    }
+  },
+  "testimoni": [
+    {
+      "id": "TESTI-001",
+      "nama": "Ir. Hendra Kusuma, M.T.",
+      "peran_label": "Mitra Pengembang (PT)",
+      "kategori_role": "pt",
+      "instansi": "Direktur Proyek — PT Celebes Graha Mandiri (Makassar)",
+      "kutipan": "Laporan Huniscope Fingerprint mempercepat proses edukasi ke calon pembeli KPR karena data elevasi bebas banjir, kualitas udara, dan akses fasilitas publik tersaji transparan berbasis sains."
+    },
+    {
+      "id": "TESTI-002",
+      "nama": "Siti Rahmawati",
+      "peran_label": "Pelanggan / Pembeli",
+      "kategori_role": "pelanggan",
+      "instansi": "Pembeli Rumah Kluster — Tamalanrea, Makassar",
+      "kutipan": "Awalnya ragu soal potensi genangan saat musim hujan. Setelah mengecek skor 11 modul spasial dan Price Analyzer kecamatan di HuniScope, saya jauh lebih yakin mengambil unit ini."
+    },
+    {
+      "id": "TESTI-003",
+      "nama": "Bambang Wijaya, S.E.",
+      "peran_label": "Mitra Pengembang (PT)",
+      "kategori_role": "pt",
+      "instansi": "GM Pemasaran — PT Dharmawangsa Karya Properti (Jakarta Selatan)",
+      "kutipan": "Fitur Price Analyzer membantu tim kami memposisikan harga kluster secara kompetitif terhadap harga pasar kecamatan, sementara prinsip Algorithmic Integrity menjaga kepercayaan pembeli."
+    },
+    {
+      "id": "TESTI-004",
+      "nama": "H. Syamsuddin Dg. Naba",
+      "peran_label": "Pemilik Properti Tunggal",
+      "kategori_role": "pemilik",
+      "instansi": "Pemilik Rumah Tunggal — Sungguminasa, Gowa",
+      "kutipan": "Privasi lokasi rumah saya sangat terjaga berkat sistem 1 sel heksagon H3. Titik koordinat eksak tidak diumbar sembarangan sehingga hanya calon pembeli serius yang diarahkan survei langsung."
+    }
+  ]
+}
