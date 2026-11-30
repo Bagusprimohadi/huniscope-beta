@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daftar Layanan, Paket Iklan &amp; Dataset Spasial — HuniScope AI (huniscope.id)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../shared/css/shared-layout.css" />
+  <link rel="stylesheet" href="./layanan.css" />
+</head>
+<body>
+
+  <!-- GLOBAL HEADER -->
+  <div id="hs-global-header"></div>
+
+  <main class="hs-layanan-main">
+    <!-- ====================================================================
+         1. HERO BANNER LAYANAN & PROMO PELUNCURAN
+         ==================================================================== -->
+    <section class="hs-layanan-hero">
+      <div class="hs-container">
+        <div class="hs-hero-grid">
+          <div class="hs-hero-content">
+            <div class="hs-promo-ribbon">
+              <span>🎉 PROMO PELUNCURAN</span>
+              <strong>GRATIS Biaya Tayang Iklan Perorangan Paket Dasar!</strong>
+            </div>
+            <h1>Paket Tayang Iklan, Dataset Spasial &amp; WebGIS Inspeksi Lahan</h1>
+            <p>
+              Tingkatkan kredibilitas proyek properti Anda dengan <strong>Spatial Marketing Kit</strong> berbasis <em>Huniscope Fingerprint</em>, atau audit titik lokasi incaran Anda sebelum membeli dengan laporan sains atmosfer &amp; mitigasi 7 risiko bencana dalam 1 jam.
+            </p>
+            <div class="hs-hero-cta-group">
+              <a href="#hs-katalog-layanan" class="hs-btn-emerald">
+                📦 Lihat Semua Paket Layanan
+              </a>
+              <button type="button" id="hs-btn-cek-luar" class="hs-btn-outline-light">
+                📍 Sudah Punya Incaran di Luar HuniScope? Cek Lokasi di Sini
+              </button>
+            </div>
+          </div>
+
+          <div class="hs-hero-side-card">
+            <span class="hs-side-eyebrow">ALUR AKTIVASI CEPAT (V1–V2)</span>
+            <h3>Checkout Praktis &amp; Aktivasi Instan</h3>
+            <ol class="hs-flow-steps">
+              <li>
+                <strong>1. Pilih Paket Layanan</strong>
+                <span>Tentukan paket iklan, <em>Cek Huni</em>, <em>Marketing Kit</em>, atau akses WebGIS <em>Propdev</em>.</span>
+              </li>
+              <li>
+                <strong>2. Kirim Detail / Titik Google Maps</strong>
+                <span>Lengkapi data proyek atau tautan koordinat lokasi yang ingin dianalisis.</span>
+              </li>
+              <li>
+                <strong>3. Pembayaran &amp; Konfirmasi WhatsApp</strong>
+                <span>Bayar via QRIS / Transfer / Link Bayar resmi &amp; konfirmasi ke Admin (<code>08119944511</code>) untuk aktivasi segera.</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. TAB FILTER KATEGORI & KATALOG LAYANAN
+         ==================================================================== -->
+    <section class="hs-catalog-section" id="hs-katalog-layanan">
+      <div class="hs-container">
+        <div class="hs-section-header">
+          <div>
+            <span class="hs-eyebrow">DAFTAR HARGA &amp; PAKET RESMI</span>
+            <h2>Pilih Solusi Sesuai Kebutuhan Anda</h2>
+            <p>Klik varian paket di dalam kartu untuk melihat rincian harga, lalu tekan tombol <strong>Pilih Paket Ini</strong> untuk memesan.</p>
+          </div>
+
+          <!-- Tab Filter -->
+          <div class="hs-category-tabs" id="hs-layanan-tabs" role="tablist">
+            <button type="button" class="hs-tab-btn active" data-cat="all">Semua Layanan</button>
+            <button type="button" class="hs-tab-btn" data-cat="iklan">📢 Penjualan Iklan</button>
+            <button type="button" class="hs-tab-btn" data-cat="dataset">🛰️ Dataset &amp; WebGIS</button>
+            <button type="button" class="hs-tab-btn" data-cat="b2b">🏦 Kemitraan KPR BTN</button>
+          </div>
+        </div>
+
+        <!-- A. KELOMPOK 1: PENJUALAN IKLAN -->
+        <div class="hs-service-group" data-group="iklan">
+          <div class="hs-group-banner">
+            <div>
+              <h3>📢 A. Penjualan Iklan Properti (Perorangan &amp; Perusahaan Agen)</h3>
+              <p>Seluruh paket iklan sudah mencakup skor dataset <em>Huniscope Fingerprint</em> otomatis. Pilih <strong>Paket Ulti</strong> untuk mendapatkan berkas cetak <em>Huniscope Marketing Kit</em>.</p>
+            </div>
+            <span class="hs-group-tag">Promo Peluncuran Aktif</span>
+          </div>
+
+          <div class="hs-cards-grid" id="hs-grid-iklan">
+            <!-- Diisi dinamis oleh layanan.js -->
+          </div>
+        </div>
+
+        <!-- B. KELOMPOK 2: PENJUALAN DATASET, CEK HUNI & WEBGIS PROPDEV -->
+        <div class="hs-service-group" data-group="dataset">
+          <div class="hs-group-banner navy">
+            <div>
+              <h3>🛰️ B. Penjualan Dataset Spasial, Cek Huni &amp; Full Akses WebGIS</h3>
+              <p>Riset mendalam 7 risiko bencana, mikro-iklim, akses fasilitas, dan proyeksi valuasi lahan hingga tahun 2100 (Pilar 1–4).</p>
+            </div>
+            <a href="../../pages/inspeksi-lahan/index.html" class="hs-link-preview-webgis">
+              Buka Preview WebGIS Inspeksi Lahan &rarr;
+            </a>
+          </div>
+
+          <div class="hs-cards-grid" id="hs-grid-dataset">
+            <!-- Diisi dinamis oleh layanan.js -->
+          </div>
+        </div>
+
+        <!-- C. KELOMPOK 3: KEMITRAAN B2B & LEAD KPR BANK BTN -->
+        <div class="hs-service-group" data-group="b2b">
+          <div class="hs-group-banner emerald">
+            <div>
+              <h3>🏦 C. Mitra Lead KPR &amp; Co-Marketing (PT Bank Tabungan Negara)</h3>
+              <p>Skema kolaborasi B2B, <em>co-marketing</em> proyek perumahan, dan <em>screening</em> awal kelayakan spasial agunan untuk Account Officer (AO) Bank BTN.</p>
+            </div>
+          </div>
+
+          <div class="hs-b2b-card">
+            <div class="hs-b2b-info">
+              <span class="hs-prod-badge">B2B LEAD / CO-MARKETING / ADVISORY PILOT</span>
+              <h4>Program Kemitraan KPR Bank BTN &amp; Screening Agunan Spasial</h4>
+              <p>
+                Terbuka untuk kantor cabang Bank BTN, pengembang kluster mitra KPR, serta lembaga pembiayaan yang membutuhkan penyaluran prospek terkurasi (<em>qualified lead</em>) lengkap dengan sertifikat mitigasi risiko banjir, tata ruang RTRW, dan valuasi harga pasar kecamatan.
+              </p>
+              <div class="hs-b2b-highlights">
+                <span>✅ Skema komisi per <em>qualified lead</em> / akad kredit</span>
+                <span>✅ Paket <em>screening</em> awal risiko lingkungan agunan</span>
+                <span>✅ Terintegrasi langsung dengan halaman Simulasi KPR Bank BTN</span>
+              </div>
+            </div>
+            <div class="hs-b2b-actions">
+              <button
+                type="button"
+                class="hs-btn-select-pkg"
+                data-service="Kemitraan B2B Lead KPR Bank BTN"
+                data-variant="Skema Komisi / Co-Marketing Pilot"
+                data-price="0"
+                data-price-label="Skema Komisi & Advisory B2B"
+                data-need-coord="false"
+              >
+                🤝 Ajukan Kerja Sama B2B
+              </button>
+              <a href="../../pages/kpr/index.html" class="hs-btn-secondary-link">
+                Lihat Halaman KPR Bank BTN &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. FORMULIR PEMESANAN & CHECKOUT SEMI-OTOMATIS (WA + QRIS/TRANSFER)
+         ==================================================================== -->
+    <section class="hs-checkout-section" id="hs-checkout-section">
+      <div class="hs-container">
+        <div class="hs-checkout-grid">
+          <!-- Kolom Kiri: Formulir Order -->
+          <div class="hs-checkout-card">
+            <div class="hs-checkout-head">
+              <span class="hs-eyebrow">CHECKOUT &amp; KONFIRMASI ADMIN</span>
+              <h2>Formulir Pemesanan Paket / Cek Lokasi</h2>
+              <p>Lengkapi detail di bawah ini untuk menghasilkan ringkasan tagihan &amp; mengirim konfirmasi langsung ke WhatsApp Admin HuniScope AI.</p>
+            </div>
+
+            <form id="hs-service-order-form" class="hs-order-form">
+              <div class="hs-field-row-2">
+                <div class="hs-field-group">
+                  <label for="hs-order-service">Kategori Layanan Terpilih</label>
+                  <input
+                    type="text"
+                    id="hs-order-service"
+                    class="hs-input readonly-highlight"
+                    value="Cek Huni (Pay-per-Report)"
+                    readonly
+                  />
+                </div>
+                <div class="hs-field-group">
+                  <label for="hs-order-variant">Varian Paket &amp; Harga</label>
+                  <input
+                    type="text"
+                    id="hs-order-variant"
+                    class="hs-input readonly-highlight"
+                    value="Cek Huni Reguler (1 Lokasi Pilar 1–3) — Rp 49.000"
+                    readonly
+                  />
+                </div>
+              </div>
+
+              <div class="hs-field-row-2">
+                <div class="hs-field-group">
+                  <label for="hs-order-name">Nama Lengkap / Nama Perusahaan (PT/CV)</label>
+                  <input
+                    type="text"
+                    id="hs-order-name"
+                    class="hs-input"
+                    placeholder="Contoh: Andi Pratama / PT Makassar Graha"
+                    required
+                  />
+                </div>
+                <div class="hs-field-group">
+                  <label for="hs-order-wa">Nomor WhatsApp Pemesan</label>
+                  <input
+                    type="tel"
+                    id="hs-order-wa"
+                    class="hs-input"
+                    placeholder="Contoh: 081234567890"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="hs-field-group" id="hs-coord-field-wrap">
+                <label for="hs-order-coord">
+                  Tautan Titik Google Maps / Koordinat Lokasi (Untuk Cek Huni / Marketing Kit / Iklan)
+                </label>
+                <input
+                  type="text"
+                  id="hs-order-coord"
+                  class="hs-input"
+                  placeholder="Tempel link Google Maps atau koordinat (misal: -5.1489, 119.4482)"
+                />
+              </div>
+
+              <div class="hs-field-row-2">
+                <div class="hs-field-group">
+                  <label for="hs-order-payment">Metode Pembayaran Pilihan</label>
+                  <select id="hs-order-payment" class="hs-input">
+                    <option value="QRIS Instan HuniScope AI">QRIS Instan (Semua E-Wallet &amp; Mobile Banking)</option>
+                    <option value="Transfer Bank (BTN / Mandiri / BCA)">Transfer Bank (Bank BTN / Mandiri / BCA)</option>
+                    <option value="Link Checkout (Mayar / Lynk.id)">Link Pembayaran Otomatis (Mayar / Lynk.id)</option>
+                    <option value="Klaim Promo Peluncuran Gratis (Rp 0)">Klaim Promo Peluncuran Gratis (Khusus Paket Dasar)</option>
+                  </select>
+                </div>
+
+                <div class="hs-field-group">
+                  <label for="hs-order-note">Catatan Tambahan (Opsional)</label>
+                  <input
+                    type="text"
+                    id="hs-order-note"
+                    class="hs-input"
+                    placeholder="Contoh: Nama proyek / jumlah aset / tujuan audit"
+                  />
+                </div>
+              </div>
+
+              <button type="submit" class="hs-btn-submit-order">
+                💬 Lanjutkan Checkout &amp; Konfirmasi via WhatsApp (08119944511) &rarr;
+              </button>
+            </form>
+          </div>
+
+          <!-- Kolom Kanan: Info Pembayaran & Benchmarking Nilai -->
+          <div class="hs-checkout-side">
+            <div class="hs-payment-box">
+              <span class="hs-side-tag">INFORMASI AKTIVASI &amp; SLA</span>
+              <h3>Jaminan Layanan HuniScope AI</h3>
+              <ul>
+                <li>⚡ <strong>Cek Huni (Pay-per-Report):</strong> Laporan PDF riset 7 risiko bencana, iklim mikro &amp; valuasi dikirim maksimal <strong>1 jam</strong> setelah konfirmasi pembayaran.</li>
+                <li>🎨 <strong>Spatial Marketing Kit:</strong> File peta cetak resolusi tinggi (PDF/PNG) + kartu verifikasi berlogo proyek siap unggah ke brosur &amp; Instagram.</li>
+                <li>🗺️ <strong>Akses WebGIS Propdev:</strong> Pembukaan kunci penuh lapisan Pilar 1–4 &amp; proyeksi 2030–2100 pada modul <em>Inspeksi Lahan</em>.</li>
+              </ul>
+            </div>
+
+            <div class="hs-benchmark-box">
+              <h4>Mengapa Lebih Bernilai dari Portal Iklan Biasa?</h4>
+              <div class="hs-table-wrap">
+                <table class="hs-bench-table">
+                  <thead>
+                    <tr>
+                      <th>Aspek Layanan</th>
+                      <th>Portal Iklan Umum</th>
+                      <th>HuniScope AI</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Biaya Tayang Dasar</td>
+                      <td>Mulai Rp 99rb – Rp 300rb+</td>
+                      <td><strong>Rp 25rb (Promo Rp 0!)</strong></td>
+                    </tr>
+                    <tr>
+                      <td>Data Mitigasi Bencana &amp; Iklim</td>
+                      <td>Tidak Tersedia</td>
+                      <td><strong>16 Indikator Spasial</strong></td>
+                    </tr>
+                    <tr>
+                      <td>Peta Cetak Marketing Kit</td>
+                      <td>Tidak Tersedia</td>
+                      <td><strong>PDF/PNG + Logo Proyek</strong></td>
+                    </tr>
+                    <tr>
+                      <td>Proyeksi Harga &amp; WebGIS Lahan</td>
+                      <td>Tidak Tersedia</td>
+                      <td><strong>Model CMIP6 s.d. 2100</strong></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- GLOBAL FOOTER -->
+  <div id="hs-global-footer"></div>
+
+  <script src="../../shared/js/config.js"></script>
+  <script src="../../shared/js/auth-guard.js"></script>
+  <script src="../../shared/js/header.js"></script>
+  <script src="../../shared/js/footer.js"></script>
+  <script src="./layanan.js"></script>
+</body>
+</html>
