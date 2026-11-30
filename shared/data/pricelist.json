@@ -1,0 +1,1272 @@
+{
+  "metadata": {
+    "version": "1.0-beta",
+    "scope": ["DKI Jakarta", "Sulawesi Selatan"],
+    "total_kecamatan": 20,
+    "source": "HuniScope Spatial Market Intelligence Engine"
+  },
+  "kecamatan_list": [
+    {
+      "kecamatan": "Kebayoran Baru",
+      "kabupaten_kota": "Kota Administrasi Jakarta Selatan",
+      "provinsi": "DKI Jakarta",
+      "lat": -6.2442,
+      "lng": 106.7985,
+      "polygon": [
+        [-6.2285, 106.7880],
+        [-6.2270, 106.8095],
+        [-6.2430, 106.8140],
+        [-6.2595, 106.8065],
+        [-6.2580, 106.7875],
+        [-6.2420, 106.7845]
+      ],
+      "total_properti": 42,
+      "ringkasan": { "dijual": 31, "disewa": 11 },
+      "analisis_properti": [
+        {
+          "jenis_properti": "Rumah Kluster",
+          "kategori_slug": "rumah",
+          "total_unit": 26,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (Ekonomis Kawasan)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 3,5 M",
+              "min_harga": 0,
+              "max_harga": 3500000000,
+              "jumlah": 6,
+              "persentase": 23
+            },
+            {
+              "kelas": "Kategori Harga 2 (Menengah)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 3,5 M – Rp 5,5 M",
+              "min_harga": 3500000001,
+              "max_harga": 5500000000,
+              "jumlah": 13,
+              "persentase": 50
+            },
+            {
+              "kelas": "Kategori Harga 3 (Premium)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 5,5 M",
+              "min_harga": 5500000001,
+              "max_harga": 999999999999,
+              "jumlah": 7,
+              "persentase": 27
+            }
+          ]
+        },
+        {
+          "jenis_properti": "Ruko & Komersial",
+          "kategori_slug": "ruko",
+          "total_unit": 16,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (Ekonomis)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 5 M",
+              "min_harga": 0,
+              "max_harga": 5000000000,
+              "jumlah": 4,
+              "persentase": 25
+            },
+            {
+              "kelas": "Kategori Harga 2 (Menengah)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 5 M – Rp 8 M",
+              "min_harga": 5000000001,
+              "max_harga": 8000000000,
+              "jumlah": 8,
+              "persentase": 50
+            },
+            {
+              "kelas": "Kategori Harga 3 (Premium)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 8 M",
+              "min_harga": 8000000001,
+              "max_harga": 999999999999,
+              "jumlah": 4,
+              "persentase": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kecamatan": "Setiabudi",
+      "kabupaten_kota": "Kota Administrasi Jakarta Selatan",
+      "provinsi": "DKI Jakarta",
+      "lat": -6.2154,
+      "lng": 106.8286,
+      "polygon": [
+        [-6.2035, 106.8205],
+        [-6.2050, 106.8410],
+        [-6.2215, 106.8435],
+        [-6.2310, 106.8310],
+        [-6.2260, 106.8175]
+      ],
+      "total_properti": 58,
+      "ringkasan": { "dijual": 24, "disewa": 34 },
+      "analisis_properti": [
+        {
+          "jenis_properti": "Apartemen",
+          "kategori_slug": "apartemen",
+          "total_unit": 58,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (Studio / 1BR)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 8 Jt / bln",
+              "min_harga": 0,
+              "max_harga": 8000000,
+              "jumlah": 18,
+              "persentase": 31
+            },
+            {
+              "kelas": "Kategori Harga 2 (Executive 2BR)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 8 Jt – Rp 14 Jt / bln",
+              "min_harga": 8000001,
+              "max_harga": 14000000,
+              "jumlah": 27,
+              "persentase": 47
+            },
+            {
+              "kelas": "Kategori Harga 3 (Penthouse / 3BR)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 14 Jt / bln",
+              "min_harga": 14000001,
+              "max_harga": 999999999999,
+              "jumlah": 13,
+              "persentase": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kecamatan": "Jagakarsa",
+      "kabupaten_kota": "Kota Administrasi Jakarta Selatan",
+      "provinsi": "DKI Jakarta",
+      "lat": -6.3365,
+      "lng": 106.8322,
+      "polygon": [
+        [-6.3140, 106.8140],
+        [-6.3160, 106.8440],
+        [-6.3460, 106.8475],
+        [-6.3585, 106.8270],
+        [-6.3420, 106.8090]
+      ],
+      "total_properti": 64,
+      "ringkasan": { "dijual": 22, "disewa": 42 },
+      "analisis_properti": [
+        {
+          "jenis_properti": "Kosan",
+          "kategori_slug": "kos",
+          "total_unit": 44,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (Non-AC / Standar)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 1,2 Jt / bln",
+              "min_harga": 0,
+              "max_harga": 1200000,
+              "jumlah": 14,
+              "persentase": 32
+            },
+            {
+              "kelas": "Kategori Harga 2 (AC + KM Dalam)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 1,2 Jt – Rp 2,0 Jt / bln",
+              "min_harga": 1200001,
+              "max_harga": 2000000,
+              "jumlah": 22,
+              "persentase": 50
+            },
+            {
+              "kelas": "Kategori Harga 3 (Eksklusif)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 2,0 Jt / bln",
+              "min_harga": 2000001,
+              "max_harga": 999999999999,
+              "jumlah": 8,
+              "persentase": 18
+            }
+          ]
+        },
+        {
+          "jenis_properti": "Rumah Tapak",
+          "kategori_slug": "rumah",
+          "total_unit": 20,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (Ekonomis)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 1,4 M",
+              "min_harga": 0,
+              "max_harga": 1400000000,
+              "jumlah": 7,
+              "persentase": 35
+            },
+            {
+              "kelas": "Kategori Harga 2 (Menengah)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 1,4 M – Rp 2,4 M",
+              "min_harga": 1400000001,
+              "max_harga": 2400000000,
+              "jumlah": 9,
+              "persentase": 45
+            },
+            {
+              "kelas": "Kategori Harga 3 (Premium)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 2,4 M",
+              "min_harga": 2400000001,
+              "max_harga": 999999999999,
+              "jumlah": 4,
+              "persentase": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kecamatan": "Kelapa Gading",
+      "kabupaten_kota": "Kota Administrasi Jakarta Utara",
+      "provinsi": "DKI Jakarta",
+      "lat": -6.1585,
+      "lng": 106.9056,
+      "polygon": [
+        [-6.1430, 106.8910],
+        [-6.1445, 106.9210],
+        [-6.1710, 106.9225],
+        [-6.1745, 106.8930]
+      ],
+      "total_properti": 49,
+      "ringkasan": { "dijual": 35, "disewa": 14 },
+      "analisis_properti": [
+        {
+          "jenis_properti": "Ruko",
+          "kategori_slug": "ruko",
+          "total_unit": 31,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (2 Lantai)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 4,0 M",
+              "min_harga": 0,
+              "max_harga": 4000000000,
+              "jumlah": 8,
+              "persentase": 26
+            },
+            {
+              "kelas": "Kategori Harga 2 (3 Lantai)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 4,0 M – Rp 6,0 M",
+              "min_harga": 4000000001,
+              "max_harga": 6000000000,
+              "jumlah": 14,
+              "persentase": 45
+            },
+            {
+              "kelas": "Kategori Harga 3 (Boulevard Utama)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 6,0 M",
+              "min_harga": 6000000001,
+              "max_harga": 999999999999,
+              "jumlah": 9,
+              "persentase": 29
+            }
+          ]
+        },
+        {
+          "jenis_properti": "Rumah Tapak",
+          "kategori_slug": "rumah",
+          "total_unit": 18,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 3,0 M",
+              "min_harga": 0,
+              "max_harga": 3000000000,
+              "jumlah": 5,
+              "persentase": 28
+            },
+            {
+              "kelas": "Kategori Harga 2",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 3,0 M – Rp 5,0 M",
+              "min_harga": 3000000001,
+              "max_harga": 5000000000,
+              "jumlah": 9,
+              "persentase": 50
+            },
+            {
+              "kelas": "Kategori Harga 3",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 5,0 M",
+              "min_harga": 5000000001,
+              "max_harga": 999999999999,
+              "jumlah": 4,
+              "persentase": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kecamatan": "Cilandak",
+      "kabupaten_kota": "Kota Administrasi Jakarta Selatan",
+      "provinsi": "DKI Jakarta",
+      "lat": -6.2768,
+      "lng": 106.8042,
+      "polygon": [
+        [-6.2620, 106.7890],
+        [-6.2635, 106.8180],
+        [-6.2920, 106.8195],
+        [-6.2950, 106.7870]
+      ],
+      "total_properti": 38,
+      "ringkasan": { "dijual": 29, "disewa": 9 },
+      "analisis_properti": [
+        {
+          "jenis_properti": "Rumah Tunggal",
+          "kategori_slug": "rumah",
+          "total_unit": 38,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (Ekonomis)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 3,0 M",
+              "min_harga": 0,
+              "max_harga": 3000000000,
+              "jumlah": 9,
+              "persentase": 24
+            },
+            {
+              "kelas": "Kategori Harga 2 (Menengah)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 3,0 M – Rp 4,5 M",
+              "min_harga": 3000000001,
+              "max_harga": 4500000000,
+              "jumlah": 19,
+              "persentase": 50
+            },
+            {
+              "kelas": "Kategori Harga 3 (Premium)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 4,5 M",
+              "min_harga": 4500000001,
+              "max_harga": 999999999999,
+              "jumlah": 10,
+              "persentase": 26
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kecamatan": "Cakung",
+      "kabupaten_kota": "Kota Administrasi Jakarta Timur",
+      "provinsi": "DKI Jakarta",
+      "lat": -6.1745,
+      "lng": 106.9524,
+      "polygon": [
+        [-6.1530, 106.9320],
+        [-6.1560, 106.9710],
+        [-6.1950, 106.9680],
+        [-6.1920, 106.9300]
+      ],
+      "total_properti": 34,
+      "ringkasan": { "dijual": 28, "disewa": 6 },
+      "analisis_properti": [
+        {
+          "jenis_properti": "Lahan",
+          "kategori_slug": "lahan",
+          "total_unit": 21,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (Kavling Kecil)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 2,5 M",
+              "min_harga": 0,
+              "max_harga": 2500000000,
+              "jumlah": 6,
+              "persentase": 29
+            },
+            {
+              "kelas": "Kategori Harga 2 (Komersial Menengah)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 2,5 M – Rp 4,0 M",
+              "min_harga": 2500000001,
+              "max_harga": 4000000000,
+              "jumlah": 10,
+              "persentase": 47
+            },
+            {
+              "kelas": "Kategori Harga 3 (Lahan Luas / Industri)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 4,0 M",
+              "min_harga": 4000000001,
+              "max_harga": 999999999999,
+              "jumlah": 5,
+              "persentase": 24
+            }
+          ]
+        },
+        {
+          "jenis_properti": "Rumah Kluster",
+          "kategori_slug": "rumah",
+          "total_unit": 13,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 1,5 M",
+              "min_harga": 0,
+              "max_harga": 1500000000,
+              "jumlah": 4,
+              "persentase": 31
+            },
+            {
+              "kelas": "Kategori Harga 2",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 1,5 M – Rp 2,5 M",
+              "min_harga": 1500000001,
+              "max_harga": 2500000000,
+              "jumlah": 6,
+              "persentase": 46
+            },
+            {
+              "kelas": "Kategori Harga 3",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 2,5 M",
+              "min_harga": 2500000001,
+              "max_harga": 999999999999,
+              "jumlah": 3,
+              "persentase": 23
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kecamatan": "Tanah Abang",
+      "kabupaten_kota": "Kota Administrasi Jakarta Pusat",
+      "provinsi": "DKI Jakarta",
+      "lat": -6.2015,
+      "lng": 106.8192,
+      "polygon": [
+        [-6.1850, 106.8050],
+        [-6.1865, 106.8270],
+        [-6.2120, 106.8260],
+        [-6.2130, 106.8030]
+      ],
+      "total_properti": 46,
+      "ringkasan": { "dijual": 29, "disewa": 17 },
+      "analisis_properti": [
+        {
+          "jenis_properti": "Apartemen",
+          "kategori_slug": "apartemen",
+          "total_unit": 46,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (Studio)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 1,2 M",
+              "min_harga": 0,
+              "max_harga": 1200000000,
+              "jumlah": 14,
+              "persentase": 30
+            },
+            {
+              "kelas": "Kategori Harga 2 (1BR TOD)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 1,2 M – Rp 2,0 M",
+              "min_harga": 1200000001,
+              "max_harga": 2000000000,
+              "jumlah": 21,
+              "persentase": 46
+            },
+            {
+              "kelas": "Kategori Harga 3 (2BR - 3BR)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 2,0 M",
+              "min_harga": 2000000001,
+              "max_harga": 999999999999,
+              "jumlah": 11,
+              "persentase": 24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kecamatan": "Grogol Petamburan",
+      "kabupaten_kota": "Kota Administrasi Jakarta Barat",
+      "provinsi": "DKI Jakarta",
+      "lat": -6.1672,
+      "lng": 106.7895,
+      "polygon": [
+        [-6.1510, 106.7760],
+        [-6.1525, 106.8010],
+        [-6.1810, 106.8000],
+        [-6.1800, 106.7740]
+      ],
+      "total_properti": 53,
+      "ringkasan": { "dijual": 15, "disewa": 38 },
+      "analisis_properti": [
+        {
+          "jenis_properti": "Kosan",
+          "kategori_slug": "kos",
+          "total_unit": 53,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (Standar)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 1,2 Jt / bln",
+              "min_harga": 0,
+              "max_harga": 1200000,
+              "jumlah": 16,
+              "persentase": 30
+            },
+            {
+              "kelas": "Kategori Harga 2 (AC Mahasiswa)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 1,2 Jt – Rp 1,8 Jt / bln",
+              "min_harga": 1200001,
+              "max_harga": 1800000,
+              "jumlah": 26,
+              "persentase": 49
+            },
+            {
+              "kelas": "Kategori Harga 3 (Eksklusif)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 1,8 Jt / bln",
+              "min_harga": 1800001,
+              "max_harga": 999999999999,
+              "jumlah": 11,
+              "persentase": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kecamatan": "Duren Sawit",
+      "kabupaten_kota": "Kota Administrasi Jakarta Timur",
+      "provinsi": "DKI Jakarta",
+      "lat": -6.2295,
+      "lng": 106.9125,
+      "polygon": [
+        [-6.2120, 106.8950],
+        [-6.2140, 106.9350],
+        [-6.2460, 106.9340],
+        [-6.2450, 106.8940]
+      ],
+      "total_properti": 41,
+      "ringkasan": { "dijual": 33, "disewa": 8 },
+      "analisis_properti": [
+        {
+          "jenis_properti": "Rumah Kluster",
+          "kategori_slug": "rumah",
+          "total_unit": 41,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (1 Lantai)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 1,5 M",
+              "min_harga": 0,
+              "max_harga": 1500000000,
+              "jumlah": 11,
+              "persentase": 27
+            },
+            {
+              "kelas": "Kategori Harga 2 (2 Lantai)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 1,5 M – Rp 2,2 M",
+              "min_harga": 1500000001,
+              "max_harga": 2200000000,
+              "jumlah": 20,
+              "persentase": 49
+            },
+            {
+              "kelas": "Kategori Harga 3 (Kavling Sudut)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 2,2 M",
+              "min_harga": 2200000001,
+              "max_harga": 999999999999,
+              "jumlah": 10,
+              "persentase": 24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kecamatan": "Kebon Jeruk",
+      "kabupaten_kota": "Kota Administrasi Jakarta Barat",
+      "provinsi": "DKI Jakarta",
+      "lat": -6.1912,
+      "lng": 106.7685,
+      "polygon": [
+        [-6.1740, 106.7520],
+        [-6.1760, 106.7840],
+        [-6.2080, 106.7830],
+        [-6.2070, 106.7510]
+      ],
+      "total_properti": 32,
+      "ringkasan": { "dijual": 19, "disewa": 13 },
+      "analisis_properti": [
+        {
+          "jenis_properti": "Ruko",
+          "kategori_slug": "ruko",
+          "total_unit": 32,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (Sewa Standar)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 110 Jt / thn",
+              "min_harga": 0,
+              "max_harga": 110000000,
+              "jumlah": 9,
+              "persentase": 28
+            },
+            {
+              "kelas": "Kategori Harga 2 (Arteri Utama)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 110 Jt – Rp 160 Jt / thn",
+              "min_harga": 110000001,
+              "max_harga": 160000000,
+              "jumlah": 16,
+              "persentase": 50
+            },
+            {
+              "kelas": "Kategori Harga 3 (Komersial Besar)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 160 Jt / thn",
+              "min_harga": 160000001,
+              "max_harga": 999999999999,
+              "jumlah": 7,
+              "persentase": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kecamatan": "Tamalanrea",
+      "kabupaten_kota": "Kota Makassar",
+      "provinsi": "Sulawesi Selatan",
+      "lat": -5.1342,
+      "lng": 119.4885,
+      "polygon": [
+        [-5.1150, 119.4710],
+        [-5.1180, 119.5120],
+        [-5.1490, 119.5100],
+        [-5.1480, 119.4720]
+      ],
+      "total_properti": 47,
+      "ringkasan": { "dijual": 34, "disewa": 13 },
+      "analisis_properti": [
+        {
+          "jenis_properti": "Rumah Kluster",
+          "kategori_slug": "rumah",
+          "total_unit": 31,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (Tipe 45–54)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 550 Jt",
+              "min_harga": 0,
+              "max_harga": 550000000,
+              "jumlah": 9,
+              "persentase": 29
+            },
+            {
+              "kelas": "Kategori Harga 2 (Tipe 65–80)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 550 Jt – Rp 850 Jt",
+              "min_harga": 550000001,
+              "max_harga": 850000000,
+              "jumlah": 15,
+              "persentase": 48
+            },
+            {
+              "kelas": "Kategori Harga 3 (2 Lantai)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 850 Jt",
+              "min_harga": 850000001,
+              "max_harga": 999999999999,
+              "jumlah": 7,
+              "persentase": 23
+            }
+          ]
+        },
+        {
+          "jenis_properti": "Lahan",
+          "kategori_slug": "lahan",
+          "total_unit": 16,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 400 Jt",
+              "min_harga": 0,
+              "max_harga": 400000000,
+              "jumlah": 6,
+              "persentase": 38
+            },
+            {
+              "kelas": "Kategori Harga 2",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 400 Jt – Rp 750 Jt",
+              "min_harga": 400000001,
+              "max_harga": 750000000,
+              "jumlah": 7,
+              "persentase": 44
+            },
+            {
+              "kelas": "Kategori Harga 3",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 750 Jt",
+              "min_harga": 750000001,
+              "max_harga": 999999999999,
+              "jumlah": 3,
+              "persentase": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kecamatan": "Panakkukang",
+      "kabupaten_kota": "Kota Makassar",
+      "provinsi": "Sulawesi Selatan",
+      "lat": -5.1489,
+      "lng": 119.4482,
+      "polygon": [
+        [-5.1360, 119.4360],
+        [-5.1375, 119.4660],
+        [-5.1585, 119.4650],
+        [-5.1580, 119.4370]
+      ],
+      "total_properti": 55,
+      "ringkasan": { "dijual": 21, "disewa": 34 },
+      "analisis_properti": [
+        {
+          "jenis_properti": "Kosan",
+          "kategori_slug": "kos",
+          "total_unit": 37,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (Standar)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 900 Rb / bln",
+              "min_harga": 0,
+              "max_harga": 900000,
+              "jumlah": 11,
+              "persentase": 30
+            },
+            {
+              "kelas": "Kategori Harga 2 (AC + KM Dalam)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 900 Rb – Rp 1,5 Jt / bln",
+              "min_harga": 900001,
+              "max_harga": 1500000,
+              "jumlah": 19,
+              "persentase": 51
+            },
+            {
+              "kelas": "Kategori Harga 3 (Eksklusif)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 1,5 Jt / bln",
+              "min_harga": 1500001,
+              "max_harga": 999999999999,
+              "jumlah": 7,
+              "persentase": 19
+            }
+          ]
+        },
+        {
+          "jenis_properti": "Ruko",
+          "kategori_slug": "ruko",
+          "total_unit": 18,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 1,8 M",
+              "min_harga": 0,
+              "max_harga": 1800000000,
+              "jumlah": 5,
+              "persentase": 28
+            },
+            {
+              "kelas": "Kategori Harga 2",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 1,8 M – Rp 3,0 M",
+              "min_harga": 1800000001,
+              "max_harga": 3000000000,
+              "jumlah": 8,
+              "persentase": 44
+            },
+            {
+              "kelas": "Kategori Harga 3",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 3,0 M",
+              "min_harga": 3000000001,
+              "max_harga": 999999999999,
+              "jumlah": 5,
+              "persentase": 28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kecamatan": "Rappocini",
+      "kabupaten_kota": "Kota Makassar",
+      "provinsi": "Sulawesi Selatan",
+      "lat": -5.1635,
+      "lng": 119.4368,
+      "polygon": [
+        [-5.1585, 119.4240],
+        [-5.1590, 119.4540],
+        [-5.1785, 119.4530],
+        [-5.1780, 119.4230]
+      ],
+      "total_properti": 39,
+      "ringkasan": { "dijual": 27, "disewa": 12 },
+      "analisis_properti": [
+        {
+          "jenis_properti": "Ruko",
+          "kategori_slug": "ruko",
+          "total_unit": 39,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (2 Lantai)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 1,6 M",
+              "min_harga": 0,
+              "max_harga": 1600000000,
+              "jumlah": 11,
+              "persentase": 28
+            },
+            {
+              "kelas": "Kategori Harga 2 (3 Lantai)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 1,6 M – Rp 2,2 M",
+              "min_harga": 1600000001,
+              "max_harga": 2200000000,
+              "jumlah": 17,
+              "persentase": 44
+            },
+            {
+              "kelas": "Kategori Harga 3 (Poros Pettarani)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 2,2 M",
+              "min_harga": 2200000001,
+              "max_harga": 999999999999,
+              "jumlah": 11,
+              "persentase": 28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kecamatan": "Manggala",
+      "kabupaten_kota": "Kota Makassar",
+      "provinsi": "Sulawesi Selatan",
+      "lat": -5.1712,
+      "lng": 119.4965,
+      "polygon": [
+        [-5.1520, 119.4760],
+        [-5.1540, 119.5190],
+        [-5.1920, 119.5170],
+        [-5.1900, 119.4750]
+      ],
+      "total_properti": 43,
+      "ringkasan": { "dijual": 37, "disewa": 6 },
+      "analisis_properti": [
+        {
+          "jenis_properti": "Lahan",
+          "kategori_slug": "lahan",
+          "total_unit": 27,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (Kavling Siap Bangun)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 500 Jt",
+              "min_harga": 0,
+              "max_harga": 500000000,
+              "jumlah": 12,
+              "persentase": 44
+            },
+            {
+              "kelas": "Kategori Harga 2 (Kavling Luas)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 500 Jt – Rp 900 Jt",
+              "min_harga": 500000001,
+              "max_harga": 900000000,
+              "jumlah": 10,
+              "persentase": 37
+            },
+            {
+              "kelas": "Kategori Harga 3 (Lahan Komersial)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 900 Jt",
+              "min_harga": 900000001,
+              "max_harga": 999999999999,
+              "jumlah": 5,
+              "persentase": 19
+            }
+          ]
+        },
+        {
+          "jenis_properti": "Rumah Kluster",
+          "kategori_slug": "rumah",
+          "total_unit": 16,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 450 Jt",
+              "min_harga": 0,
+              "max_harga": 450000000,
+              "jumlah": 7,
+              "persentase": 44
+            },
+            {
+              "kelas": "Kategori Harga 2",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 450 Jt – Rp 700 Jt",
+              "min_harga": 450000001,
+              "max_harga": 700000000,
+              "jumlah": 6,
+              "persentase": 37
+            },
+            {
+              "kelas": "Kategori Harga 3",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 700 Jt",
+              "min_harga": 700000001,
+              "max_harga": 999999999999,
+              "jumlah": 3,
+              "persentase": 19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kecamatan": "Tamalate",
+      "kabupaten_kota": "Kota Makassar",
+      "provinsi": "Sulawesi Selatan",
+      "lat": -5.1684,
+      "lng": 119.3982,
+      "polygon": [
+        [-5.1560, 119.3830],
+        [-5.1570, 119.4190],
+        [-5.1890, 119.4180],
+        [-5.1880, 119.3820]
+      ],
+      "total_properti": 36,
+      "ringkasan": { "dijual": 25, "disewa": 11 },
+      "analisis_properti": [
+        {
+          "jenis_properti": "Apartemen",
+          "kategori_slug": "apartemen",
+          "total_unit": 36,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (1BR / Studio)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 850 Jt",
+              "min_harga": 0,
+              "max_harga": 850000000,
+              "jumlah": 11,
+              "persentase": 31
+            },
+            {
+              "kelas": "Kategori Harga 2 (2BR Waterfront)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 850 Jt – Rp 1,4 M",
+              "min_harga": 850000001,
+              "max_harga": 1400000000,
+              "jumlah": 17,
+              "persentase": 47
+            },
+            {
+              "kelas": "Kategori Harga 3 (3BR Sunset View)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 1,4 M",
+              "min_harga": 1400000001,
+              "max_harga": 999999999999,
+              "jumlah": 8,
+              "persentase": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kecamatan": "Somba Opu",
+      "kabupaten_kota": "Kabupaten Gowa",
+      "provinsi": "Sulawesi Selatan",
+      "lat": -5.2045,
+      "lng": 119.4562,
+      "polygon": [
+        [-5.1910, 119.4360],
+        [-5.1930, 119.4790],
+        [-5.2220, 119.4770],
+        [-5.2200, 119.4350]
+      ],
+      "total_properti": 44,
+      "ringkasan": { "dijual": 36, "disewa": 8 },
+      "analisis_properti": [
+        {
+          "jenis_properti": "Rumah Tunggal",
+          "kategori_slug": "rumah",
+          "total_unit": 44,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (Ekonomis)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 600 Jt",
+              "min_harga": 0,
+              "max_harga": 600000000,
+              "jumlah": 14,
+              "persentase": 32
+            },
+            {
+              "kelas": "Kategori Harga 2 (Menengah)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 600 Jt – Rp 900 Jt",
+              "min_harga": 600000001,
+              "max_harga": 900000000,
+              "jumlah": 21,
+              "persentase": 48
+            },
+            {
+              "kelas": "Kategori Harga 3 (Halaman Luas)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 900 Jt",
+              "min_harga": 900000001,
+              "max_harga": 999999999999,
+              "jumlah": 9,
+              "persentase": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kecamatan": "Bontomarannu",
+      "kabupaten_kota": "Kabupaten Gowa",
+      "provinsi": "Sulawesi Selatan",
+      "lat": -5.2312,
+      "lng": 119.5015,
+      "polygon": [
+        [-5.2140, 119.4830],
+        [-5.2160, 119.5240],
+        [-5.2490, 119.5220],
+        [-5.2470, 119.4820]
+      ],
+      "total_properti": 38,
+      "ringkasan": { "dijual": 11, "disewa": 27 },
+      "analisis_properti": [
+        {
+          "jenis_properti": "Kosan",
+          "kategori_slug": "kos",
+          "total_unit": 38,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (Hemat Mahasiswa)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 900 Rb / bln",
+              "min_harga": 0,
+              "max_harga": 900000,
+              "jumlah": 19,
+              "persentase": 50
+            },
+            {
+              "kelas": "Kategori Harga 2 (Standar Plus)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 900 Rb – Rp 1,3 Jt / bln",
+              "min_harga": 900001,
+              "max_harga": 1300000,
+              "jumlah": 14,
+              "persentase": 37
+            },
+            {
+              "kelas": "Kategori Harga 3 (AC Eksklusif)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 1,3 Jt / bln",
+              "min_harga": 1300001,
+              "max_harga": 999999999999,
+              "jumlah": 5,
+              "persentase": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kecamatan": "Mandai",
+      "kabupaten_kota": "Kabupaten Maros",
+      "provinsi": "Sulawesi Selatan",
+      "lat": -5.0765,
+      "lng": 119.5482,
+      "polygon": [
+        [-5.0560, 119.5280],
+        [-5.0580, 119.5710],
+        [-5.0950, 119.5690],
+        [-5.0930, 119.5270]
+      ],
+      "total_properti": 29,
+      "ringkasan": { "dijual": 24, "disewa": 5 },
+      "analisis_properti": [
+        {
+          "jenis_properti": "Lahan",
+          "kategori_slug": "lahan",
+          "total_unit": 29,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (Kavling Residensial)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 700 Jt",
+              "min_harga": 0,
+              "max_harga": 700000000,
+              "jumlah": 10,
+              "persentase": 34
+            },
+            {
+              "kelas": "Kategori Harga 2 (Koridor Bandara)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 700 Jt – Rp 1,2 M",
+              "min_harga": 700000001,
+              "max_harga": 1200000000,
+              "jumlah": 13,
+              "persentase": 45
+            },
+            {
+              "kelas": "Kategori Harga 3 (Lahan Logistik)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 1,2 M",
+              "min_harga": 1200000001,
+              "max_harga": 999999999999,
+              "jumlah": 6,
+              "persentase": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kecamatan": "Biringkanaya",
+      "kabupaten_kota": "Kota Makassar",
+      "provinsi": "Sulawesi Selatan",
+      "lat": -5.0985,
+      "lng": 119.5142,
+      "polygon": [
+        [-5.0820, 119.4920],
+        [-5.0840, 119.5320],
+        [-5.1140, 119.5300],
+        [-5.1130, 119.4910]
+      ],
+      "total_properti": 51,
+      "ringkasan": { "dijual": 41, "disewa": 10 },
+      "analisis_properti": [
+        {
+          "jenis_properti": "Rumah Kluster",
+          "kategori_slug": "rumah",
+          "total_unit": 51,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (KPR Pertama)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 600 Jt",
+              "min_harga": 0,
+              "max_harga": 600000000,
+              "jumlah": 23,
+              "persentase": 45
+            },
+            {
+              "kelas": "Kategori Harga 2 (Menengah)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 600 Jt – Rp 850 Jt",
+              "min_harga": 600000001,
+              "max_harga": 850000000,
+              "jumlah": 19,
+              "persentase": 37
+            },
+            {
+              "kelas": "Kategori Harga 3 (2 Lantai)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 850 Jt",
+              "min_harga": 850000001,
+              "max_harga": 999999999999,
+              "jumlah": 9,
+              "persentase": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kecamatan": "Ujung Pandang",
+      "kabupaten_kota": "Kota Makassar",
+      "provinsi": "Sulawesi Selatan",
+      "lat": -5.1415,
+      "lng": 119.4095,
+      "polygon": [
+        [-5.1310, 119.4010],
+        [-5.1320, 119.4210],
+        [-5.1530, 119.4200],
+        [-5.1520, 119.4000]
+      ],
+      "total_properti": 27,
+      "ringkasan": { "dijual": 14, "disewa": 13 },
+      "analisis_properti": [
+        {
+          "jenis_properti": "Apartemen",
+          "kategori_slug": "apartemen",
+          "total_unit": 27,
+          "kelas_harga": [
+            {
+              "kelas": "Kategori Harga 1 (Compact Studio)",
+              "kode_kelas": "1",
+              "rentang_label": "≤ Rp 3,5 Jt / bln",
+              "min_harga": 0,
+              "max_harga": 3500000,
+              "jumlah": 8,
+              "persentase": 30
+            },
+            {
+              "kelas": "Kategori Harga 2 (Losari View)",
+              "kode_kelas": "2",
+              "rentang_label": "Rp 3,5 Jt – Rp 5,5 Jt / bln",
+              "min_harga": 3500001,
+              "max_harga": 5500000,
+              "jumlah": 13,
+              "persentase": 48
+            },
+            {
+              "kelas": "Kategori Harga 3 (Executive Suite)",
+              "kode_kelas": "3",
+              "rentang_label": "> Rp 5,5 Jt / bln",
+              "min_harga": 5500001,
+              "max_harga": 999999999999,
+              "jumlah": 6,
+              "persentase": 22
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
