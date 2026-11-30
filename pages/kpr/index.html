@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Informasi KPR &amp; Simulasi Cicilan Bank BTN — HuniScope AI (huniscope.id)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../shared/css/shared-layout.css" />
+  <link rel="stylesheet" href="./kpr.css" />
+</head>
+<body>
+
+  <!-- GLOBAL HEADER -->
+  <div id="hs-global-header"></div>
+
+  <main class="hs-kpr-main">
+    <!-- ====================================================================
+         1. HERO BANNER KEMITRAAN KPR HUNISCOPE AI × BANK BTN
+         ==================================================================== -->
+    <section class="hs-kpr-hero">
+      <div class="hs-container">
+        <div class="hs-kpr-hero-grid">
+          <div class="hs-kpr-hero-text">
+            <div class="hs-partner-pill">
+              <span>🏦 MITRA RESMI PEMBIAYAAN HUNIAN</span>
+              <strong>HUNISCOPE AI &times; BANK BTN</strong>
+            </div>
+            <h1>Wujudkan Hunian Aman Bencana dengan Skema KPR Bank BTN</h1>
+            <p>
+              Hitung estimasi angsuran bulanan, uang muka (DP), biaya akad awal, serta rasio kemampuan cicilan Anda secara transparan. Setiap pengajuan KPR melalui <strong>huniscope.id</strong> dilengkapi sertifikat spasial <em>Huniscope Fingerprint</em> untuk memperkuat kelayakan agunan.
+            </p>
+            <div class="hs-hero-cta-row">
+              <a href="#hs-kpr-simulator-section" class="hs-btn-emerald">
+                🧮 Mulai Simulasi KPR BTN
+              </a>
+              <a href="../../pages/properti/index.html?transaksi=Dijual" class="hs-btn-outline-light">
+                🏠 Pilih Properti Siap KPR
+              </a>
+            </div>
+          </div>
+
+          <div class="hs-kpr-hero-card">
+            <span class="hs-card-tag">KEUNGGULAN INTEGRASI SPASIAL</span>
+            <h3>Mengapa Ajukan KPR Bank BTN Lewat HuniScope AI?</h3>
+            <ul class="hs-hero-checklist">
+              <li>✅ <strong>Mitigasi Risiko Agunan:</strong> Skor elevasi bebas banjir &amp; tata ruang RTRW terlampir otomatis.</li>
+              <li>✅ <strong>Pilihan Program Lengkap:</strong> KPR BTN Platinum, Gaess Milenial, Sejahtera FLPP &amp; Syariah Hits.</li>
+              <li>✅ <strong>Pendampingan Berkas Cepat:</strong> Terhubung langsung dengan Admin Mitra Lead Bank BTN (<code>082268118842</code>).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. KALKULATOR SIMULASI KPR BANK BTN INTERAKTIF
+         ==================================================================== -->
+    <section class="hs-kpr-simulator-section" id="hs-kpr-simulator-section">
+      <div class="hs-container">
+        <div class="hs-section-head">
+          <div>
+            <span class="hs-eyebrow">KALKULATOR KPR BANK BTN</span>
+            <h2>Simulasi Angsuran &amp; Estimasi Pembayaran Pertama</h2>
+            <p>Pilih properti dari katalog HuniScope AI atau masukkan harga properti impian Anda secara manual.</p>
+          </div>
+          <div class="hs-btn-official-badge">
+            <span>🏦 Mitra Tunggal KPR:</span>
+            <strong>PT Bank Tabungan Negara (Persero) Tbk</strong>
+          </div>
+        </div>
+
+        <div class="hs-simulator-grid">
+          <!-- Kolom Kiri: Formulir Parameter Kredit -->
+          <div class="hs-sim-form-card">
+            <div class="hs-sim-card-title">
+              <h3>1. Parameter Kredit &amp; Uang Muka (DP)</h3>
+              <span id="hs-selected-asset-tag" class="hs-asset-tag">Input Manual / Katalog</span>
+            </div>
+
+            <div class="hs-sim-form-body">
+              <!-- Pilih Aset dari Katalog Dijual (Opsional) -->
+              <div class="hs-field-group">
+                <label for="hs-kpr-asset-picker">Pilih Properti dari Katalog Dijual (Opsional)</label>
+                <select id="hs-kpr-asset-picker" class="hs-input">
+                  <option value="">-- Ketik Harga Manual atau Pilih Aset HuniScope --</option>
+                </select>
+              </div>
+
+              <!-- Harga Properti -->
+              <div class="hs-field-group">
+                <label for="hs-kpr-harga">Harga Properti (Rp)</label>
+                <input
+                  type="number"
+                  id="hs-kpr-harga"
+                  class="hs-input"
+                  value="750000000"
+                  min="50000000"
+                  step="5000000"
+                  required
+                />
+              </div>
+
+              <!-- DP Persen & DP Nominal -->
+              <div class="hs-field-row-2">
+                <div class="hs-field-group">
+                  <label for="hs-kpr-dp-persen">Uang Muka / DP (%)</label>
+                  <input
+                    type="number"
+                    id="hs-kpr-dp-persen"
+                    class="hs-input"
+                    value="15"
+                    min="0"
+                    max="90"
+                    step="0.5"
+                  />
+                </div>
+                <div class="hs-field-group">
+                  <label for="hs-kpr-dp-nominal">Nominal Uang Muka (Rp)</label>
+                  <input
+                    type="number"
+                    id="hs-kpr-dp-nominal"
+                    class="hs-input"
+                    value="112500000"
+                    min="0"
+                    step="1000000"
+                  />
+                </div>
+              </div>
+
+              <!-- Program KPR Bank BTN -->
+              <div class="hs-field-group">
+                <label for="hs-kpr-program">Program KPR Bank BTN</label>
+                <select id="hs-kpr-program" class="hs-input">
+                  <option value="platinum" data-rate="5.99" data-name="KPR BTN Platinum (Fix 5 Tahun)">
+                    KPR BTN Platinum — Suku Bunga Fix 5 Tahun (5,99% p.a.)
+                  </option>
+                  <option value="gaess" data-rate="4.75" data-name="KPR BTN Gaess Milenial (Fix 3 Tahun)">
+                    KPR BTN Gaess Milenial — Suku Bunga Fix 3 Tahun (4,75% p.a.)
+                  </option>
+                  <option value="flpp" data-rate="5.00" data-name="KPR BTN Sejahtera FLPP (Subsidi Pemerintah)">
+                    KPR BTN Sejahtera FLPP / Tapera — Bunga Flat (5,00% p.a.)
+                  </option>
+                  <option value="syariah" data-rate="6.25" data-name="KPR BTN Syariah Hits (Akad Murabahah)">
+                    KPR BTN Syariah Hits — Margin Setara (6,25% p.a.)
+                  </option>
+                </select>
+              </div>
+
+              <!-- Tenor & Penghasilan Bulanan -->
+              <div class="hs-field-row-2">
+                <div class="hs-field-group">
+                  <label for="hs-kpr-tenor">Jangka Waktu (Tenor)</label>
+                  <select id="hs-kpr-tenor" class="hs-input">
+                    <option value="5">5 Tahun (60 Bulan)</option>
+                    <option value="10">10 Tahun (120 Bulan)</option>
+                    <option value="15" selected>15 Tahun (180 Bulan)</option>
+                    <option value="20">20 Tahun (240 Bulan)</option>
+                    <option value="25">25 Tahun (300 Bulan)</option>
+                  </select>
+                </div>
+
+                <div class="hs-field-group">
+                  <label for="hs-kpr-income">Penghasilan Bersih / Bln (Rp)</label>
+                  <input
+                    type="number"
+                    id="hs-kpr-income"
+                    class="hs-input"
+                    value="15000000"
+                    min="0"
+                    step="500000"
+                    placeholder="Untuk cek rasio cicilan"
+                  />
+                </div>
+              </div>
+
+              <button type="button" id="hs-btn-simulate-kpr" class="hs-btn-calc-full">
+                🧮 Hitung Simulasi KPR Bank BTN
+              </button>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan: Panel Hasil Simulasi & Pengajuan Lead WA -->
+          <div class="hs-sim-result-card" id="hs-kpr-result-panel">
+            <div class="hs-result-banner">
+              <span class="hs-res-eyebrow" id="hs-res-program-badge">KPR BTN Platinum — Fix 5 Tahun (5,99% p.a.)</span>
+              <small>Estimasi Angsuran Bulanan Fix</small>
+              <div class="hs-res-monthly-val" id="hs-res-monthly">Rp 5.377.450 / bulan</div>
+            </div>
+
+            <div class="hs-result-details">
+              <div class="hs-res-row">
+                <span>Harga Properti</span>
+                <strong id="hs-res-harga">Rp 750.000.000</strong>
+              </div>
+              <div class="hs-res-row">
+                <span>Uang Muka (DP)</span>
+                <strong id="hs-res-dp">Rp 112.500.000 (15%)</strong>
+              </div>
+              <div class="hs-res-row">
+                <span>Plafon Pinjaman KPR Bank BTN</span>
+                <strong id="hs-res-plafon">Rp 637.500.000</strong>
+              </div>
+              <div class="hs-res-row">
+                <span>Est. Biaya Akad, Provisi, Notaris &amp; Asuransi (±5%)</span>
+                <strong id="hs-res-biaya-awal">Rp 31.875.000</strong>
+              </div>
+              <div class="hs-res-row highlight-total">
+                <span>Estimasi Total Pembayaran Pertama (DP + Biaya + Angsuran 1)</span>
+                <strong id="hs-res-first-payment">Rp 149.752.450</strong>
+              </div>
+            </div>
+
+            <!-- Indikator Rasio Kemampuan Cicilan (DBR) -->
+            <div class="hs-dbr-box ideal" id="hs-res-dbr-box">
+              <strong>📊 Analisis Kemampuan Cicilan (DBR): <span id="hs-res-dbr-pct">35,8%</span></strong>
+              <p id="hs-res-dbr-text">
+                Rasio cicilan berada dalam batas sehat perbankan (&le; 40% dari penghasilan bulanan). Peluang persetujuan kredit tinggi.
+              </p>
+            </div>
+
+            <div class="hs-result-actions">
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                id="hs-btn-apply-btn-wa"
+                class="hs-btn-submit-btn"
+              >
+                ✅ Setuju &amp; Ajukan KPR Bank BTN (WA 082268118842)
+              </a>
+              <p class="hs-disclaimer-note">
+                *Angka simulasi bersifat estimasi indikatif mengikuti ketentuan suku bunga promo PT Bank Tabungan Negara (Persero) Tbk yang berlaku saat akad kredit.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. 4 PRODUK UNGGULAN KPR BANK BTN
+         ==================================================================== -->
+    <section class="hs-products-section">
+      <div class="hs-container">
+        <div class="hs-section-head">
+          <div>
+            <span class="hs-eyebrow">PILIHAN PRODUK PEMBIAYAAN</span>
+            <h2>4 Skema Utama KPR Bank BTN di HuniScope AI</h2>
+            <p>Sesuaikan skema kredit dengan profil penghasilan, usia, serta jenis properti pilihan Anda.</p>
+          </div>
+        </div>
+
+        <div class="hs-products-grid">
+          <article class="hs-product-card">
+            <span class="hs-prod-badge">NON-SUBSIDI POPULER</span>
+            <h3>KPR BTN Platinum</h3>
+            <div class="hs-prod-rate">Mulai 5,99% <span>Fix 5 Thn</span></div>
+            <p>Pembiayaan rumah tapak, apartemen, maupun ruko baru/bekas dengan plafon fleksibel dan tenor hingga 25 tahun.</p>
+            <ul>
+              <li>• Uang muka ringan mulai 10%</li>
+              <li>• Plafon kredit tanpa batas maksimal</li>
+              <li>• Berlaku untuk karyawan, profesional &amp; wiraswasta</li>
+            </ul>
+          </article>
+
+          <article class="hs-product-card featured">
+            <span class="hs-prod-badge emerald">KHUSUS GENERASI MUDA</span>
+            <h3>KPR BTN Gaess Milenial</h3>
+            <div class="hs-prod-rate">Mulai 4,75% <span>Fix 3 Thn</span></div>
+            <p>Dirancang khusus untuk nasabah usia 21–35 tahun dengan fitur cicilan berjenjang dan tenor panjang hingga 30 tahun.</p>
+            <ul>
+              <li>• Bebas biaya administrasi &amp; diskon provisi</li>
+              <li>• Tenor panjang hingga 30 tahun</li>
+              <li>• Tersedia opsi libur bayar pokok (grace period)</li>
+            </ul>
+          </article>
+
+          <article class="hs-product-card">
+            <span class="hs-prod-badge">SUBSIDI PEMERINTAH</span>
+            <h3>KPR BTN Sejahtera FLPP</h3>
+            <div class="hs-prod-rate">5,00% <span>Flat Sepanjang Tenor</span></div>
+            <p>Program pemilikan rumah pertama bagi Masyarakat Berpenghasilan Rendah (MBR) dengan suku bunga tetap hingga lunas.</p>
+            <ul>
+              <li>• Uang muka mulai 1% + Subsidi Bantuan Uang Muka</li>
+              <li>• Bebas PPN &amp; premi asuransi</li>
+              <li>• Tenor hingga 20 tahun</li>
+            </ul>
+          </article>
+
+          <article class="hs-product-card">
+            <span class="hs-prod-badge">PRINSIP SYARIAH</span>
+            <h3>KPR BTN Syariah Hits</h3>
+            <div class="hs-prod-rate">Setara 6,25% <span>Angsuran Pasti</span></div>
+            <p>Pembiayaan hunian berbasis akad <em>Murabahah</em> (jual beli) atau <em>Musyarakah Mutanaqisah</em> dengan kepastian cicilan.</p>
+            <ul>
+              <li>• Bebas fluktuasi bunga pasar</li>
+              <li>• Kepastian jumlah angsuran hingga lunas</li>
+              <li>• Proses verifikasi terintegrasi BTN Syariah</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. TABEL SYARAT DOKUMEN & ALUR PENGAJUAN KPR
+         ==================================================================== -->
+    <section class="hs-docs-section">
+      <div class="hs-container">
+        <div class="hs-section-head">
+          <div>
+            <span class="hs-eyebrow">KELENGKAPAN ADMINISTRASI</span>
+            <h2>Tabel Persyaratan Dokumen KPR Bank BTN</h2>
+            <p>Siapkan dokumen dasar berikut agar tim mitra Bank BTN dapat memproses SLIK OJK dan jadwal akad lebih cepat.</p>
+          </div>
+        </div>
+
+        <div class="hs-table-wrap">
+          <table class="hs-docs-table">
+            <thead>
+              <tr>
+                <th>Kategori Dokumen</th>
+                <th>Karyawan Tetap (ASN / BUMN / Swasta)</th>
+                <th>Wiraswasta / Pengusaha</th>
+                <th>Profesional (Dokter / Konsultan / Dll)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>🪪 Identitas Pribadi</strong></td>
+                <td>e-KTP Pemohon &amp; Pasangan, Kartu Keluarga (KK), Akta Nikah/Cerai, NPWP Pribadi</td>
+                <td>e-KTP Pemohon &amp; Pasangan, Kartu Keluarga (KK), Akta Nikah/Cerai, NPWP Pribadi</td>
+                <td>e-KTP Pemohon &amp; Pasangan, Kartu Keluarga (KK), Akta Nikah/Cerai, NPWP Pribadi</td>
+              </tr>
+              <tr>
+                <td><strong>💼 Legalitas Pekerjaan / Usaha</strong></td>
+                <td>SK Pengangkatan Pegawai Tetap / Surat Keterangan Kerja aktif minimal 1 tahun</td>
+                <td>NIB / SIUP / TDP, Akta Pendirian Usaha &amp; Perubahan, NPWP Badan Usaha</td>
+                <td>Surat Izin Praktik (SIP) / Lisensi Profesi yang masih berlaku</td>
+              </tr>
+              <tr>
+                <td><strong>💳 Bukti Penghasilan &amp; Rekening</strong></td>
+                <td>Slip gaji 3 bulan terakhir &amp; rekening koran tabungan 3 bulan terakhir</td>
+                <td>Laporan keuangan / catatan omzet &amp; rekening koran usaha 6 bulan terakhir</td>
+                <td>Bukti pendapatan praktik / SPT Tahunan &amp; rekening koran 6 bulan terakhir</td>
+              </tr>
+              <tr>
+                <td><strong>🛰️ Dokumen Agunan &amp; Spasial</strong></td>
+                <td colspan="3">
+                  Fotokopi SHM/SHGB, IMB/PBG, PBB tahun terakhir, serta <strong>Laporan PDF Huniscope Fingerprint</strong> (otomatis dilampirkan oleh HuniScope AI).
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. FAQ SEPUTAR KPR BANK BTN
+         ==================================================================== -->
+    <section class="hs-faq-section">
+      <div class="hs-container">
+        <div class="hs-section-head">
+          <div>
+            <span class="hs-eyebrow">TANYA JAWAB KPR</span>
+            <h2>Pertanyaan Umum Pengajuan KPR Bank BTN</h2>
+          </div>
+        </div>
+
+        <div class="hs-faq-list" id="hs-kpr-faq-list">
+          <div class="hs-faq-item open">
+            <button type="button" class="hs-faq-question">
+              <span>1. Apa keuntungan melampirkan laporan Huniscope Fingerprint saat mengajukan KPR Bank BTN?</span>
+              <span class="hs-faq-icon">&minus;</span>
+            </button>
+            <div class="hs-faq-answer">
+              <p>
+                Bank BTN menilai kelayakan agunan dari aspek fisik, legalitas, dan risiko lingkungan. Dengan laporan 16 parameter <em>Huniscope Fingerprint</em> (elevasi bebas banjir, kesesuaian tata ruang RTRW, akses jalan, dan valuasi <em>AI Market Price</em>), proses verifikasi risiko agunan menjadi jauh lebih transparan dan terukur.
+              </p>
+            </div>
+          </div>
+
+          <div class="hs-faq-item">
+            <button type="button" class="hs-faq-question">
+              <span>2. Berapa persen rasio cicilan maksimal yang disarankan agar pengajuan KPR disetujui?</span>
+              <span class="hs-faq-icon">+</span>
+            </button>
+            <div class="hs-faq-answer">
+              <p>
+                Secara umum, perbankan menyarankan total angsuran bulanan (termasuk cicilan berjalan lainnya) tidak melebihi <strong>35% hingga 40%</strong> dari penghasilan bersih bulanan (atau <em>joint income</em> suami-istri). Anda dapat menguji rasio ini langsung pada kalkulator simulasi di atas.
+              </p>
+            </div>
+          </div>
+
+          <div class="hs-faq-item">
+            <button type="button" class="hs-faq-question">
+              <span>3. Siapa yang akan menghubungi saya setelah menekan tombol Setuju &amp; Ajukan KPR Bank BTN?</span>
+              <span class="hs-faq-icon">+</span>
+            </button>
+            <div class="hs-faq-answer">
+              <p>
+                Anda akan langsung terhubung ke kanal resmi <strong>Admin HuniScope AI Mitra Lead Bank BTN (082268118842)</strong> yang akan membantu pengecekan kelengkapan dokumen awal, penjadwalan survei agunan, serta penyambungan ke petugas kredit Bank BTN cabang terdekat.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- GLOBAL FOOTER -->
+  <div id="hs-global-footer"></div>
+
+  <script src="../../shared/js/config.js"></script>
+  <script src="../../shared/js/auth-guard.js"></script>
+  <script src="../../shared/js/header.js"></script>
+  <script src="../../shared/js/footer.js"></script>
+  <script src="./kpr.js"></script>
+</body>
+</html>
