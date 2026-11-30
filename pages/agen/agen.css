@@ -1,0 +1,643 @@
+/* ==========================================================================
+   HUNISCOPE AI — ISOLATED AGENTS & VERIFIED DEVELOPERS DIRECTORY STYLES
+   Theme: Hijau Emerald & Navy Dongker (Gradasi Cerah - Gelap)
+   ========================================================================== */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.hs-agen-main {
+  padding-bottom: 56px;
+}
+
+.hs-container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.hs-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.hs-eyebrow {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  color: var(--hs-emerald-dark);
+  background: var(--hs-emerald-soft);
+  padding: 4px 11px;
+  border-radius: 99px;
+  margin-bottom: 8px;
+}
+
+.hs-section-head h2 {
+  font-size: 1.56rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  letter-spacing: -0.3px;
+  margin-bottom: 5px;
+}
+
+.hs-section-head p {
+  font-size: 0.9rem;
+  color: var(--hs-muted);
+  max-width: 680px;
+}
+
+/* ==========================================================================
+   1. HERO BANNER
+   ========================================================================== */
+.hs-agen-hero {
+  background: linear-gradient(128deg, #040f22 0%, #0b2852 55%, #065f46 100%);
+  color: #ffffff;
+  padding: 42px 0 48px;
+  border-bottom: 3px solid var(--hs-emerald);
+}
+
+.hs-agen-hero-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.95fr;
+  align-items: center;
+  gap: 30px;
+}
+
+.hs-integrity-pill {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(5, 16, 33, 0.58);
+  border: 1px solid rgba(110, 231, 183, 0.45);
+  color: #6ee7b7;
+  font-size: 0.73rem;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  padding: 6px 13px;
+  border-radius: 99px;
+  margin-bottom: 16px;
+}
+
+.hs-agen-hero-text h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1.24;
+  letter-spacing: -0.4px;
+  margin-bottom: 14px;
+}
+
+.hs-agen-hero-text p {
+  font-size: 0.95rem;
+  color: #d1fae5;
+  line-height: 1.65;
+  margin-bottom: 24px;
+  max-width: 640px;
+}
+
+.hs-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hs-btn-emerald {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #34d399 0%, #059669 100%);
+  color: #04151f;
+  font-size: 0.88rem;
+  font-weight: 800;
+  padding: 12px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(5, 150, 105, 0.32);
+  transition: transform 0.15s ease;
+}
+
+.hs-btn-emerald:hover {
+  transform: translateY(-2px);
+}
+
+.hs-btn-outline-light {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 11px 18px;
+  border-radius: 10px;
+  text-decoration: none;
+  border: 1.5px solid rgba(110, 231, 183, 0.45);
+}
+
+.hs-btn-outline-light:hover {
+  background: rgba(16, 185, 129, 0.22);
+}
+
+.hs-agen-stats-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.hs-stat-item {
+  background: rgba(5, 16, 33, 0.56);
+  border: 1px solid rgba(110, 231, 183, 0.35);
+  border-radius: 15px;
+  padding: 18px 16px;
+  backdrop-filter: blur(8px);
+}
+
+.hs-stat-item strong {
+  display: block;
+  font-size: 1.42rem;
+  font-weight: 800;
+  color: #34d399;
+  margin-bottom: 4px;
+}
+
+.hs-stat-item span {
+  display: block;
+  font-size: 0.78rem;
+  color: #cbd5e1;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   2. FILTER TOOLBAR & DIREKTORI KARTU MITRA
+   ========================================================================== */
+.hs-directory-section {
+  padding-top: 42px;
+  margin-bottom: 54px;
+}
+
+.hs-count-pill {
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 10px;
+}
+
+.hs-filter-toolbar {
+  background: var(--hs-surface);
+  border: 1px solid var(--hs-border);
+  border-radius: 15px;
+  padding: 16px 18px;
+  display: grid;
+  grid-template-columns: 1.15fr 1.45fr;
+  gap: 14px;
+  margin-bottom: 24px;
+  box-shadow: var(--hs-shadow-sm);
+}
+
+.hs-filter-controls {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.hs-input {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--hs-text);
+  background: #f8fafc;
+  border: 1.5px solid var(--hs-border);
+  border-radius: 10px;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.hs-input:focus {
+  outline: none;
+  background: #ffffff;
+  border-color: var(--hs-emerald);
+}
+
+.hs-partners-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.hs-loading-box {
+  grid-column: 1 / -1;
+  background: var(--hs-surface);
+  border: 1.5px dashed var(--hs-border);
+  border-radius: 16px;
+  padding: 44px 20px;
+  text-align: center;
+  color: var(--hs-muted);
+  font-size: 0.9rem;
+}
+
+/* Kartu Mitra Pengembang / Agen */
+.hs-partner-card {
+  background: var(--hs-surface);
+  border: 1px solid var(--hs-border);
+  border-top: 4px solid var(--hs-emerald);
+  border-radius: 16px;
+  padding: 22px 20px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--hs-shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hs-partner-card.is-owner {
+  border-top-color: var(--hs-navy-mid);
+}
+
+.hs-partner-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--hs-shadow-md);
+}
+
+.hs-partner-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  margin-bottom: 14px;
+}
+
+.hs-partner-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #0a1f3d 0%, #059669 100%);
+  color: #ffffff;
+  font-size: 1.45rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.hs-partner-role-badge {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 6px;
+  margin-bottom: 5px;
+}
+
+.hs-partner-role-badge.developer {
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+}
+
+.hs-partner-role-badge.pemilik {
+  background: #eff6ff;
+  color: #1e40af;
+  border: 1px solid #bfdbfe;
+}
+
+.hs-partner-name {
+  font-size: 1.04rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  line-height: 1.3;
+  margin-bottom: 3px;
+}
+
+.hs-partner-region {
+  font-size: 0.77rem;
+  color: var(--hs-muted);
+  font-weight: 600;
+}
+
+.hs-partner-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  background: #f8fafc;
+  border: 1px solid var(--hs-border);
+  border-radius: 11px;
+  padding: 10px 8px;
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+.hs-pm-item strong {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+}
+
+.hs-pm-item.emerald strong {
+  color: var(--hs-emerald-dark);
+}
+
+.hs-pm-item span {
+  display: block;
+  font-size: 0.68rem;
+  color: var(--hs-muted);
+  font-weight: 600;
+}
+
+.hs-partner-assets-box {
+  margin-bottom: 16px;
+}
+
+.hs-partner-assets-title {
+  display: block;
+  font-size: 0.73rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  margin-bottom: 7px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.hs-partner-asset-links {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hs-partner-asset-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 6px 10px;
+  text-decoration: none;
+  font-size: 0.78rem;
+  color: var(--hs-text);
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.hs-partner-asset-link:hover {
+  border-color: var(--hs-emerald);
+  background: #f0fdf4;
+}
+
+.hs-partner-asset-link strong {
+  font-weight: 700;
+  color: var(--hs-navy-dark);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hs-partner-asset-link span {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--hs-emerald-dark);
+  white-space: nowrap;
+}
+
+.hs-partner-footer {
+  margin-top: auto;
+  padding-top: 13px;
+  border-top: 1px solid var(--hs-border);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.hs-btn-wa-partner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: linear-gradient(135deg, #10b981 0%, #046c4e 100%);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 9px 10px;
+  border-radius: 9px;
+}
+
+.hs-btn-wa-partner:hover {
+  opacity: 0.92;
+}
+
+.hs-btn-catalog-partner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0a1f3d;
+  color: #6ee7b7;
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 9px 10px;
+  border-radius: 9px;
+}
+
+.hs-btn-catalog-partner:hover {
+  background: #102d56;
+}
+
+/* ==========================================================================
+   3. STANDAR VERIFIKASI & PENDAFTARAN MITRA BARU
+   ========================================================================== */
+.hs-join-partner-section {
+  background: linear-gradient(180deg, #eef3f8 0%, #e4ecea 100%);
+  border-top: 1px solid var(--hs-border);
+  padding: 48px 0;
+}
+
+.hs-join-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 26px;
+  align-items: start;
+}
+
+.hs-standards-card,
+.hs-onboarding-card {
+  background: var(--hs-surface);
+  border: 1px solid var(--hs-border);
+  border-radius: 18px;
+  padding: 26px 26px;
+  box-shadow: var(--hs-shadow-md);
+}
+
+.hs-standards-card {
+  border-top: 4px solid var(--hs-navy-dark);
+}
+
+.hs-onboarding-card {
+  border-top: 4px solid var(--hs-emerald);
+}
+
+.hs-standards-card h2 {
+  font-size: 1.42rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  margin-bottom: 6px;
+}
+
+.hs-standards-card > p {
+  font-size: 0.88rem;
+  color: var(--hs-muted);
+  margin-bottom: 20px;
+  line-height: 1.55;
+}
+
+.hs-pillar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hs-pillar-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: #f8fafc;
+  border: 1px solid var(--hs-border);
+  border-radius: 13px;
+  padding: 15px 16px;
+}
+
+.hs-pillar-icon {
+  font-size: 1.5rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.hs-pillar-item h3 {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  margin-bottom: 4px;
+}
+
+.hs-pillar-item p {
+  font-size: 0.82rem;
+  color: var(--hs-text);
+  line-height: 1.55;
+}
+
+.hs-badge-new {
+  display: inline-block;
+  font-size: 0.69rem;
+  font-weight: 800;
+  background: #065f46;
+  color: #6ee7b7;
+  padding: 3px 9px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.hs-onboard-head h3 {
+  font-size: 1.24rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  margin-bottom: 5px;
+}
+
+.hs-onboard-head p {
+  font-size: 0.84rem;
+  color: var(--hs-muted);
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+.hs-onboard-form {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.hs-field-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.hs-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hs-field-group label {
+  font-size: 0.77rem;
+  font-weight: 700;
+  color: var(--hs-navy-dark);
+}
+
+.hs-btn-submit-partner {
+  margin-top: 4px;
+  width: 100%;
+  padding: 13px 16px;
+  background: linear-gradient(135deg, #10b981 0%, #046c4e 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 11px;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(5, 150, 105, 0.28);
+  transition: transform 0.15s ease;
+}
+
+.hs-btn-submit-partner:hover {
+  transform: translateY(-1px);
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 1120px) {
+  .hs-partners-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hs-filter-toolbar {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 920px) {
+  .hs-agen-hero-grid,
+  .hs-join-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .hs-filter-controls,
+  .hs-partners-grid,
+  .hs-field-row-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .hs-agen-hero-text h1 {
+    font-size: 1.56rem;
+  }
+}
