@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agen Properti &amp; Pengembang Terverifikasi — HuniScope AI (huniscope.id)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../shared/css/shared-layout.css" />
+  <link rel="stylesheet" href="./agen.css" />
+</head>
+<body>
+
+  <!-- GLOBAL HEADER -->
+  <div id="hs-global-header"></div>
+
+  <main class="hs-agen-main">
+    <!-- ====================================================================
+         1. HERO BANNER DIREKTORI PENGEMBANG & AGEN TERVERIFIKASI
+         ==================================================================== -->
+    <section class="hs-agen-hero">
+      <div class="hs-container">
+        <div class="hs-agen-hero-grid">
+          <div class="hs-agen-hero-text">
+            <div class="hs-integrity-pill">
+              <span>🛡️ ALGORITHMIC INTEGRITY &amp; VERIFIED PARTNERS</span>
+            </div>
+            <h1>Mitra Pengembang &amp; Agen Properti Terverifikasi HuniScope AI</h1>
+            <p>
+              Seluruh pengembang korporasi (PT), agen properti, dan pemilik aset tunggal di <strong>huniscope.id</strong> telah melalui verifikasi identitas, legalitas sertifikat awal, serta komitmen transparansi skor geospasial <em>Huniscope Fingerprint</em> tanpa manipulasi peringkat.
+            </p>
+            <div class="hs-hero-actions">
+              <a href="#hs-directory-section" class="hs-btn-emerald">
+                🏢 Telusuri Direktori Mitra
+              </a>
+              <a href="#hs-join-partner-section" class="hs-btn-outline-light">
+                🤝 Daftar Sebagai Mitra Pengembang / Agen
+              </a>
+            </div>
+          </div>
+
+          <div class="hs-agen-stats-box">
+            <div class="hs-stat-item">
+              <strong id="hs-stat-total-partners">0</strong>
+              <span>Mitra &amp; Pemilik Terverifikasi</span>
+            </div>
+            <div class="hs-stat-item">
+              <strong id="hs-stat-total-units">0</strong>
+              <span>Total Portofolio Aset</span>
+            </div>
+            <div class="hs-stat-item">
+              <strong id="hs-stat-avg-fp">0.0 / 10</strong>
+              <span>Rata-rata Skor Fingerprint</span>
+            </div>
+            <div class="hs-stat-item">
+              <strong>2 Provinsi</strong>
+              <span>DKI Jakarta &amp; Sulawesi Selatan</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. FILTER & DIREKTORI MITRA PENGEMBANG / AGEN
+         ==================================================================== -->
+    <section class="hs-directory-section" id="hs-directory-section">
+      <div class="hs-container">
+        <div class="hs-section-head">
+          <div>
+            <span class="hs-eyebrow">DIREKTORI MITRA RESMI</span>
+            <h2>Daftar Pengembang (PT), Agen &amp; Pemilik Aset</h2>
+            <p>Hubungi mitra langsung melalui WhatsApp atau tinjau rekam jejak kualitas lingkungan dari seluruh proyek yang mereka kelola.</p>
+          </div>
+          <div class="hs-count-pill">
+            Menampilkan <strong id="hs-partner-visible-count">0</strong> Mitra Terverifikasi
+          </div>
+        </div>
+
+        <!-- Bar Filter & Pencarian -->
+        <div class="hs-filter-toolbar">
+          <div class="hs-search-box">
+            <label for="hs-agen-search" class="sr-only">Cari Nama Pengembang / Agen / Kecamatan</label>
+            <input
+              type="text"
+              id="hs-agen-search"
+              class="hs-input"
+              placeholder="🔍 Cari nama PT developer, pemilik, atau wilayah kecamatan..."
+            />
+          </div>
+
+          <div class="hs-filter-controls">
+            <select id="hs-agen-type-filter" class="hs-input">
+              <option value="all">Semua Kategori Mitra</option>
+              <option value="developer">🏢 Mitra Pengembang (PT / Korporasi)</option>
+              <option value="pemilik">👤 Pemilik Tunggal / Agen Independen</option>
+            </select>
+
+            <select id="hs-agen-region-filter" class="hs-input">
+              <option value="all">Semua Wilayah (Jakarta &amp; Sulsel)</option>
+              <option value="DKI Jakarta">DKI Jakarta</option>
+              <option value="Sulawesi Selatan">Sulawesi Selatan</option>
+            </select>
+
+            <select id="hs-agen-sort" class="hs-input">
+              <option value="units_desc">Urutkan: Jumlah Proyek Terbanyak</option>
+              <option value="fp_desc">Urutkan: Skor Fingerprint Tertinggi</option>
+              <option value="name_asc">Urutkan: Nama Mitra (A–Z)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Grid Kartu Mitra Pengembang / Agen -->
+        <div class="hs-partners-grid" id="hs-partners-grid">
+          <div class="hs-loading-box">Memuat direktori pengembang &amp; agen terverifikasi...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. STANDAR VERIFIKASI & PENDAFTARAN MITRA BARU
+         ==================================================================== -->
+    <section class="hs-join-partner-section" id="hs-join-partner-section">
+      <div class="hs-container">
+        <div class="hs-join-grid">
+          <!-- Kolom Kiri: 3 Pilar Standar Verifikasi HuniScope AI -->
+          <div class="hs-standards-card">
+            <span class="hs-eyebrow">STANDAR KURASI &amp; INTEGRITAS</span>
+            <h2>3 Pilar Verifikasi Mitra di HuniScope AI</h2>
+            <p>
+              Kami memastikan pembeli dan penyewa bertransaksi dengan pihak yang sah serta memperoleh data spasial yang jujur.
+            </p>
+
+            <div class="hs-pillar-list">
+              <div class="hs-pillar-item">
+                <span class="hs-pillar-icon">🪪</span>
+                <div>
+                  <h3>1. Validasi Identitas &amp; Legalitas Badan Usaha</h3>
+                  <p>Verifikasi NIB/akta perusahaan untuk pengembang (PT/CV) maupun kesesuaian identitas pemilik sertifikat (SHM/SHGB) untuk aset tunggal.</p>
+                </div>
+              </div>
+
+              <div class="hs-pillar-item">
+                <span class="hs-pillar-icon">🛰️</span>
+                <div>
+                  <h3>2. Kepatuhan Algorithmic Integrity</h3>
+                  <p>Mitra sepakat bahwa skor mitigasi bencana, kualitas udara, dan evaluasi <em>AI Market Price</em> dihitung otomatis oleh sistem tanpa intervensi berbayar.</p>
+                </div>
+              </div>
+
+              <div class="hs-pillar-item">
+                <span class="hs-pillar-icon">⬡</span>
+                <div>
+                  <h3>3. Perlindungan Privasi Lokasi Grid H3</h3>
+                  <p>Titik koordinat eksak properti dilindungi dalam 1 sel heksagon H3 untuk mencegah perantara liar dan memastikan hanya calon pembeli serius yang survei.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan: Formulir Onboarding Mitra Developer / Agen -->
+          <div class="hs-onboarding-card">
+            <div class="hs-onboard-head">
+              <span class="hs-badge-new">ONBOARDING MITRA BETA</span>
+              <h3>Ajukan Verifikasi Pengembang / Pemilik Aset</h3>
+              <p>Daftarkan kluster perumahan, kavling, ruko, atau properti tunggal Anda untuk mendapatkan analisis spasial dan eksposur pembeli terkurasi.</p>
+            </div>
+
+            <form id="hs-partner-apply-form" class="hs-onboard-form">
+              <div class="hs-field-group">
+                <label for="hs-partner-name">Nama Perusahaan (PT/CV) atau Nama Pemilik</label>
+                <input
+                  type="text"
+                  id="hs-partner-name"
+                  class="hs-input"
+                  placeholder="Contoh: PT Makassar Griya Sejahtera"
+                  required
+                />
+              </div>
+
+              <div class="hs-field-row-2">
+                <div class="hs-field-group">
+                  <label for="hs-partner-category">Kategori Mitra</label>
+                  <select id="hs-partner-category" class="hs-input">
+                    <option value="Mitra Pengembang (PT/CV)">Mitra Pengembang (PT/CV)</option>
+                    <option value="Agen Properti Terdaftar">Agen Properti Terdaftar</option>
+                    <option value="Pemilik Properti Tunggal">Pemilik Properti Tunggal</option>
+                  </select>
+                </div>
+
+                <div class="hs-field-group">
+                  <label for="hs-partner-region">Wilayah Operasional</label>
+                  <select id="hs-partner-region" class="hs-input">
+                    <option value="Sulawesi Selatan (Makassar / Gowa / Maros)">Sulawesi Selatan</option>
+                    <option value="DKI Jakarta (Jaksel / Jaktim / Jakpus / Jakbar / Jakut)">DKI Jakarta</option>
+                    <option value="Nasional / Wilayah Lainnya">Wilayah Lainnya</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="hs-field-row-2">
+                <div class="hs-field-group">
+                  <label for="hs-partner-wa">Nomor WhatsApp Aktif</label>
+                  <input
+                    type="tel"
+                    id="hs-partner-wa"
+                    class="hs-input"
+                    placeholder="Contoh: 081234567890"
+                    required
+                  />
+                </div>
+
+                <div class="hs-field-group">
+                  <label for="hs-partner-unit-count">Estimasi Jumlah Unit / Lahan</label>
+                  <input
+                    type="number"
+                    id="hs-partner-unit-count"
+                    class="hs-input"
+                    value="5"
+                    min="1"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="hs-field-group">
+                <label for="hs-partner-note">Keterangan Singkat Proyek / Lokasi Kecamatan</label>
+                <textarea
+                  id="hs-partner-note"
+                  class="hs-input"
+                  rows="3"
+                  placeholder="Sebutkan lokasi kecamatan, jenis aset (kluster/lahan/ruko), dan status sertifikat..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="hs-btn-submit-partner">
+                💬 Kirim Pengajuan Mitra ke Admin HuniScope AI &rarr;
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- GLOBAL FOOTER -->
+  <div id="hs-global-footer"></div>
+
+  <script src="../../shared/js/config.js"></script>
+  <script src="../../shared/js/auth-guard.js"></script>
+  <script src="../../shared/js/header.js"></script>
+  <script src="../../shared/js/footer.js"></script>
+  <script src="./agen.js"></script>
+</body>
+</html>
