@@ -1,0 +1,3136 @@
+{
+  "metadata": {
+    "version": "1.0-beta",
+    "last_updated": "2026-11-30",
+    "total_listings": 20,
+    "regions": ["DKI Jakarta", "Sulawesi Selatan"]
+  },
+  "listings": [
+    {
+      "id": "HS-JKT-001",
+      "nama_properti": "Dharmawangsa Green Residence Tipe 145",
+      "tipe_properti": "Rumah Kluster",
+      "tipe_komersil": "Dijual",
+      "lokasi": {
+        "kecamatan": "Kebayoran Baru",
+        "kabupaten_kota": "Kota Administrasi Jakarta Selatan",
+        "provinsi": "DKI Jakarta"
+      },
+      "waktu_upload": "2026-11-28",
+      "status": "Tersedia",
+      "harga": 4850000000,
+      "harga_label": "Rp 4,85 Miliar",
+      "harga_per_m2": null,
+      "lat": -6.2442,
+      "lng": 106.7985,
+      "gambar": "../../shared/assets/images/jkt-01.jpg",
+      "fallback_gambar": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80",
+      "ai_market_price": {
+        "status_harga": "Normal / Harga Wajar",
+        "badge_type": "fair",
+        "selisih_persen": -1.2,
+        "estimasi_nego_wajar": 4750000000,
+        "estimasi_nego_wajar_label": "Rp 4,75 Miliar"
+      },
+      "huniscope_routing": {
+        "tujuan_utama": "Kawasan Bisnis SCBD Sudirman",
+        "estimasi_rute": {
+          "mobil": { "jarak_km": 3.4, "waktu_menit": 11 },
+          "motor": { "jarak_km": 3.2, "waktu_menit": 8 },
+          "jalan_kaki": { "jarak_km": 2.9, "waktu_menit": 35 }
+        },
+        "titik_terdekat": {
+          "transportasi": [
+            { "nama": "Stasiun MRT Blok A", "jarak_km": 0.65 },
+            { "nama": "Halte TransJakarta Blok M", "jarak_km": 1.1 },
+            { "nama": "Stasiun MRT ASEAN", "jarak_km": 1.3 }
+          ],
+          "spbu": [
+            { "nama": "SPBU Pertamina Panglima Polim", "jarak_km": 0.8 },
+            { "nama": "SPBU Shell Antasari", "jarak_km": 1.4 },
+            { "nama": "SPBU BP-AKR Radio Dalam", "jarak_km": 1.7 }
+          ],
+          "sd": [
+            { "nama": "SDN Kebayoran Baru 01", "jarak_km": 0.5 },
+            { "nama": "SD Pangudi Luhur", "jarak_km": 0.9 },
+            { "nama": "SD Al-Azhar Pusat", "jarak_km": 1.6 }
+          ],
+          "smp": [
+            { "nama": "SMPN 19 Jakarta", "jarak_km": 0.75 },
+            { "nama": "SMP Pangudi Luhur", "jarak_km": 1.0 },
+            { "nama": "SMP Tarakanita 1", "jarak_km": 1.2 }
+          ],
+          "sma": [
+            { "nama": "SMAN 6 Jakarta", "jarak_km": 1.1 },
+            { "nama": "SMAN 70 Jakarta", "jarak_km": 1.2 },
+            { "nama": "SMA Al-Azhar 1", "jarak_km": 1.6 }
+          ],
+          "kampus": [
+            { "nama": "Universitas Muhammadiyah Prof. Dr. HAMKA", "jarak_km": 1.8 },
+            { "nama": "Universitas Al-Azhar Indonesia", "jarak_km": 1.7 },
+            { "nama": "STIK-PTIK Kebayoran", "jarak_km": 1.4 }
+          ],
+          "kesehatan": [
+            { "nama": "RS Pusat Pertamina (RSPP)", "jarak_km": 1.5 },
+            { "nama": "RS Brawijaya Antasari", "jarak_km": 1.6 },
+            { "nama": "Puskesmas Kebayoran Baru", "jarak_km": 0.85 }
+          ],
+          "kebutuhan_pokok": [
+            { "nama": "GrandLucky Superstore Radio Dalam", "jarak_km": 1.3 },
+            { "nama": "Pasar Santa Modern", "jarak_km": 2.1 },
+            { "nama": "Ranch Market Dharmawangsa", "jarak_km": 0.55 }
+          ],
+          "jasa_harian": [
+            { "nama": "JNE & J&T Express Panglima Polim", "jarak_km": 0.6 },
+            { "nama": "Kantor Pos Kebayoran Baru", "jarak_km": 1.1 },
+            { "nama": "5asec Laundry Dharmawangsa", "jarak_km": 0.5 }
+          ],
+          "kuliner": [
+            { "nama": "Dharmawangsa Square Dining", "jarak_km": 0.5 },
+            { "nama": "Kawasan Kuliner Melawai / Little Tokyo", "jarak_km": 1.0 },
+            { "nama": "Senopati Culinary District", "jarak_km": 2.3 }
+          ],
+          "rekreasi_olahraga": [
+            { "nama": "Taman Ayodya Barito", "jarak_km": 0.95 },
+            { "nama": "Taman Literasi Martha Tiahahu", "jarak_km": 1.1 },
+            { "nama": "GOR Bulungan", "jarak_km": 1.2 }
+          ],
+          "keagamaan": [
+            { "nama": "Masjid Raya Pondok Indah", "jarak_km": 2.6 },
+            { "nama": "Masjid Agung Al-Azhar", "jarak_km": 1.6 },
+            { "nama": "Gereja St. Yohanes Penginjil", "jarak_km": 1.1 }
+          ]
+        }
+      },
+      "huniscope_fingerprint": {
+        "skor_livability_total": 8.9,
+        "risiko_banjir": { "skor": 8.8, "label": "Sangat Rendah (Elevasi Tinggi)" },
+        "risiko_banjir_bandang": { "skor": 9.5, "label": "Sangat Rendah" },
+        "risiko_gempa": { "skor": 7.6, "label": "Rendah - Moderat" },
+        "risiko_tsunami_rob": { "skor": 9.9, "label": "Bebas Risiko Rob & Tsunami" },
+        "risiko_longsor": { "skor": 9.4, "label": "Sangat Rendah (Kontur Datar)" },
+        "risiko_erupsi_gunung": { "skor": 9.2, "label": "Sangat Rendah" },
+        "risiko_angin_kencang": { "skor": 8.4, "label": "Rendah" },
+        "risiko_likuifaksi": { "skor": 8.9, "label": "Sangat Rendah" },
+        "keamanan_sosial": { "skor": 9.2, "label": "Sangat Aman (Dekat Polres Jaksel)" },
+        "kenyamanan_lingkungan": { "skor": 8.8, "label": "Asri & Tenang" },
+        "kualitas_udara": { "skor": 7.4, "label": "Cukup Baik (Kanopi Hijau Rapat)" },
+        "kualitas_air": { "skor": 8.6, "label": "Baik (PAM Jaya + Tanah Bebas Intrusi)" },
+        "kondisi_cuaca": { "skor": 8.1, "label": "Mikro-Iklim Teduh (28.1°C)" },
+        "akses_pusat_transportasi": { "skor": 9.4, "label": "Sangat Dekat MRT" },
+        "akses_layanan_dasar": { "skor": 9.3, "label": "Sangat Lengkap" },
+        "akses_pusat_ekonomi": { "skor": 9.5, "label": "Sangat Strategis" },
+        "proyeksi_2100": {
+          "skor_investasi": 9.3,
+          "harga_2030": "Rp 42,5 Jt / m²",
+          "harga_2050": "Rp 78,0 Jt / m²",
+          "harga_2100": "Rp 165,0 Jt / m²",
+          "cagr": "+7.8% / tahun",
+          "iklim_cmip6": "Ketahanan Infrastruktur Tinggi terhadap Curah Hujan Ekstrem"
+        }
+      },
+      "spesifikasi": {
+        "lebar_jalan_akses": "2 Jalur (Row 8 Meter)",
+        "luas_tanah": 120,
+        "luas_bangunan": 145,
+        "kamar_tidur": 4,
+        "kamar_mandi": 3,
+        "jumlah_lantai": 2,
+        "hadap_rumah": "Utara",
+        "sumber_air": "PAM & Sumur Bor",
+        "sertifikat": "SHM",
+        "daya_listrik": 4400,
+        "kondisi_properti": "Baru",
+        "fasilitas_rumah": {
+          "taman": "Ada",
+          "carport": "Ada",
+          "kolam": "Tidak Ada"
+        },
+        "fasilitas_rumah_lainnya": "Smart Door Lock, Instalasi Solar Water Heater",
+        "fasilitas_kluster": {
+          "kolam_renang": "Tidak Ada",
+          "security": "Ada",
+          "club_house": "Ada",
+          "masjid": "Ada",
+          "taman_hijau": "Ada",
+          "aula_musyawarah": "Tidak Ada",
+          "lapangan_olahraga": "Tidak Ada",
+          "minimarket": "Tidak Ada"
+        },
+        "fasilitas_kluster_lainnya": "One Gate System & Underground Cable",
+        "deskripsi": "Rumah kluster modern di jantung Kebayoran Baru dengan akses jalan kaki ke Stasiun MRT Blok A. Lingkungan rindang, bebas banjir historis, dan sistem keamanan 24 jam.",
+        "developer_pemilik": "PT Dharmawangsa Karya Properti",
+        "nomor_wa": "6281234567890"
+      }
+    },
+    {
+      "id": "HS-JKT-002",
+      "nama_properti": "Kuningan Sky Suites 2BR Fully Furnished",
+      "tipe_properti": "Apartemen",
+      "tipe_komersil": "Disewa",
+      "lokasi": {
+        "kecamatan": "Setiabudi",
+        "kabupaten_kota": "Kota Administrasi Jakarta Selatan",
+        "provinsi": "DKI Jakarta"
+      },
+      "waktu_upload": "2026-11-29",
+      "status": "Tersedia",
+      "harga": 11500000,
+      "harga_label": "Rp 11,5 Jt / bulan",
+      "harga_per_m2": null,
+      "lat": -6.2154,
+      "lng": 106.8286,
+      "gambar": "../../shared/assets/images/jkt-02.jpg",
+      "fallback_gambar": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=80",
+      "ai_market_price": {
+        "status_harga": "Di Bawah Harga Pasar",
+        "badge_type": "under",
+        "selisih_persen": -7.5,
+        "estimasi_nego_wajar": 11000000,
+        "estimasi_nego_wajar_label": "Rp 11,0 Jt / bulan"
+      },
+      "huniscope_routing": {
+        "tujuan_utama": "Menara Astra / Sudirman Central",
+        "estimasi_rute": {
+          "mobil": { "jarak_km": 2.1, "waktu_menit": 8 },
+          "motor": { "jarak_km": 2.0, "waktu_menit": 6 },
+          "jalan_kaki": { "jarak_km": 1.6, "waktu_menit": 20 }
+        },
+        "titik_terdekat": {
+          "transportasi": [
+            { "nama": "Stasiun LRT Setiabudi", "jarak_km": 0.45 },
+            { "nama": "Halte TransJakarta Karet Kuningan", "jarak_km": 0.5 },
+            { "nama": "Stasiun MRT Setiabudi Astra", "jarak_km": 1.2 }
+          ],
+          "spbu": [
+            { "nama": "SPBU Pertamina Rasuna Said", "jarak_km": 0.9 },
+            { "nama": "SPBU Shell Gatot Subroto", "jarak_km": 1.8 },
+            { "nama": "SPBU Pertamina Menteng", "jarak_km": 2.1 }
+          ],
+          "sd": [
+            { "nama": "SDN Karet 01", "jarak_km": 0.7 },
+            { "nama": "SD Morning Star Academy", "jarak_km": 0.8 },
+            { "nama": "SD St. Theresia", "jarak_km": 2.4 }
+          ],
+          "smp": [
+            { "nama": "SMPN 58 Jakarta", "jarak_km": 0.6 },
+            { "nama": "SMP HighScope Kuningan", "jarak_km": 0.9 },
+            { "nama": "SMP Labschool Kebayoran", "jarak_km": 3.5 }
+          ],
+          "sma": [
+            { "nama": "SMAN 3 Jakarta", "jarak_km": 0.85 },
+            { "nama": "SMA Santa Ursula", "jarak_km": 3.8 },
+            { "nama": "SMAN 79 Jakarta", "jarak_km": 1.9 }
+          ],
+          "kampus": [
+            { "nama": "Universitas Bakrie", "jarak_km": 1.1 },
+            { "nama": "Perbanas Institute", "jarak_km": 0.75 },
+            { "nama": "Unika Atma Jaya Semanggi", "jarak_km": 1.8 }
+          ],
+          "kesehatan": [
+            { "nama": "RS MMC Kuningan", "jarak_km": 0.9 },
+            { "nama": "Mayapada Hospital Kuningan", "jarak_km": 1.1 },
+            { "nama": "MRCCC Siloam Semanggi", "jarak_km": 2.0 }
+          ],
+          "kebutuhan_pokok": [
+            { "nama": "Setiabudi One Supermarket", "jarak_km": 0.4 },
+            { "nama": "Lotte Shopping Avenue", "jarak_km": 1.3 },
+            { "nama": "Hero Epicentrum", "jarak_km": 1.0 }
+          ],
+          "jasa_harian": [
+            { "nama": "JNE Kuningan", "jarak_km": 0.35 },
+            { "nama": "Kantor Pos Setiabudi", "jarak_km": 0.6 },
+            { "nama": "Laundry Express Tower B", "jarak_km": 0.05 }
+          ],
+          "kuliner": [
+            { "nama": "Setiabudi One Food & Dining", "jarak_km": 0.4 },
+            { "nama": "Epicentrum Walk", "jarak_km": 1.0 },
+            { "nama": "Pasar Festival Kuningan", "jarak_km": 0.95 }
+          ],
+          "rekreasi_olahraga": [
+            { "nama": "Gelanggang Mahasiswa Soemantri", "jarak_km": 0.9 },
+            { "nama": "Taman Menteng", "jarak_km": 1.9 },
+            { "nama": "Taman Suropati", "jarak_km": 2.1 }
+          ],
+          "keagamaan": [
+            { "nama": "Masjid Al-Bakrie Epicentrum", "jarak_km": 1.1 },
+            { "nama": "Masjid Sunda Kelapa", "jarak_km": 1.8 },
+            { "nama": "Gereja St. Ignatius Loyola", "jarak_km": 1.7 }
+          ]
+        }
+      },
+      "huniscope_fingerprint": {
+        "skor_livability_total": 8.6,
+        "risiko_banjir": { "skor": 8.4, "label": "Rendah (Drainase Terpadu)" },
+        "risiko_banjir_bandang": { "skor": 9.4, "label": "Sangat Rendah" },
+        "risiko_gempa": { "skor": 7.8, "label": "Rendah (Struktur Tahan Gempa)" },
+        "risiko_tsunami_rob": { "skor": 9.9, "label": "Bebas Risiko Rob & Tsunami" },
+        "risiko_longsor": { "skor": 9.8, "label": "Bebas Risiko Longsor" },
+        "risiko_erupsi_gunung": { "skor": 9.2, "label": "Sangat Rendah" },
+        "risiko_angin_kencang": { "skor": 8.2, "label": "Rendah" },
+        "risiko_likuifaksi": { "skor": 8.7, "label": "Sangat Rendah" },
+        "keamanan_sosial": { "skor": 9.1, "label": "Sangat Aman (Zona Diplomatik)" },
+        "kenyamanan_lingkungan": { "skor": 8.0, "label": "Modern & Tertata" },
+        "kualitas_udara": { "skor": 6.8, "label": "Sedang (Koridor Utama Kota)" },
+        "kualitas_air": { "skor": 8.8, "label": "Sangat Baik (Filtrasi Gedung)" },
+        "kondisi_cuaca": { "skor": 7.7, "label": "Cukup Nyaman (28.9°C)" },
+        "akses_pusat_transportasi": { "skor": 9.7, "label": "Sangat Dekat LRT & MRT" },
+        "akses_layanan_dasar": { "skor": 9.5, "label": "Sangat Lengkap" },
+        "akses_pusat_ekonomi": { "skor": 9.8, "label": "Jantung Segitiga Emas" },
+        "proyeksi_2100": {
+          "skor_investasi": 9.1,
+          "harga_2030": "Rp 38,0 Jt / m²",
+          "harga_2050": "Rp 68,5 Jt / m²",
+          "harga_2100": "Rp 142,0 Jt / m²",
+          "cagr": "+7.2% / tahun",
+          "iklim_cmip6": "Stabil terhadap Risiko Iklim Urban"
+        }
+      },
+      "spesifikasi": {
+        "lebar_jalan_akses": "2 Jalur (Akses Boulevard)",
+        "luas_unit": 68,
+        "kamar_tidur": 2,
+        "kamar_mandi": 1,
+        "kondisi_perabotan": "Furnished",
+        "nomor_lantai": 18,
+        "sertifikat": "Lengkap (Strata Title)",
+        "daya_listrik": 3500,
+        "kondisi_properti": "Baru",
+        "pemandangan": "City View Sudirman - Rasuna Said",
+        "fasilitas": {
+          "tempat_jemur": "Ada",
+          "security_24_jam": "Ada",
+          "mini_market": "Ada"
+        },
+        "deskripsi": "Unit apartemen siap huni di lantai 18 dengan pemandangan gedung pencakar langit Sudirman. Sangat ideal untuk eksekutif muda, hanya 5 menit jalan kaki menuju Stasiun LRT Setiabudi.",
+        "developer_pemilik": "Ibu Ratna Kusuma (Pemilik Langsung)",
+        "nomor_wa": "6281234567890"
+      }
+    },
+    {
+      "id": "HS-JKT-003",
+      "nama_properti": "Kost Griya Cendekia UI - Lenteng Agung",
+      "tipe_properti": "Kosan",
+      "tipe_komersil": "Disewa",
+      "lokasi": {
+        "kecamatan": "Jagakarsa",
+        "kabupaten_kota": "Kota Administrasi Jakarta Selatan",
+        "provinsi": "DKI Jakarta"
+      },
+      "waktu_upload": "2026-11-29",
+      "status": "Tersedia",
+      "harga": 1750000,
+      "harga_label": "Rp 1,75 Jt / bulan",
+      "harga_per_m2": null,
+      "lat": -6.3365,
+      "lng": 106.8322,
+      "gambar": "../../shared/assets/images/jkt-03.jpg",
+      "fallback_gambar": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=900&q=80",
+      "ai_market_price": {
+        "status_harga": "Di Bawah Harga Pasar",
+        "badge_type": "under",
+        "selisih_persen": -9.4,
+        "estimasi_nego_wajar": 1650000,
+        "estimasi_nego_wajar_label": "Rp 1,65 Jt / bulan"
+      },
+      "huniscope_routing": {
+        "tujuan_utama": "Kampus Universitas Indonesia (UI Depok)",
+        "estimasi_rute": {
+          "mobil": { "jarak_km": 2.2, "waktu_menit": 7 },
+          "motor": { "jarak_km": 1.9, "waktu_menit": 5 },
+          "jalan_kaki": { "jarak_km": 1.5, "waktu_menit": 18 }
+        },
+        "titik_terdekat": {
+          "transportasi": [
+            { "nama": "Stasiun KRL Universitas Indonesia", "jarak_km": 0.6 },
+            { "nama": "Stasiun KRL Lenteng Agung", "jarak_km": 0.95 },
+            { "nama": "Halte Busway / JakLingko UI", "jarak_km": 0.55 }
+          ],
+          "spbu": [
+            { "nama": "SPBU Pertamina Lenteng Agung", "jarak_km": 0.8 },
+            { "nama": "SPBU Shell Margonda", "jarak_km": 2.4 },
+            { "nama": "SPBU Pertamina Tanjung Barat", "jarak_km": 3.1 }
+          ],
+          "sd": [
+            { "nama": "SDN Lenteng Agung 01", "jarak_km": 0.7 },
+            { "nama": "SD Islam Al-Azhar Jagakarsa", "jarak_km": 1.8 },
+            { "nama": "SDIT Nurul Fikri", "jarak_km": 2.6 }
+          ],
+          "smp": [
+            { "nama": "SMPN 98 Jakarta", "jarak_km": 0.9 },
+            { "nama": "SMP Cakra Buana", "jarak_km": 2.2 },
+            { "nama": "SMPN 211 Jakarta", "jarak_km": 1.5 }
+          ],
+          "sma": [
+            { "nama": "SMAN 38 Jakarta", "jarak_km": 0.85 },
+            { "nama": "SMAN 109 Jakarta", "jarak_km": 1.7 },
+            { "nama": "SMA Avicenna Jagakarsa", "jarak_km": 2.0 }
+          ],
+          "kampus": [
+            { "nama": "Universitas Indonesia (Gerbang Utama)", "jarak_km": 0.75 },
+            { "nama": "Universitas Pancasila", "jarak_km": 1.1 },
+            { "nama": "IISIP Jakarta", "jarak_km": 0.9 }
+          ],
+          "kesehatan": [
+            { "nama": "RS Universitas Indonesia (RSUI)", "jarak_km": 2.3 },
+            { "nama": "RS Zahirah Jagakarsa", "jarak_km": 1.9 },
+            { "nama": "Klinik Satelit Makara UI", "jarak_km": 1.4 }
+          ],
+          "kebutuhan_pokok": [
+            { "nama": "Indomaret & Alfamart Lenteng Agung", "jarak_km": 0.15 },
+            { "nama": "Superindo Jagakarsa", "jarak_km": 1.8 },
+            { "nama": "Pasar Lenteng Agung", "jarak_km": 1.0 }
+          ],
+          "jasa_harian": [
+            { "nama": "J&T & SiCepat Mahasiswa", "jarak_km": 0.2 },
+            { "nama": "Laundry Kiloan Cendekia", "jarak_km": 0.05 },
+            { "nama": "Fotokopi & Percetakan Skripsi 24 Jam", "jarak_km": 0.12 }
+          ],
+          "kuliner": [
+            { "nama": "Sentra Kuliner Mahasiswa Kutek / LA", "jarak_km": 0.3 },
+            { "nama": "Kafe Belajar & Co-Working Space", "jarak_km": 0.4 },
+            { "nama": "Kantin Fakultas Teknik UI", "jarak_km": 1.2 }
+          ],
+          "rekreasi_olahraga": [
+            { "nama": "Hutan Kota & Jalur Sepeda UI", "jarak_km": 0.9 },
+            { "nama": "Stadion UI", "jarak_km": 1.5 },
+            { "nama": "Setu Babakan", "jarak_km": 3.4 }
+          ],
+          "keagamaan": [
+            { "nama": "Masjid Ukhuwah Islamiyah UI", "jarak_km": 1.3 },
+            { "nama": "Masjid Jami Al-Ikhlas LA", "jarak_km": 0.25 },
+            { "nama": "Gereja St. Herkulanus", "jarak_km": 2.8 }
+          ]
+        }
+      },
+      "huniscope_fingerprint": {
+        "skor_livability_total": 8.5,
+        "risiko_banjir": { "skor": 8.7, "label": "Sangat Rendah" },
+        "risiko_banjir_bandang": { "skor": 9.3, "label": "Sangat Rendah" },
+        "risiko_gempa": { "skor": 7.6, "label": "Rendah - Moderat" },
+        "risiko_tsunami_rob": { "skor": 9.9, "label": "Bebas Risiko Rob & Tsunami" },
+        "risiko_longsor": { "skor": 8.9, "label": "Rendah" },
+        "risiko_erupsi_gunung": { "skor": 9.0, "label": "Sangat Rendah" },
+        "risiko_angin_kencang": { "skor": 8.5, "label": "Rendah" },
+        "risiko_likuifaksi": { "skor": 8.8, "label": "Sangat Rendah" },
+        "keamanan_sosial": { "skor": 8.4, "label": "Aman (Area Mahasiswa)" },
+        "kenyamanan_lingkungan": { "skor": 8.6, "label": "Rindang Dekat Hutan Kota UI" },
+        "kualitas_udara": { "skor": 8.1, "label": "Baik (Disangga Vegetasi UI)" },
+        "kualitas_air": { "skor": 8.5, "label": "Baik (Air Tanah Jernih)" },
+        "kondisi_cuaca": { "skor": 8.3, "label": "Sejuk & Nyaman (27.6°C)" },
+        "akses_pusat_transportasi": { "skor": 9.2, "label": "Sangat Dekat Stasiun KRL" },
+        "akses_layanan_dasar": { "skor": 8.8, "label": "Lengkap" },
+        "akses_pusat_ekonomi": { "skor": 8.4, "label": "Ekonomi Mahasiswa Aktif" },
+        "proyeksi_2100": {
+          "skor_investasi": 8.7,
+          "harga_2030": "Rp 14,2 Jt / m²",
+          "harga_2050": "Rp 27,5 Jt / m²",
+          "harga_2100": "Rp 61,0 Jt / m²",
+          "cagr": "+7.5% / tahun",
+          "iklim_cmip6": "Mikro-Iklim Terlindungi Kawasan Hijau"
+        }
+      },
+      "spesifikasi": {
+        "tipe_kos": "Campur",
+        "fasilitas_kosan_bersama": {
+          "taman": "Ada",
+          "wifi": "Ada",
+          "penjaga_kos": "Ada",
+          "cctv": "Ada",
+          "dapur_umum": "Ada",
+          "kompor": "Ada",
+          "kulkas": "Ada",
+          "dispenser": "Ada",
+          "ruang_tamu": "Ada",
+          "ruang_jemur": "Ada",
+          "parkir_mobil": "Tidak Ada",
+          "parkir_motor": "Ada",
+          "pagar_gerbang": "Ada"
+        },
+        "jumlah_kamar_mandi_umum": 2,
+        "fasilitas_kamar_mandi_umum": {
+          "wc_jongkok": "Ada",
+          "wc_duduk": "Tidak Ada",
+          "shower": "Ada",
+          "water_heater": "Tidak Ada",
+          "bak_mandi": "Tidak Ada"
+        },
+        "ukuran_kamar": "3.5 x 4 Meter",
+        "fasilitas_kamar": {
+          "token_sendiri": "Ada",
+          "ac": "Ada",
+          "kipas_angin": "Tidak Ada",
+          "meja": "Ada",
+          "jendela": "Ada",
+          "bantal": "Ada",
+          "kasur": "Ada",
+          "lemari": "Ada",
+          "selimut": "Ada",
+          "cermin": "Ada",
+          "kursi": "Ada",
+          "kulkas": "Tidak Ada",
+          "tv": "Tidak Ada",
+          "rak_sepatu": "Ada",
+          "mini_pantry": "Tidak Ada",
+          "kamar_mandi_dalam": "Ada"
+        },
+        "fasilitas_kamar_mandi_pribadi": {
+          "wc_jongkok": "Tidak Ada",
+          "wc_duduk": "Ada",
+          "shower": "Ada",
+          "water_heater": "Ada",
+          "bak_mandi": "Tidak Ada"
+        },
+        "peraturan_kosan": {
+          "tamu_menginap": "Tidak Boleh",
+          "tamu_menginap_biaya": "Tidak",
+          "jam_malam": "Tidak (Akses Kartu RFID 24 Jam)",
+          "maks_perkamar": 1,
+          "pasutri_buku_nikah": "Tidak",
+          "bawa_anak_kk": "Tidak",
+          "bawa_hewan_surat_sehat": "Tidak",
+          "pakai_deposit": "Ya (Rp 500.000)",
+          "biaya_parkir_mobil": "Tidak Tersedia Parkir Mobil",
+          "merokok_di_kamar": "Tidak Boleh",
+          "merokok_di_lingkungan": "Boleh (Area Balkon Khusus)",
+          "membawa_lawan_jenis": "Tidak Boleh Masuk Kamar"
+        },
+        "deskripsi": "Kost mahasiswa eksklusif hanya 7 menit jalan kaki ke Stasiun KRL UI. Dilengkapi Wi-Fi 300 Mbps, kamar mandi dalam water heater, dan udara sejuk dari Hutan Kota UI.",
+        "developer_pemilik": "Bapak Drs. Hendra Wijaya (Pemilik Kost)",
+        "nomor_wa": "6281234567890"
+      }
+    },
+    {
+      "id": "HS-JKT-004",
+      "nama_properti": "Ruko Boulevard Raya Kelapa Gading 3.5 Lantai",
+      "tipe_properti": "Ruko",
+      "tipe_komersil": "Dijual",
+      "lokasi": {
+        "kecamatan": "Kelapa Gading",
+        "kabupaten_kota": "Kota Administrasi Jakarta Utara",
+        "provinsi": "DKI Jakarta"
+      },
+      "waktu_upload": "2026-11-27",
+      "status": "Tersedia",
+      "harga": 6400000000,
+      "harga_label": "Rp 6,40 Miliar",
+      "harga_per_m2": null,
+      "lat": -6.1585,
+      "lng": 106.9056,
+      "gambar": "../../shared/assets/images/jkt-04.jpg",
+      "fallback_gambar": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80",
+      "ai_market_price": {
+        "status_harga": "Di Atas Harga Pasar",
+        "badge_type": "over",
+        "selisih_persen": 6.2,
+        "estimasi_nego_wajar": 6000000000,
+        "estimasi_nego_wajar_label": "Rp 6,00 Miliar"
+      },
+      "huniscope_routing": {
+        "tujuan_utama": "Pelabuhan Tanjung Priok / Tol Wiyoto Wiyono",
+        "estimasi_rute": {
+          "mobil": { "jarak_km": 4.8, "waktu_menit": 12 },
+          "motor": { "jarak_km": 4.5, "waktu_menit": 9 },
+          "jalan_kaki": { "jarak_km": 4.2, "waktu_menit": 52 }
+        },
+        "titik_terdekat": {
+          "transportasi": [
+            { "nama": "Stasiun LRT Boulevard Utara", "jarak_km": 0.4 },
+            { "nama": "Halte TransJakarta Sunter Kelapa Gading", "jarak_km": 1.3 },
+            { "nama": "Gerbang Tol Sunter Podomoro", "jarak_km": 2.5 }
+          ],
+          "spbu": [
+            { "nama": "SPBU Pertamina Boulevard Raya", "jarak_km": 0.7 },
+            { "nama": "SPBU Shell Kelapa Gading", "jarak_km": 1.1 },
+            { "nama": "SPBU BP-AKR Kelapa Gading", "jarak_km": 1.5 }
+          ],
+          "sd": [
+            { "nama": "SD BPK Penabur Kelapa Gading", "jarak_km": 1.2 },
+            { "nama": "SD Al-Azhar Kelapa Gading", "jarak_km": 1.6 },
+            { "nama": "SDN Kelapa Gading Timur 03", "jarak_km": 0.9 }
+          ],
+          "smp": [
+            { "nama": "SMPK 4 Penabur", "jarak_km": 1.3 },
+            { "nama": "SMP Marie Joseph", "jarak_km": 1.5 },
+            { "nama": "SMPN 123 Jakarta", "jarak_km": 1.8 }
+          ],
+          "sma": [
+            { "nama": "SMAK 5 Penabur", "jarak_km": 1.4 },
+            { "nama": "SMAN 45 Jakarta", "jarak_km": 1.7 },
+            { "nama": "SMA Don Bosco 1", "jarak_km": 2.1 }
+          ],
+          "kampus": [
+            { "nama": "Kwik Kian Gie School of Business", "jarak_km": 2.4 },
+            { "nama": "Universitas 17 Agustus 1945 Jakarta", "jarak_km": 3.2 },
+            { "nama": "STIE Indonesia Rawamangun", "jarak_km": 4.5 }
+          ],
+          "kesehatan": [
+            { "nama": "RS Mitra Keluarga Kelapa Gading", "jarak_km": 1.1 },
+            { "nama": "RS Gading Pluit", "jarak_km": 1.9 },
+            { "nama": "RSUD Koja", "jarak_km": 3.8 }
+          ],
+          "kebutuhan_pokok": [
+            { "nama": "Mall Kelapa Gading (MKG 1-5)", "jarak_km": 0.65 },
+            { "nama": "Bella Terra Lifestyle Center", "jarak_km": 1.8 },
+            { "nama": "Pasar Mandiri Kelapa Gading", "jarak_km": 0.9 }
+          ],
+          "jasa_harian": [
+            { "nama": "Kantor Cabang BCA, Mandiri, & BTN Boulevard", "jarak_km": 0.1 },
+            { "nama": "JNE Main Hub Kelapa Gading", "jarak_km": 0.5 },
+            { "nama": "Kantor Pos Kelapa Gading", "jarak_km": 1.2 }
+          ],
+          "kuliner": [
+            { "nama": "Sentra Kuliner Kelapa Gading Boulevard", "jarak_km": 0.05 },
+            { "nama": "Gading Walk MKG", "jarak_km": 0.65 },
+            { "nama": "La Piazza Culinary", "jarak_km": 0.8 }
+          ],
+          "rekreasi_olahraga": [
+            { "nama": "Taman Jogging 1 & 2 Kelapa Gading", "jarak_km": 0.7 },
+            { "nama": "Kelapa Gading Sports Club", "jarak_km": 1.3 },
+            { "nama": "Mall of Indonesia (MOI)", "jarak_km": 2.1 }
+          ],
+          "keagamaan": [
+            { "nama": "Masjid Al-Musyawarah Kelapa Gading", "jarak_km": 0.75 },
+            { "nama": "Gereja St. Yakobus", "jarak_km": 1.5 },
+            { "nama": "Vihara Mahavira Graha", "jarak_km": 2.3 }
+          ]
+        }
+      },
+      "huniscope_fingerprint": {
+        "skor_livability_total": 8.0,
+        "risiko_banjir": { "skor": 6.4, "label": "Moderat (Perlu Pompa Kawasan)" },
+        "risiko_banjir_bandang": { "skor": 9.2, "label": "Sangat Rendah" },
+        "risiko_gempa": { "skor": 7.5, "label": "Rendah - Moderat" },
+        "risiko_tsunami_rob": { "skor": 7.8, "label": "Rendah (Jarak Pesisir > 4 km)" },
+        "risiko_longsor": { "skor": 9.9, "label": "Bebas Risiko Longsor" },
+        "risiko_erupsi_gunung": { "skor": 9.3, "label": "Sangat Rendah" },
+        "risiko_angin_kencang": { "skor": 8.0, "label": "Rendah" },
+        "risiko_likuifaksi": { "skor": 7.9, "label": "Rendah" },
+        "keamanan_sosial": { "skor": 8.8, "label": "Aman (Koridor Komersial Aktif)" },
+        "kenyamanan_lingkungan": { "skor": 7.4, "label": "Ramai Komersial" },
+        "kualitas_udara": { "skor": 6.5, "label": "Sedang (Lalu Lintas Padat)" },
+        "kualitas_air": { "skor": 7.9, "label": "Baik (PAM Jaya)" },
+        "kondisi_cuaca": { "skor": 7.4, "label": "Hangat Pesisir (29.4°C)" },
+        "akses_pusat_transportasi": { "skor": 9.5, "label": "Sangat Dekat LRT & Tol" },
+        "akses_layanan_dasar": { "skor": 9.2, "label": "Sangat Lengkap" },
+        "akses_pusat_ekonomi": { "skor": 9.7, "label": "Pusat Bisnis & Kuliner Utama" },
+        "proyeksi_2100": {
+          "skor_investasi": 8.4,
+          "harga_2030": "Rp 36,5 Jt / m²",
+          "harga_2050": "Rp 64,0 Jt / m²",
+          "harga_2100": "Rp 128,0 Jt / m²",
+          "cagr": "+7.1% / tahun",
+          "iklim_cmip6": "Perlu Mitigasi Drainase Mikro Jangka Panjang"
+        }
+      },
+      "spesifikasi": {
+        "lebar_jalan_akses": "2 Jalur (Boulevard Utama 4 Lajur)",
+        "area_parkir_mobil": 6,
+        "luas_tanah": 90,
+        "pxl_tanah": "5 x 18 Meter",
+        "luas_bangunan": 295,
+        "pxl_bangunan": "5 x 16 Meter (3.5 Lantai)",
+        "kamar_mandi": 3,
+        "jumlah_lantai": 3,
+        "hadap_bangunan": "Timur",
+        "sumber_air": "PAM",
+        "sertifikat": "HGB Murni",
+        "daya_listrik": 11000,
+        "kondisi_properti": "Bekas (Terawat)",
+        "tahun_pembangunan": 2016,
+        "tahun_renovasi_terakhir": 2024,
+        "kondisi_perabotan": "Semi Furnished",
+        "fasilitas_ruko": {
+          "rooftop": "Ada",
+          "ac": "Ada",
+          "telepon": "Ada",
+          "kanopi": "Ada",
+          "lift": "Tidak Ada",
+          "dapur": "Ada"
+        },
+        "deskripsi": "Ruko komersial prime di poros Boulevard Kelapa Gading, hanya 400m dari Stasiun LRT. Area parkir luas, cocok untuk klinik kecantikan, kantor cabang bank, atau restoran.",
+        "developer_pemilik": "Gading Prima Commercial Realty",
+        "nomor_wa": "6281234567890"
+      }
+    },
+    {
+      "id": "HS-JKT-005",
+      "nama_properti": "Rumah Tunggal Tropis Cipete Cilandak",
+      "tipe_properti": "Rumah Tunggal",
+      "tipe_komersil": "Dijual",
+      "lokasi": {
+        "kecamatan": "Cilandak",
+        "kabupaten_kota": "Kota Administrasi Jakarta Selatan",
+        "provinsi": "DKI Jakarta"
+      },
+      "waktu_upload": "2026-11-26",
+      "status": "Tersedia",
+      "harga": 3950000000,
+      "harga_label": "Rp 3,95 Miliar",
+      "harga_per_m2": null,
+      "lat": -6.2768,
+      "lng": 106.8042,
+      "gambar": "../../shared/assets/images/jkt-05.jpg",
+      "fallback_gambar": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
+      "ai_market_price": {
+        "status_harga": "Di Bawah Harga Pasar",
+        "badge_type": "under",
+        "selisih_persen": -5.8,
+        "estimasi_nego_wajar": 3800000000,
+        "estimasi_nego_wajar_label": "Rp 3,80 Miliar"
+      },
+      "huniscope_routing": {
+        "tujuan_utama": "Perkantoran TB Simatupang",
+        "estimasi_rute": {
+          "mobil": { "jarak_km": 2.9, "waktu_menit": 9 },
+          "motor": { "jarak_km": 2.7, "waktu_menit": 7 },
+          "jalan_kaki": { "jarak_km": 2.5, "waktu_menit": 31 }
+        },
+        "titik_terdekat": {
+          "transportasi": [
+            { "nama": "Stasiun MRT Cipete Raya", "jarak_km": 0.55 },
+            { "nama": "Stasiun MRT Fatmawati Indomaret", "jarak_km": 1.6 },
+            { "nama": "Gerbang Tol Fatmawati 1", "jarak_km": 1.8 }
+          ],
+          "spbu": [
+            { "nama": "SPBU Pertamina Fatmawati", "jarak_km": 0.7 },
+            { "nama": "SPBU Shell Cipete", "jarak_km": 0.9 },
+            { "nama": "SPBU Vivo Antasari", "jarak_km": 1.4 }
+          ],
+          "sd": [
+            { "nama": "SDN Cipete Selatan 01", "jarak_km": 0.45 },
+            { "nama": "SD Pelita Harapan Kemang", "jarak_km": 1.9 },
+            { "nama": "SD HighScope Indonesia TB Simatupang", "jarak_km": 2.4 }
+          ],
+          "smp": [
+            { "nama": "SMPN 68 Jakarta", "jarak_km": 0.65 },
+            { "nama": "SMP Al-Izhar Pondok Labu", "jarak_km": 3.1 },
+            { "nama": "SMP Pangudi Luhur", "jarak_km": 3.4 }
+          ],
+          "sma": [
+            { "nama": "SMAN 34 Jakarta", "jarak_km": 2.9 },
+            { "nama": "SMAN 66 Jakarta", "jarak_km": 2.6 },
+            { "nama": "SMA Gonzaga", "jarak_km": 3.8 }
+          ],
+          "kampus": [
+            { "nama": "Universitas Prasetiya Mulya Cilandak", "jarak_km": 2.1 },
+            { "nama": "UPN Veteran Jakarta", "jarak_km": 3.3 },
+            { "nama": "Politeknik Negeri Media Kreatif", "jarak_km": 4.9 }
+          ],
+          "kesehatan": [
+            { "nama": "RSUP Fatmawati", "jarak_km": 1.9 },
+            { "nama": "RS Setia Mitra", "jarak_km": 1.1 },
+            { "nama": "RS Pondok Indah", "jarak_km": 3.2 }
+          ],
+          "kebutuhan_pokok": [
+            { "nama": "Lotte Mart Fatmawati", "jarak_km": 1.2 },
+            { "nama": "Cilandak Town Square (Citos)", "jarak_km": 2.2 },
+            { "nama": "Pasar Cipete", "jarak_km": 0.6 }
+          ],
+          "jasa_harian": [
+            { "nama": "JNE Cipete Raya", "jarak_km": 0.4 },
+            { "nama": "Kantor Pos Fatmawati", "jarak_km": 1.0 },
+            { "nama": "Laundry & Dry Clean Cipete", "jarak_km": 0.3 }
+          ],
+          "kuliner": [
+            { "nama": "Koridor Kafe & Resto Cipete Raya", "jarak_km": 0.35 },
+            { "nama": "Citos Culinary", "jarak_km": 2.2 },
+            { "nama": "Kemang Raya Dining", "jarak_km": 2.5 }
+          ],
+          "rekreasi_olahraga": [
+            { "nama": "Taman Sawo Cipete", "jarak_km": 0.4 },
+            { "nama": "Urban Forest Cipete", "jarak_km": 0.6 },
+            { "nama": "Cilandak Sports Center", "jarak_km": 2.0 }
+          ],
+          "keagamaan": [
+            { "nama": "Masjid Jami Al-Barkah Cipete", "jarak_km": 0.4 },
+            { "nama": "Masjid Darussalam Cilandak", "jarak_km": 1.1 },
+            { "nama": "Gereja Kristus Raja Pejompongan", "jarak_km": 3.6 }
+          ]
+        }
+      },
+      "huniscope_fingerprint": {
+        "skor_livability_total": 8.8,
+        "risiko_banjir": { "skor": 8.6, "label": "Sangat Rendah" },
+        "risiko_banjir_bandang": { "skor": 9.4, "label": "Sangat Rendah" },
+        "risiko_gempa": { "skor": 7.6, "label": "Rendah - Moderat" },
+        "risiko_tsunami_rob": { "skor": 9.9, "label": "Bebas Risiko Rob & Tsunami" },
+        "risiko_longsor": { "skor": 9.2, "label": "Sangat Rendah" },
+        "risiko_erupsi_gunung": { "skor": 9.1, "label": "Sangat Rendah" },
+        "risiko_angin_kencang": { "skor": 8.5, "label": "Rendah" },
+        "risiko_likuifaksi": { "skor": 8.8, "label": "Sangat Rendah" },
+        "keamanan_sosial": { "skor": 8.9, "label": "Sangat Aman" },
+        "kenyamanan_lingkungan": { "skor": 9.0, "label": "Asri & Dekat Urban Forest" },
+        "kualitas_udara": { "skor": 7.8, "label": "Baik" },
+        "kualitas_air": { "skor": 8.7, "label": "Sangat Baik (Sumur Bor Jernih)" },
+        "kondisi_cuaca": { "skor": 8.2, "label": "Teduh & Nyaman (27.9°C)" },
+        "akses_pusat_transportasi": { "skor": 9.3, "label": "Dekat MRT Cipete Raya" },
+        "akses_layanan_dasar": { "skor": 9.1, "label": "Sangat Lengkap" },
+        "akses_pusat_ekonomi": { "skor": 9.2, "label": "Dekat Koridor TB Simatupang" },
+        "proyeksi_2100": {
+          "skor_investasi": 9.0,
+          "harga_2030": "Rp 31,5 Jt / m²",
+          "harga_2050": "Rp 59,0 Jt / m²",
+          "harga_2100": "Rp 129,0 Jt / m²",
+          "cagr": "+7.6% / tahun",
+          "iklim_cmip6": "Ketahanan Iklim & RTH Sangat Baik"
+        }
+      },
+      "spesifikasi": {
+        "lebar_jalan_akses": "2 Jalur (Jalan Lingkungan Lebar)",
+        "luas_tanah": 150,
+        "luas_bangunan": 180,
+        "kamar_tidur": 4,
+        "kamar_mandi": 3,
+        "jumlah_lantai": 2,
+        "hadap_rumah": "Selatan",
+        "sumber_air": "Sumur Bor",
+        "sertifikat": "SHM",
+        "daya_listrik": 3500,
+        "kondisi_properti": "Bekas (Renovasi Total)",
+        "fasilitas_rumah": {
+          "taman": "Ada",
+          "carport": "Ada",
+          "kolam": "Tidak Ada"
+        },
+        "fasilitas_rumah_lainnya": "Taman Belakang Tropis, Dapur Kotor & Bersih Terpisah",
+        "deskripsi": "Rumah tunggal non-kluster dengan halaman luas dan tata ruang tropis di Cipete Selatan. Hanya 6 menit jalan kaki ke Stasiun MRT Cipete Raya dan Urban Forest.",
+        "developer_pemilik": "Keluarga Bpk. Irwan Setiawan (Pemilik Langsung)",
+        "nomor_wa": "6281234567890"
+      }
+    },
+    {
+      "id": "HS-JKT-006",
+      "nama_properti": "Lahan Kavling Komersial Poros Cakung Timur",
+      "tipe_properti": "Lahan",
+      "tipe_komersil": "Dijual",
+      "lokasi": {
+        "kecamatan": "Cakung",
+        "kabupaten_kota": "Kota Administrasi Jakarta Timur",
+        "provinsi": "DKI Jakarta"
+      },
+      "waktu_upload": "2026-11-25",
+      "status": "Tersedia",
+      "harga": 3600000000,
+      "harga_label": "Rp 3,60 Miliar (Rp 12 Jt/m²)",
+      "harga_per_m2": 12000000,
+      "lat": -6.1745,
+      "lng": 106.9524,
+      "gambar": "../../shared/assets/images/jkt-06.jpg",
+      "fallback_gambar": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80",
+      "ai_market_price": {
+        "status_harga": "Di Bawah Harga Pasar",
+        "badge_type": "under",
+        "selisih_persen": -11.5,
+        "estimasi_nego_wajar": 3450000000,
+        "estimasi_nego_wajar_label": "Rp 3,45 Miliar"
+      },
+      "huniscope_routing": {
+        "tujuan_utama": "Akses Tol JORR Cakung Timur",
+        "estimasi_rute": {
+          "mobil": { "jarak_km": 1.8, "waktu_menit": 5 },
+          "motor": { "jarak_km": 1.8, "waktu_menit": 4 },
+          "jalan_kaki": { "jarak_km": 1.7, "waktu_menit": 21 }
+        },
+        "titik_terdekat": {
+          "transportasi": [
+            { "nama": "Gerbang Tol Cakung Timur (JORR)", "jarak_km": 1.8 },
+            { "nama": "Halte TransJakarta Raya Bekasi", "jarak_km": 1.5 },
+            { "nama": "Stasiun KRL Cakung", "jarak_km": 3.4 }
+          ],
+          "spbu": [
+            { "nama": "SPBU Shell Jakarta Garden City", "jarak_km": 0.9 },
+            { "nama": "SPBU Pertamina Cakung", "jarak_km": 1.4 },
+            { "nama": "SPBU BP-AKR JGC", "jarak_km": 1.1 }
+          ],
+          "sd": [
+            { "nama": "SD Global Mandiri JGC", "jarak_km": 1.2 },
+            { "nama": "SDN Cakung Timur 01", "jarak_km": 0.8 },
+            { "nama": "SD Al-Azhar Harapan Indah", "jarak_km": 2.9 }
+          ],
+          "smp": [
+            { "nama": "SMP Global Mandiri", "jarak_km": 1.2 },
+            { "nama": "SMPN 144 Jakarta", "jarak_km": 1.1 },
+            { "nama": "SMP Penabur Harapan Indah", "jarak_km": 3.1 }
+          ],
+          "sma": [
+            { "nama": "SMA Global Mandiri", "jarak_km": 1.2 },
+            { "nama": "SMAN 102 Jakarta", "jarak_km": 1.6 },
+            { "nama": "SMAN 89 Jakarta", "jarak_km": 2.3 }
+          ],
+          "kampus": [
+            { "nama": "Universitas Esa Unggul Harapan Indah", "jarak_km": 3.2 },
+            { "nama": "Universitas Jayabaya", "jarak_km": 6.5 },
+            { "nama": "Universitas Negeri Jakarta (UNJ)", "jarak_km": 9.8 }
+          ],
+          "kesehatan": [
+            { "nama": "Mayapada Hospital Jakarta Timur (JGC)", "jarak_km": 1.3 },
+            { "nama": "RS Eka Hospital Harapan Indah", "jarak_km": 3.4 },
+            { "nama": "Puskesmas Kecamatan Cakung", "jarak_km": 1.9 }
+          ],
+          "kebutuhan_pokok": [
+            { "nama": "AEON Mall Jakarta Garden City", "jarak_km": 1.1 },
+            { "nama": "IKEA Jakarta Garden City", "jarak_km": 1.2 },
+            { "nama": "Pasar Modern JGC", "jarak_km": 1.0 }
+          ],
+          "jasa_harian": [
+            { "nama": "JNE & Cargo Hub Cakung", "jarak_km": 0.7 },
+            { "nama": "Kantor Pos Cakung", "jarak_km": 1.8 },
+            { "nama": "Sentra Perbankan JGC Boulevard", "jarak_km": 1.1 }
+          ],
+          "kuliner": [
+            { "nama": "Food Garden AEON JGC", "jarak_km": 1.1 },
+            { "nama": "Ruko The Boulevard Culinary", "jarak_km": 0.9 },
+            { "nama": "Sentra Kuliner Harapan Indah", "jarak_km": 2.8 }
+          ],
+          "rekreasi_olahraga": [
+            { "nama": "Danau & Taman Kota JGC", "jarak_km": 1.0 },
+            { "nama": "JGC Club House & Olympic Pool", "jarak_km": 1.3 },
+            { "nama": "Banjir Kanal Timur (BKT) Jogging Track", "jarak_km": 2.6 }
+          ],
+          "keagamaan": [
+            { "nama": "Masjid Raya JGC", "jarak_km": 1.2 },
+            { "nama": "Masjid Al-Muhajirin Cakung", "jarak_km": 0.6 },
+            { "nama": "Gereja St. Albertus Harapan Indah", "jarak_km": 3.3 }
+          ]
+        }
+      },
+      "huniscope_fingerprint": {
+        "skor_livability_total": 8.2,
+        "risiko_banjir": { "skor": 7.9, "label": "Rendah (Sistem Polder & Danau Retensi)" },
+        "risiko_banjir_bandang": { "skor": 9.3, "label": "Sangat Rendah" },
+        "risiko_gempa": { "skor": 7.6, "label": "Rendah - Moderat" },
+        "risiko_tsunami_rob": { "skor": 9.6, "label": "Bebas Risiko Rob" },
+        "risiko_longsor": { "skor": 9.9, "label": "Bebas Risiko Longsor" },
+        "risiko_erupsi_gunung": { "skor": 9.3, "label": "Sangat Rendah" },
+        "risiko_angin_kencang": { "skor": 8.1, "label": "Rendah" },
+        "risiko_likuifaksi": { "skor": 8.4, "label": "Rendah" },
+        "keamanan_sosial": { "skor": 8.3, "label": "Aman" },
+        "kenyamanan_lingkungan": { "skor": 8.0, "label": "Kawasan Kota Mandiri Baru" },
+        "kualitas_udara": { "skor": 7.1, "label": "Cukup Baik" },
+        "kualitas_air": { "skor": 8.2, "label": "Baik (WTP Mandiri Kawasan)" },
+        "kondisi_cuaca": { "skor": 7.8, "label": "Cukup Nyaman (28.8°C)" },
+        "akses_pusat_transportasi": { "skor": 8.9, "label": "Sangat Dekat Tol JORR" },
+        "akses_layanan_dasar": { "skor": 8.7, "label": "Lengkap" },
+        "akses_pusat_ekonomi": { "skor": 9.0, "label": "Pertumbuhan Komersial Tinggi" },
+        "proyeksi_2100": {
+          "skor_investasi": 9.4,
+          "harga_2030": "Rp 18,5 Jt / m²",
+          "harga_2050": "Rp 39,0 Jt / m²",
+          "harga_2100": "Rp 88,5 Jt / m²",
+          "cagr": "+9.2% / tahun",
+          "iklim_cmip6": "Dilindungi Infrastruktur Retensi Banjir Modern"
+        }
+      },
+      "spesifikasi": {
+        "luas_tanah": 300,
+        "sertifikat": "SHM",
+        "kondisi_lahan": "Kosong (Siap Bangun)",
+        "hadap_gigit_jalan": "Barat (Menempel Jalan Utama 2 Jalur)",
+        "deskripsi": "Lahan kavling matang bebas sengketa seluas 300 m² di koridor pertumbuhan timur Jakarta dekat AEON Mall JGC & Tol JORR. Sangat ideal untuk ruko, gudang bersih, atau klinik.",
+        "developer_pemilik": "PT Nusantara Land Development",
+        "nomor_wa": "6281234567890"
+      }
+    },
+    {
+      "id": "HS-JKT-007",
+      "nama_properti": "Sudirman Thamrin Executive Residence 1BR",
+      "tipe_properti": "Apartemen",
+      "tipe_komersil": "Dijual",
+      "lokasi": {
+        "kecamatan": "Tanah Abang",
+        "kabupaten_kota": "Kota Administrasi Jakarta Pusat",
+        "provinsi": "DKI Jakarta"
+      },
+      "waktu_upload": "2026-11-28",
+      "status": "Tersedia",
+      "harga": 1680000000,
+      "harga_label": "Rp 1,68 Miliar",
+      "harga_per_m2": null,
+      "lat": -6.2015,
+      "lng": 106.8192,
+      "gambar": "../../shared/assets/images/jkt-07.jpg",
+      "fallback_gambar": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80",
+      "ai_market_price": {
+        "status_harga": "Normal / Harga Wajar",
+        "badge_type": "fair",
+        "selisih_persen": 0.8,
+        "estimasi_nego_wajar": 1620000000,
+        "estimasi_nego_wajar_label": "Rp 1,62 Miliar"
+      },
+      "huniscope_routing": {
+        "tujuan_utama": "Bundaran HI & Grand Indonesia",
+        "estimasi_rute": {
+          "mobil": { "jarak_km": 1.6, "waktu_menit": 6 },
+          "motor": { "jarak_km": 1.5, "waktu_menit": 5 },
+          "jalan_kaki": { "jarak_km": 1.2, "waktu_menit": 15 }
+        },
+        "titik_terdekat": {
+          "transportasi": [
+            { "nama": "Stasiun MRT Dukuh Atas BNI", "jarak_km": 0.45 },
+            { "nama": "Stasiun KRL Sudirman & BNI City (Kereta Bandara)", "jarak_km": 0.5 },
+            { "nama": "Halte TransJakarta Dukuh Atas", "jarak_km": 0.45 }
+          ],
+          "spbu": [
+            { "nama": "SPBU Pertamina Karet", "jarak_km": 1.1 },
+            { "nama": "SPBU Shell Menteng", "jarak_km": 1.8 },
+            { "nama": "SPBU Pertamina Cideng", "jarak_km": 2.2 }
+          ],
+          "sd": [
+            { "nama": "SDN Kebon Melati 01", "jarak_km": 0.6 },
+            { "nama": "SD St. Theresia Menteng", "jarak_km": 1.9 },
+            { "nama": "SDN Menteng 01", "jarak_km": 2.3 }
+          ],
+          "smp": [
+            { "nama": "SMPN 70 Jakarta", "jarak_km": 0.7 },
+            { "nama": "SMP Kanisius Menteng", "jarak_km": 2.1 },
+            { "nama": "SMPN 1 Jakarta", "jarak_km": 2.5 }
+          ],
+          "sma": [
+            { "nama": "SMAN 24 Jakarta", "jarak_km": 1.8 },
+            { "nama": "SMA Kolese Kanisius", "jarak_km": 2.1 },
+            { "nama": "SMAN 3 Jakarta", "jarak_km": 1.7 }
+          ],
+          "kampus": [
+            { "nama": "London School of Public Relations (LSPR)", "jarak_km": 0.6 },
+            { "nama": "Universitas Katolik Atma Jaya", "jarak_km": 2.1 },
+            { "nama": "Universitas Indonesia Kampus Salemba", "jarak_km": 3.4 }
+          ],
+          "kesehatan": [
+            { "nama": "RSUD Tanah Abang", "jarak_km": 0.9 },
+            { "nama": "RS Abdi Waluyo Menteng", "jarak_km": 1.8 },
+            { "nama": "Siloam Hospitals Agora", "jarak_km": 0.7 }
+          ],
+          "kebutuhan_pokok": [
+            { "nama": "Grand Indonesia & Plaza Indonesia", "jarak_km": 1.1 },
+            { "nama": "Thamrin City", "jarak_km": 0.65 },
+            { "nama": "Ranch Market Grand Indonesia", "jarak_km": 1.1 }
+          ],
+          "jasa_harian": [
+            { "nama": "Sentra Perbankan & ATM Dukuh Atas", "jarak_km": 0.3 },
+            { "nama": "JNE Express Thamrin", "jarak_km": 0.4 },
+            { "nama": "Kantor Pos Pusat Kebon Sirih", "jarak_km": 2.1 }
+          ],
+          "kuliner": [
+            { "nama": "Kuliner Jalan Sabang", "jarak_km": 1.8 },
+            { "nama": "Foodprint Grand Indonesia", "jarak_km": 1.1 },
+            { "nama": "Kawasan Kafe Blora & Kendal", "jarak_km": 0.4 }
+          ],
+          "rekreasi_olahraga": [
+            { "nama": "Taman Dukuh Atas & Spot Budaya", "jarak_km": 0.45 },
+            { "nama": "Car Free Day Sudirman-Thamrin", "jarak_km": 0.3 },
+            { "nama": "Gelora Bung Karno (GBK)", "jarak_km": 3.1 }
+          ],
+          "keagamaan": [
+            { "nama": "Masjid Al-Ihsan Kebon Kacang", "jarak_km": 0.5 },
+            { "nama": "Gereja St. Theresia", "jarak_km": 1.9 },
+            { "nama": "Masjid Agung Sunda Kelapa", "jarak_km": 1.7 }
+          ]
+        }
+      },
+      "huniscope_fingerprint": {
+        "skor_livability_total": 8.7,
+        "risiko_banjir": { "skor": 8.1, "label": "Rendah (Polder Dukuh Atas)" },
+        "risiko_banjir_bandang": { "skor": 9.5, "label": "Sangat Rendah" },
+        "risiko_gempa": { "skor": 7.7, "label": "Rendah" },
+        "risiko_tsunami_rob": { "skor": 9.9, "label": "Bebas Risiko Rob" },
+        "risiko_longsor": { "skor": 9.9, "label": "Bebas Risiko Longsor" },
+        "risiko_erupsi_gunung": { "skor": 9.3, "label": "Sangat Rendah" },
+        "risiko_angin_kencang": { "skor": 8.2, "label": "Rendah" },
+        "risiko_likuifaksi": { "skor": 8.6, "label": "Sangat Rendah" },
+        "keamanan_sosial": { "skor": 9.0, "label": "Sangat Aman (TOD Pusat Kota)" },
+        "kenyamanan_lingkungan": { "skor": 8.1, "label": "Pedestrian Friendly" },
+        "kualitas_udara": { "skor": 6.9, "label": "Sedang" },
+        "kualitas_air": { "skor": 8.7, "label": "Sangat Baik" },
+        "kondisi_cuaca": { "skor": 7.7, "label": "Cukup Nyaman (28.7°C)" },
+        "akses_pusat_transportasi": { "skor": 9.9, "label": "Simpul TOD 5 Moda Utama" },
+        "akses_layanan_dasar": { "skor": 9.4, "label": "Sangat Lengkap" },
+        "akses_pusat_ekonomi": { "skor": 9.9, "label": "Jantung Pusat Bisnis Nasional" },
+        "proyeksi_2100": {
+          "skor_investasi": 9.2,
+          "harga_2030": "Rp 44,0 Jt / m²",
+          "harga_2050": "Rp 79,5 Jt / m²",
+          "harga_2100": "Rp 168,0 Jt / m²",
+          "cagr": "+7.4% / tahun",
+          "iklim_cmip6": "Resiliensi Tinggi Kawasan TOD"
+        }
+      },
+      "spesifikasi": {
+        "lebar_jalan_akses": "2 Jalur (Akses TOD Sudirman)",
+        "luas_unit": 45,
+        "kamar_tidur": 1,
+        "kamar_mandi": 1,
+        "kondisi_perabotan": "Semi Furnished",
+        "nomor_lantai": 24,
+        "sertifikat": "Lengkap (Strata Title)",
+        "daya_listrik": 2200,
+        "kondisi_properti": "Baru",
+        "pemandangan": "Bundaran HI & Thamrin Skyline",
+        "fasilitas": {
+          "tempat_jemur": "Ada",
+          "security_24_jam": "Ada",
+          "mini_market": "Ada"
+        },
+        "deskripsi": "Apartemen konsep Transit-Oriented Development (TOD) hanya 5 menit berjalan kaki ke Stasiun MRT, LRT, KRL, dan Kereta Bandara BNI City. Potensi sewa sangat tinggi.",
+        "developer_pemilik": "PT Sentral TOD Indonesia",
+        "nomor_wa": "6281234567890"
+      }
+    },
+    {
+      "id": "HS-JKT-008",
+      "nama_properti": "Kost Putri Paviliun Grogol Dekat Trisakti & Untar",
+      "tipe_properti": "Kosan",
+      "tipe_komersil": "Disewa",
+      "lokasi": {
+        "kecamatan": "Grogol Petamburan",
+        "kabupaten_kota": "Kota Administrasi Jakarta Barat",
+        "provinsi": "DKI Jakarta"
+      },
+      "waktu_upload": "2026-11-28",
+      "status": "Tersedia",
+      "harga": 1600000,
+      "harga_label": "Rp 1,60 Jt / bulan",
+      "harga_per_m2": null,
+      "lat": -6.1672,
+      "lng": 106.7895,
+      "gambar": "../../shared/assets/images/jkt-08.jpg",
+      "fallback_gambar": "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=900&q=80",
+      "ai_market_price": {
+        "status_harga": "Normal / Harga Wajar",
+        "badge_type": "fair",
+        "selisih_persen": -1.5,
+        "estimasi_nego_wajar": 1550000,
+        "estimasi_nego_wajar_label": "Rp 1,55 Jt / bulan"
+      },
+      "huniscope_routing": {
+        "tujuan_utama": "Kampus Universitas Trisakti & Untar",
+        "estimasi_rute": {
+          "mobil": { "jarak_km": 1.1, "waktu_menit": 4 },
+          "motor": { "jarak_km": 1.0, "waktu_menit": 3 },
+          "jalan_kaki": { "jarak_km": 0.75, "waktu_menit": 9 }
+        },
+        "titik_terdekat": {
+          "transportasi": [
+            { "nama": "Halte TransJakarta Grogol 1 & 2", "jarak_km": 0.6 },
+            { "nama": "Stasiun KRL Grogol", "jarak_km": 1.2 },
+            { "nama": "Terminal Grogol", "jarak_km": 0.75 }
+          ],
+          "spbu": [
+            { "nama": "SPBU Pertamina Kyai Tapa", "jarak_km": 0.8 },
+            { "nama": "SPBU Shell Daan Mogot", "jarak_km": 1.3 },
+            { "nama": "SPBU Pertamina Tomang", "jarak_km": 1.9 }
+          ],
+          "sd": [
+            { "nama": "SDN Tomang 01", "jarak_km": 0.7 },
+            { "nama": "SD BPK Penabur Tanjung Duren", "jarak_km": 1.5 },
+            { "nama": "SD Tarakanita 2", "jarak_km": 2.4 }
+          ],
+          "smp": [
+            { "nama": "SMPN 83 Jakarta", "jarak_km": 0.8 },
+            { "nama": "SMPK 2 Penabur", "jarak_km": 1.6 },
+            { "nama": "SMP Santo Leo", "jarak_km": 1.9 }
+          ],
+          "sma": [
+            { "nama": "SMAN 23 Jakarta", "jarak_km": 1.4 },
+            { "nama": "SMAK 1 Penabur Tanjung Duren", "jarak_km": 1.7 },
+            { "nama": "SMAN 78 Jakarta", "jarak_km": 2.8 }
+          ],
+          "kampus": [
+            { "nama": "Universitas Trisakti", "jarak_km": 0.65 },
+            { "nama": "Universitas Tarumanagara (Untar)", "jarak_km": 0.75 },
+            { "nama": "Ukrida Tanjung Duren", "jarak_km": 1.4 }
+          ],
+          "kesehatan": [
+            { "nama": "RS Sumber Waras", "jarak_km": 0.9 },
+            { "nama": "RS Royal Taruma", "jarak_km": 1.1 },
+            { "nama": "RS Harapan Kita", "jarak_km": 2.4 }
+          ],
+          "kebutuhan_pokok": [
+            { "nama": "Mall Ciputra (Citraland)", "jarak_km": 0.7 },
+            { "nama": "Central Park & Neo Soho Mall", "jarak_km": 1.6 },
+            { "nama": "Pasar Grogol", "jarak_km": 0.65 }
+          ],
+          "jasa_harian": [
+            { "nama": "JNE & J&T Muwardi", "jarak_km": 0.25 },
+            { "nama": "Laundry Express Mahasiswa", "jarak_km": 0.1 },
+            { "nama": "Kantor Pos Grogol", "jarak_km": 0.8 }
+          ],
+          "kuliner": [
+            { "nama": "Sentra Kuliner Muwardi & Susilo", "jarak_km": 0.2 },
+            { "nama": "Kuliner Tanjung Duren Raya", "jarak_km": 1.2 },
+            { "nama": "Food Court Mall Ciputra", "jarak_km": 0.7 }
+          ],
+          "rekreasi_olahraga": [
+            { "nama": "Tribeca Park Central Park", "jarak_km": 1.6 },
+            { "nama": "GOR Grogol", "jarak_km": 0.85 },
+            { "nama": "Taman Cattleya Tomang", "jarak_km": 2.1 }
+          ],
+          "keagamaan": [
+            { "nama": "Masjid Jami Al-Mujahidin Grogol", "jarak_km": 0.35 },
+            { "nama": "Gereja St. Kristoforus", "jarak_km": 0.6 },
+            { "nama": "Vihara Ekayana Arama", "jarak_km": 1.9 }
+          ]
+        }
+      },
+      "huniscope_fingerprint": {
+        "skor_livability_total": 7.9,
+        "risiko_banjir": { "skor": 6.7, "label": "Moderat (Zona Pompa Grogol)" },
+        "risiko_banjir_bandang": { "skor": 9.3, "label": "Sangat Rendah" },
+        "risiko_gempa": { "skor": 7.5, "label": "Rendah - Moderat" },
+        "risiko_tsunami_rob": { "skor": 9.5, "label": "Bebas Risiko Rob" },
+        "risiko_longsor": { "skor": 9.9, "label": "Bebas Risiko Longsor" },
+        "risiko_erupsi_gunung": { "skor": 9.3, "label": "Sangat Rendah" },
+        "risiko_angin_kencang": { "skor": 8.1, "label": "Rendah" },
+        "risiko_likuifaksi": { "skor": 8.0, "label": "Rendah" },
+        "keamanan_sosial": { "skor": 8.2, "label": "Aman (Lingkungan Ramai 24 Jam)" },
+        "kenyamanan_lingkungan": { "skor": 7.6, "label": "Hidup & Praktis" },
+        "kualitas_udara": { "skor": 6.6, "label": "Sedang" },
+        "kualitas_air": { "skor": 8.0, "label": "Baik (PAM Jaya)" },
+        "kondisi_cuaca": { "skor": 7.5, "label": "Hangat Urban (29.1°C)" },
+        "akses_pusat_transportasi": { "skor": 9.4, "label": "Sangat Dekat Busway & KRL" },
+        "akses_layanan_dasar": { "skor": 9.0, "label": "Sangat Lengkap" },
+        "akses_pusat_ekonomi": { "skor": 9.2, "label": "Pusat Pendidikan & Mall" },
+        "proyeksi_2100": {
+          "skor_investasi": 8.3,
+          "harga_2030": "Rp 22,0 Jt / m²",
+          "harga_2050": "Rp 41,0 Jt / m²",
+          "harga_2100": "Rp 85,0 Jt / m²",
+          "cagr": "+7.0% / tahun",
+          "iklim_cmip6": "Stabil dengan Peningkatan Sistem Drainase Kota"
+        }
+      },
+      "spesifikasi": {
+        "tipe_kos": "Cewe",
+        "fasilitas_kosan_bersama": {
+          "taman": "Tidak Ada",
+          "wifi": "Ada",
+          "penjaga_kos": "Ada",
+          "cctv": "Ada",
+          "dapur_umum": "Ada",
+          "kompor": "Ada",
+          "kulkas": "Ada",
+          "dispenser": "Ada",
+          "ruang_tamu": "Ada",
+          "ruang_jemur": "Ada",
+          "parkir_mobil": "Tidak Ada",
+          "parkir_motor": "Ada",
+          "pagar_gerbang": "Ada"
+        },
+        "jumlah_kamar_mandi_umum": 2,
+        "fasilitas_kamar_mandi_umum": {
+          "wc_jongkok": "Ada",
+          "wc_duduk": "Ada",
+          "shower": "Ada",
+          "water_heater": "Tidak Ada",
+          "bak_mandi": "Tidak Ada"
+        },
+        "ukuran_kamar": "3 x 3.5 Meter",
+        "fasilitas_kamar": {
+          "token_sendiri": "Ada",
+          "ac": "Ada",
+          "kipas_angin": "Tidak Ada",
+          "meja": "Ada",
+          "jendela": "Ada",
+          "bantal": "Ada",
+          "kasur": "Ada",
+          "lemari": "Ada",
+          "selimut": "Ada",
+          "cermin": "Ada",
+          "kursi": "Ada",
+          "kulkas": "Tidak Ada",
+          "tv": "Tidak Ada",
+          "rak_sepatu": "Ada",
+          "mini_pantry": "Tidak Ada",
+          "kamar_mandi_dalam": "Ada"
+        },
+        "fasilitas_kamar_mandi_pribadi": {
+          "wc_jongkok": "Tidak Ada",
+          "wc_duduk": "Ada",
+          "shower": "Ada",
+          "water_heater": "Tidak Ada",
+          "bak_mandi": "Tidak Ada"
+        },
+        "peraturan_kosan": {
+          "tamu_menginap": "Boleh (Khusus Keluarga Perempuan)",
+          "tamu_menginap_biaya": "Ya (Rp 50.000 / malam)",
+          "jam_malam": "Ya (23.00 WIB)",
+          "maks_perkamar": 1,
+          "pasutri_buku_nikah": "Tidak",
+          "bawa_anak_kk": "Tidak",
+          "bawa_hewan_surat_sehat": "Tidak",
+          "pakai_deposit": "Ya (Rp 300.000)",
+          "biaya_parkir_mobil": "Tidak Tersedia",
+          "merokok_di_kamar": "Tidak Boleh",
+          "merokok_di_lingkungan": "Tidak Boleh",
+          "membawa_lawan_jenis": "Tidak Boleh"
+        },
+        "deskripsi": "Kost khusus putri bersih dan aman di kawasan Muwardi Grogol. Hanya 9 menit jalan kaki ke Kampus Trisakti dan Untar, dikelilingi kuliner hemat mahasiswa.",
+        "developer_pemilik": "Ibu Veronica Tan (Pengelola Kost)",
+        "nomor_wa": "6281234567890"
+      }
+    },
+    {
+      "id": "HS-JKT-009",
+      "nama_properti": "Pondok Kelapa Harmoni Kluster Tipe 90",
+      "tipe_properti": "Rumah Kluster",
+      "tipe_komersil": "Dijual",
+      "lokasi": {
+        "kecamatan": "Duren Sawit",
+        "kabupaten_kota": "Kota Administrasi Jakarta Timur",
+        "provinsi": "DKI Jakarta"
+      },
+      "waktu_upload": "2026-11-29",
+      "status": "Tersedia",
+      "harga": 1890000000,
+      "harga_label": "Rp 1,89 Miliar",
+      "harga_per_m2": null,
+      "lat": -6.2295,
+      "lng": 106.9125,
+      "gambar": "../../shared/assets/images/jkt-09.jpg",
+      "fallback_gambar": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+      "ai_market_price": {
+        "status_harga": "Di Bawah Harga Pasar",
+        "badge_type": "under",
+        "selisih_persen": -4.6,
+        "estimasi_nego_wajar": 1820000000,
+        "estimasi_nego_wajar_label": "Rp 1,82 Miliar"
+      },
+      "huniscope_routing": {
+        "tujuan_utama": "Perkantoran Kuningan via Tol Becakayu",
+        "estimasi_rute": {
+          "mobil": { "jarak_km": 11.2, "waktu_menit": 19 },
+          "motor": { "jarak_km": 10.5, "waktu_menit": 22 },
+          "jalan_kaki": { "jarak_km": 10.1, "waktu_menit": 122 }
+        },
+        "titik_terdekat": {
+          "transportasi": [
+            { "nama": "Gerbang Tol Becakayu Pondok Kelapa", "jarak_km": 1.1 },
+            { "nama": "Stasiun KRL Klender Baru", "jarak_km": 2.3 },
+            { "nama": "Halte TransJakarta Pondok Kelapa", "jarak_km": 0.8 }
+          ],
+          "spbu": [
+            { "nama": "SPBU Pertamina Pondok Kelapa", "jarak_km": 0.6 },
+            { "nama": "SPBU Shell Kalimalang", "jarak_km": 1.3 },
+            { "nama": "SPBU Pertamina Duren Sawit", "jarak_km": 1.7 }
+          ],
+          "sd": [
+            { "nama": "SDN Pondok Kelapa 01", "jarak_km": 0.5 },
+            { "nama": "SD Embun Pagi Islamic School", "jarak_km": 1.4 },
+            { "nama": "SD Strada Van Lith", "jarak_km": 1.9 }
+          ],
+          "smp": [
+            { "nama": "SMPN 252 Jakarta", "jarak_km": 0.75 },
+            { "nama": "SMP Embun Pagi", "jarak_km": 1.4 },
+            { "nama": "SMPN 195 Jakarta", "jarak_km": 1.8 }
+          ],
+          "sma": [
+            { "nama": "SMAN 91 Jakarta", "jarak_km": 0.8 },
+            { "nama": "SMAN 71 Jakarta", "jarak_km": 2.1 },
+            { "nama": "SMA Labschool Cibubur/Rawamangun", "jarak_km": 5.4 }
+          ],
+          "kampus": [
+            { "nama": "Universitas Darma Persada", "jarak_km": 1.3 },
+            { "nama": "Universitas Borobudur", "jarak_km": 2.6 },
+            { "nama": "Universitas Islam As-Syafi'iyah", "jarak_km": 2.8 }
+          ],
+          "kesehatan": [
+            { "nama": "RSUD Duren Sawit", "jarak_km": 1.6 },
+            { "nama": "RS Harum Sisma Medika Kalimalang", "jarak_km": 1.9 },
+            { "nama": "RS Hermina Jatinegara", "jarak_km": 5.2 }
+          ],
+          "kebutuhan_pokok": [
+            { "nama": "Superindo Pondok Kelapa", "jarak_km": 0.7 },
+            { "nama": "Tip Top Supermarket Pondok Bambu", "jarak_km": 2.4 },
+            { "nama": "Pasar Perumnas Klender", "jarak_km": 2.2 }
+          ],
+          "jasa_harian": [
+            { "nama": "JNE & J&T Pondok Kelapa Raya", "jarak_km": 0.45 },
+            { "nama": "Kantor Pos Duren Sawit", "jarak_km": 1.5 },
+            { "nama": "Sentra ATM & Bank Kalimalang", "jarak_km": 1.2 }
+          ],
+          "kuliner": [
+            { "nama": "Koridor Kuliner Pondok Kelapa Raya", "jarak_km": 0.4 },
+            { "nama": "Kuliner Kalimalang", "jarak_km": 1.2 },
+            { "nama": "Taman Kuliner BKT Duren Sawit", "jarak_km": 0.9 }
+          ],
+          "rekreasi_olahraga": [
+            { "nama": "Jogging & Sepeda Banjir Kanal Timur (BKT)", "jarak_km": 0.85 },
+            { "nama": "Taman Piknik Duren Sawit", "jarak_km": 1.4 },
+            { "nama": "Pondok Kelapa Town Square", "jarak_km": 1.1 }
+          ],
+          "keagamaan": [
+            { "nama": "Masjid Jami Al-Hidayah Pondok Kelapa", "jarak_km": 0.35 },
+            { "nama": "Gereja Santa Anna Duren Sawit", "jarak_km": 1.8 },
+            { "nama": "Masjid Raya Al-Azhar Sentra Primer", "jarak_km": 4.5 }
+          ]
+        }
+      },
+      "huniscope_fingerprint": {
+        "skor_livability_total": 8.4,
+        "risiko_banjir": { "skor": 8.2, "label": "Rendah (Dekat Kanal BKT Terkendali)" },
+        "risiko_banjir_bandang": { "skor": 9.4, "label": "Sangat Rendah" },
+        "risiko_gempa": { "skor": 7.6, "label": "Rendah - Moderat" },
+        "risiko_tsunami_rob": { "skor": 9.9, "label": "Bebas Risiko Rob" },
+        "risiko_longsor": { "skor": 9.8, "label": "Bebas Risiko Longsor" },
+        "risiko_erupsi_gunung": { "skor": 9.3, "label": "Sangat Rendah" },
+        "risiko_angin_kencang": { "skor": 8.3, "label": "Rendah" },
+        "risiko_likuifaksi": { "skor": 8.6, "label": "Sangat Rendah" },
+        "keamanan_sosial": { "skor": 8.6, "label": "Aman (Kompleks Residensial Mapam)" },
+        "kenyamanan_lingkungan": { "skor": 8.4, "label": "Nyaman untuk Keluarga" },
+        "kualitas_udara": { "skor": 7.4, "label": "Cukup Baik" },
+        "kualitas_air": { "skor": 8.4, "label": "Baik (PAM & Tanah Bagus)" },
+        "kondisi_cuaca": { "skor": 7.9, "label": "Cukup Nyaman (28.5°C)" },
+        "akses_pusat_transportasi": { "skor": 8.8, "label": "Dekat Tol Becakayu & KRL" },
+        "akses_layanan_dasar": { "skor": 8.9, "label": "Lengkap" },
+        "akses_pusat_ekonomi": { "skor": 8.5, "label": "Berkembang Pesat" },
+        "proyeksi_2100": {
+          "skor_investasi": 8.8,
+          "harga_2030": "Rp 17,8 Jt / m²",
+          "harga_2050": "Rp 34,5 Jt / m²",
+          "harga_2100": "Rp 75,0 Jt / m²",
+          "cagr": "+7.8% / tahun",
+          "iklim_cmip6": "Ketahanan Baik berkat Infrastruktur BKT"
+        }
+      },
+      "spesifikasi": {
+        "lebar_jalan_akses": "2 Jalur (Row 7 Meter Paving)",
+        "luas_tanah": 84,
+        "luas_bangunan": 90,
+        "kamar_tidur": 3,
+        "kamar_mandi": 2,
+        "jumlah_lantai": 2,
+        "hadap_rumah": "Timur",
+        "sumber_air": "PAM & Sumur Bor",
+        "sertifikat": "SHM",
+        "daya_listrik": 2200,
+        "kondisi_properti": "Baru",
+        "fasilitas_rumah": {
+          "taman": "Ada",
+          "carport": "Ada",
+          "kolam": "Tidak Ada"
+        },
+        "fasilitas_rumah_lainnya": "Canopy Alderon, Toren Air Otomatis",
+        "fasilitas_kluster": {
+          "kolam_renang": "Tidak Ada",
+          "security": "Ada",
+          "club_house": "Tidak Ada",
+          "masjid": "Ada",
+          "taman_hijau": "Ada",
+          "aula_musyawarah": "Tidak Ada",
+          "lapangan_olahraga": "Tidak Ada",
+          "minimarket": "Tidak Ada"
+        },
+        "fasilitas_kluster_lainnya": "CCTV Kawasan & Playground Anak",
+        "deskripsi": "Rumah kluster 2 lantai siap huni untuk keluarga muda di Pondok Kelapa. Akses cepat 3 menit ke Gerbang Tol Becakayu dan jogging track BKT.",
+        "developer_pemilik": "PT Timur Harmoni Land",
+        "nomor_wa": "6281234567890"
+      }
+    },
+    {
+      "id": "HS-JKT-010",
+      "nama_properti": "Ruko Usaha Panjang Kebon Jeruk 2 Lantai",
+      "tipe_properti": "Ruko",
+      "tipe_komersil": "Disewa",
+      "lokasi": {
+        "kecamatan": "Kebon Jeruk",
+        "kabupaten_kota": "Kota Administrasi Jakarta Barat",
+        "provinsi": "DKI Jakarta"
+      },
+      "waktu_upload": "2026-11-20",
+      "status": "Closed",
+      "harga": 145000000,
+      "harga_label": "Rp 145 Jt / tahun",
+      "harga_per_m2": null,
+      "lat": -6.1912,
+      "lng": 106.7685,
+      "gambar": "../../shared/assets/images/jkt-10.jpg",
+      "fallback_gambar": "https://images.unsplash.com/photo-1582407947304-fd86f028f716?auto=format&fit=crop&w=900&q=80",
+      "ai_market_price": {
+        "status_harga": "Normal / Harga Wajar",
+        "badge_type": "fair",
+        "selisih_persen": -0.5,
+        "estimasi_nego_wajar": 140000000,
+        "estimasi_nego_wajar_label": "Rp 140 Jt / tahun"
+      },
+      "huniscope_routing": {
+        "tujuan_utama": "Gerbang Tol Kebon Jeruk (Tol Jakarta-Tangerang)",
+        "estimasi_rute": {
+          "mobil": { "jarak_km": 1.4, "waktu_menit": 5 },
+          "motor": { "jarak_km": 1.3, "waktu_menit": 4 },
+          "jalan_kaki": { "jarak_km": 1.2, "waktu_menit": 15 }
+        },
+        "titik_terdekat": {
+          "transportasi": [
+            { "nama": "Gerbang Tol Kebon Jeruk", "jarak_km": 1.4 },
+            { "nama": "Halte TransJakarta Kebon Jeruk", "jarak_km": 0.4 },
+            { "nama": "Stasiun KRL Pesing", "jarak_km": 2.9 }
+          ],
+          "spbu": [
+            { "nama": "SPBU Pertamina Arteri Kelapa Dua", "jarak_km": 0.5 },
+            { "nama": "SPBU Shell Panjang", "jarak_km": 0.8 },
+            { "nama": "SPBU BP-AKR Meruya", "jarak_km": 1.9 }
+          ],
+          "sd": [
+            { "nama": "SDN Kebon Jeruk 01", "jarak_km": 0.6 },
+            { "nama": "SD IPEKA Puri", "jarak_km": 2.3 },
+            { "nama": "SD Al-Azhar Kebon Jeruk", "jarak_km": 1.5 }
+          ],
+          "smp": [
+            { "nama": "SMPN 75 Jakarta", "jarak_km": 0.7 },
+            { "nama": "SMP Notre Dame", "jarak_km": 2.4 },
+            { "nama": "SMP IPEKA", "jarak_km": 2.3 }
+          ],
+          "sma": [
+            { "nama": "SMAN 65 Jakarta", "jarak_km": 0.9 },
+            { "nama": "SMAK 2 Penabur", "jarak_km": 2.7 },
+            { "nama": "SMAN 112 Jakarta", "jarak_km": 2.5 }
+          ],
+          "kampus": [
+            { "nama": "Universitas Bina Nusantara (Binus Kemanggisan)", "jarak_km": 2.2 },
+            { "nama": "Universitas Esa Unggul", "jarak_km": 1.3 },
+            { "nama": "Universitas Mercu Buana", "jarak_km": 3.8 }
+          ],
+          "kesehatan": [
+            { "nama": "RS Siloam Kebon Jeruk", "jarak_km": 0.85 },
+            { "nama": "RS Graha Kedoya", "jarak_km": 1.9 },
+            { "nama": "Puskesmas Kebon Jeruk", "jarak_km": 0.95 }
+          ],
+          "kebutuhan_pokok": [
+            { "nama": "Ranch Market Pesanggrahan", "jarak_km": 1.6 },
+            { "nama": "Puri Indah Mall & Lippo Mall Puri", "jarak_km": 2.8 },
+            { "nama": "Pasar Kebon Jeruk", "jarak_km": 0.9 }
+          ],
+          "jasa_harian": [
+            { "nama": "JNE & SiCepat Arteri Panjang", "jarak_km": 0.2 },
+            { "nama": "Kantor Pos Kebon Jeruk", "jarak_km": 1.0 },
+            { "nama": "Bank Mandiri & BRI Kebon Jeruk", "jarak_km": 0.3 }
+          ],
+          "kuliner": [
+            { "nama": "Sentra Kuliner Jalan Panjang", "jarak_km": 0.1 },
+            { "nama": "Kuliner Pesanggrahan Raya", "jarak_km": 1.5 },
+            { "nama": "Kuliner Kemanggisan Binus", "jarak_km": 2.1 }
+          ],
+          "rekreasi_olahraga": [
+            { "nama": "Museum MACAN", "jarak_km": 0.6 },
+            { "nama": "Hutan Kota Srengseng", "jarak_km": 2.4 },
+            { "nama": "GOR Kebon Jeruk", "jarak_km": 1.1 }
+          ],
+          "keagamaan": [
+            { "nama": "Masjid Jami Assalafiyah", "jarak_km": 0.5 },
+            { "nama": "Gereja Maria Bunda Karmel", "jarak_km": 2.6 },
+            { "nama": "Masjid Raya KH Hasyim Asy'ari", "jarak_km": 4.8 }
+          ]
+        }
+      },
+      "huniscope_fingerprint": {
+        "skor_livability_total": 8.1,
+        "risiko_banjir": { "skor": 7.5, "label": "Rendah" },
+        "risiko_banjir_bandang": { "skor": 9.4, "label": "Sangat Rendah" },
+        "risiko_gempa": { "skor": 7.6, "label": "Rendah" },
+        "risiko_tsunami_rob": { "skor": 9.9, "label": "Bebas Risiko Rob" },
+        "risiko_longsor": { "skor": 9.9, "label": "Bebas Risiko Longsor" },
+        "risiko_erupsi_gunung": { "skor": 9.3, "label": "Sangat Rendah" },
+        "risiko_angin_kencang": { "skor": 8.2, "label": "Rendah" },
+        "risiko_likuifaksi": { "skor": 8.5, "label": "Sangat Rendah" },
+        "keamanan_sosial": { "skor": 8.5, "label": "Aman" },
+        "kenyamanan_lingkungan": { "skor": 7.7, "label": "Koridor Bisnis Aktif" },
+        "kualitas_udara": { "skor": 6.8, "label": "Sedang" },
+        "kualitas_air": { "skor": 8.3, "label": "Baik" },
+        "kondisi_cuaca": { "skor": 7.7, "label": "Cukup Nyaman (28.6°C)" },
+        "akses_pusat_transportasi": { "skor": 9.1, "label": "Dekat Tol Kebon Jeruk" },
+        "akses_layanan_dasar": { "skor": 8.9, "label": "Lengkap" },
+        "akses_pusat_ekonomi": { "skor": 9.0, "label": "Ramai Lalu Lintas Usaha" },
+        "proyeksi_2100": {
+          "skor_investasi": 8.5,
+          "harga_2030": "Rp 24,5 Jt / m²",
+          "harga_2050": "Rp 46,0 Jt / m²",
+          "harga_2100": "Rp 96,0 Jt / m²",
+          "cagr": "+7.3% / tahun",
+          "iklim_cmip6": "Risiko Iklim Terkendali"
+        }
+      },
+      "spesifikasi": {
+        "lebar_jalan_akses": "2 Jalur (Arteri Jalan Panjang)",
+        "area_parkir_mobil": 4,
+        "luas_tanah": 75,
+        "pxl_tanah": "5 x 15 Meter",
+        "luas_bangunan": 130,
+        "pxl_bangunan": "5 x 13 Meter (2 Lantai)",
+        "kamar_mandi": 2,
+        "jumlah_lantai": 2,
+        "hadap_bangunan": "Barat",
+        "sumber_air": "PAM",
+        "sertifikat": "SHM",
+        "daya_listrik": 5500,
+        "kondisi_properti": "Bekas (Siap Pakai)",
+        "tahun_pembangunan": 2015,
+        "tahun_renovasi_terakhir": 2023,
+        "kondisi_perabotan": "Unfurnished",
+        "fasilitas_ruko": {
+          "rooftop": "Tidak Ada",
+          "ac": "Ada",
+          "telepon": "Ada",
+          "kanopi": "Ada",
+          "lift": "Tidak Ada",
+          "dapur": "Ada"
+        },
+        "deskripsi": "Ruko strategis di Jalan Panjang Kebon Jeruk (Status: Sudah Terisi / Closed sebagai referensi harga pasar kawasan).",
+        "developer_pemilik": "Bpk. Sugiarto Lim",
+        "nomor_wa": "6281234567890"
+      }
+    },
+    {
+      "id": "HS-SLS-001",
+      "nama_properti": "Tamalanrea Indah Residence Tipe 72 Bebas Banjir",
+      "tipe_properti": "Rumah Kluster",
+      "tipe_komersil": "Dijual",
+      "lokasi": {
+        "kecamatan": "Tamalanrea",
+        "kabupaten_kota": "Kota Makassar",
+        "provinsi": "Sulawesi Selatan"
+      },
+      "waktu_upload": "2026-11-29",
+      "status": "Tersedia",
+      "harga": 685000000,
+      "harga_label": "Rp 685 Juta",
+      "harga_per_m2": null,
+      "lat": -5.1342,
+      "lng": 119.4885,
+      "gambar": "../../shared/assets/images/sls-01.jpg",
+      "fallback_gambar": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80",
+      "ai_market_price": {
+        "status_harga": "Di Bawah Harga Pasar",
+        "badge_type": "under",
+        "selisih_persen": -4.2,
+        "estimasi_nego_wajar": 660000000,
+        "estimasi_nego_wajar_label": "Rp 660 Juta"
+      },
+      "huniscope_routing": {
+        "tujuan_utama": "Kampus Universitas Hasanuddin (Unhas)",
+        "estimasi_rute": {
+          "mobil": { "jarak_km": 2.4, "waktu_menit": 6 },
+          "motor": { "jarak_km": 2.3, "waktu_menit": 5 },
+          "jalan_kaki": { "jarak_km": 2.1, "waktu_menit": 26 }
+        },
+        "titik_terdekat": {
+          "transportasi": [
+            { "nama": "Halte Trans Mamminasata Pintu 1 Unhas", "jarak_km": 1.4 },
+            { "nama": "Gerbang Tol Sutami (Ir. Sutami)", "jarak_km": 2.8 },
+            { "nama": "Terminal Regional Daya", "jarak_km": 4.2 }
+          ],
+          "spbu": [
+            { "nama": "SPBU Pertamina Perintis Kemerdekaan", "jarak_km": 1.1 },
+            { "nama": "SPBU Pertamina Tamalanrea", "jarak_km": 1.5 },
+            { "nama": "SPBU Pertamina BTP", "jarak_km": 2.1 }
+          ],
+          "sd": [
+            { "nama": "SDN Tamalanrea 1", "jarak_km": 0.6 },
+            { "nama": "SD Islam Athirah Bukit Baruga", "jarak_km": 3.4 },
+            { "nama": "SD Inpres Bertingkat Tamalanrea", "jarak_km": 0.9 }
+          ],
+          "smp": [
+            { "nama": "SMPN 30 Makassar", "jarak_km": 0.8 },
+            { "nama": "SMP Islam Athirah", "jarak_km": 3.4 },
+            { "nama": "SMPN 12 Makassar", "jarak_km": 2.2 }
+          ],
+          "sma": [
+            { "nama": "SMAN 21 Makassar", "jarak_km": 1.1 },
+            { "nama": "SMA Islam Athirah Bukit Baruga", "jarak_km": 3.4 },
+            { "nama": "SMKN 5 Makassar", "jarak_km": 2.7 }
+          ],
+          "kampus": [
+            { "nama": "Universitas Hasanuddin (Unhas)", "jarak_km": 1.6 },
+            { "nama": "Politeknik Negeri Ujung Pandang (PNUP)", "jarak_km": 1.9 },
+            { "nama": "STMIK Dipanegara", "jarak_km": 1.5 }
+          ],
+          "kesehatan": [
+            { "nama": "RS Pendidikan Universitas Hasanuddin", "jarak_km": 1.7 },
+            { "nama": "RSUP Dr. Wahidin Sudirohusodo", "jarak_km": 1.9 },
+            { "nama": "Puskesmas Tamalanrea", "jarak_km": 0.85 }
+          ],
+          "kebutuhan_pokok": [
+            { "nama": "Makassar Town Square (MTOS)", "jarak_km": 1.8 },
+            { "nama": "Superindo Tamalanrea", "jarak_km": 1.2 },
+            { "nama": "Pasar Tradisional Tamalanrea", "jarak_km": 1.1 }
+          ],
+          "jasa_harian": [
+            { "nama": "JNE & J&T Express Tamalanrea", "jarak_km": 0.4 },
+            { "nama": "Kantor Pos Tamalanrea", "jarak_km": 1.3 },
+            { "nama": "Bank BTN & BNI Cabang Unhas", "jarak_km": 1.5 }
+          ],
+          "kuliner": [
+            { "nama": "Sentra Kuliner BTP & Tamalanrea", "jarak_km": 0.6 },
+            { "nama": "Kafe & Rumah Makan Poros Perintis", "jarak_km": 1.1 },
+            { "nama": "Food Court MTOS", "jarak_km": 1.8 }
+          ],
+          "rekreasi_olahraga": [
+            { "nama": "Danau & Hutan Kota Unhas", "jarak_km": 1.8 },
+            { "nama": "GOR Sudiang Makassar", "jarak_km": 4.9 },
+            { "nama": "Bugis Waterpark Adventure", "jarak_km": 3.6 }
+          ],
+          "keagamaan": [
+            { "nama": "Masjid Kampus Unhas", "jarak_km": 1.7 },
+            { "nama": "Masjid Besar Al-Ikhlas Tamalanrea", "jarak_km": 0.5 },
+            { "nama": "Gereja Toraja Jemaat Tamalanrea", "jarak_km": 0.9 }
+          ]
+        }
+      },
+      "huniscope_fingerprint": {
+        "skor_livability_total": 8.9,
+        "risiko_banjir": { "skor": 9.1, "label": "Sangat Rendah (Elevasi Tinggi)" },
+        "risiko_banjir_bandang": { "skor": 9.5, "label": "Sangat Rendah" },
+        "risiko_gempa": { "skor": 8.3, "label": "Rendah (Zona Seismik Stabil)" },
+        "risiko_tsunami_rob": { "skor": 9.8, "label": "Bebas Risiko Rob & Tsunami" },
+        "risiko_longsor": { "skor": 9.4, "label": "Sangat Rendah" },
+        "risiko_erupsi_gunung": { "skor": 9.7, "label": "Sangat Rendah" },
+        "risiko_angin_kencang": { "skor": 8.2, "label": "Rendah" },
+        "risiko_likuifaksi": { "skor": 8.9, "label": "Sangat Rendah" },
+        "keamanan_sosial": { "skor": 8.8, "label": "Sangat Aman (Dekat Polsek Tamalanrea)" },
+        "kenyamanan_lingkungan": { "skor": 8.7, "label": "Asri & Tertata" },
+        "kualitas_udara": { "skor": 8.6, "label": "Baik (NO2 & Aerosol Rendah)" },
+        "kualitas_air": { "skor": 8.8, "label": "Sangat Baik (Bebas Intrusi Air Laut)" },
+        "kondisi_cuaca": { "skor": 8.3, "label": "Nyaman (27.8°C)" },
+        "akses_pusat_transportasi": { "skor": 8.6, "label": "Dekat Tol Sutami & Trans Mamminasata" },
+        "akses_layanan_dasar": { "skor": 9.2, "label": "Sangat Lengkap (Dekat RS Wahidin)" },
+        "akses_pusat_ekonomi": { "skor": 8.7, "label": "Pusat Pendidikan & Jasa" },
+        "proyeksi_2100": {
+          "skor_investasi": 9.2,
+          "harga_2030": "Rp 5,4 Jt / m²",
+          "harga_2050": "Rp 11,8 Jt / m²",
+          "harga_2100": "Rp 28,5 Jt / m²",
+          "cagr": "+8.4% / tahun",
+          "iklim_cmip6": "Elevasi Aman dari Proyeksi Curah Hujan Ekstrem"
+        }
+      },
+      "spesifikasi": {
+        "lebar_jalan_akses": "2 Jalur (Row 7 Meter)",
+        "luas_tanah": 98,
+        "luas_bangunan": 72,
+        "kamar_tidur": 3,
+        "kamar_mandi": 2,
+        "jumlah_lantai": 1,
+        "hadap_rumah": "Timur",
+        "sumber_air": "PAM & Sumur Bor",
+        "sertifikat": "SHM",
+        "daya_listrik": 2200,
+        "kondisi_properti": "Baru",
+        "fasilitas_rumah": {
+          "taman": "Ada",
+          "carport": "Ada",
+          "kolam": "Tidak Ada"
+        },
+        "fasilitas_rumah_lainnya": "Canopy Carport, Tandon Bawah Tanah",
+        "fasilitas_kluster": {
+          "kolam_renang": "Tidak Ada",
+          "security": "Ada",
+          "club_house": "Tidak Ada",
+          "masjid": "Ada",
+          "taman_hijau": "Ada",
+          "aula_musyawarah": "Ada",
+          "lapangan_olahraga": "Tidak Ada",
+          "minimarket": "Tidak Ada"
+        },
+        "fasilitas_kluster_lainnya": "One Gate System & Pos Security 24 Jam",
+        "deskripsi": "Hunian kluster modern di zona bebas banjir Tamalanrea, hanya 5 menit dari Kampus Unhas dan RS Wahidin. Udara segar dengan indeks kualitas air tanah sangat baik.",
+        "developer_pemilik": "PT Celebes Graha Mandiri",
+        "nomor_wa": "6281234567890"
+      }
+    },
+    {
+      "id": "HS-SLS-002",
+      "nama_properti": "Kost Eksklusif Putri Kartini Dekat UMI Panakkukang",
+      "tipe_properti": "Kosan",
+      "tipe_komersil": "Disewa",
+      "lokasi": {
+        "kecamatan": "Panakkukang",
+        "kabupaten_kota": "Kota Makassar",
+        "provinsi": "Sulawesi Selatan"
+      },
+      "waktu_upload": "2026-11-29",
+      "status": "Tersedia",
+      "harga": 1350000,
+      "harga_label": "Rp 1,35 Jt / bulan",
+      "harga_per_m2": null,
+      "lat": -5.1489,
+      "lng": 119.4482,
+      "gambar": "../../shared/assets/images/sls-02.jpg",
+      "fallback_gambar": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=80",
+      "ai_market_price": {
+        "status_harga": "Di Bawah Harga Pasar",
+        "badge_type": "under",
+        "selisih_persen": -8.2,
+        "estimasi_nego_wajar": 1300000,
+        "estimasi_nego_wajar_label": "Rp 1,30 Jt / bulan"
+      },
+      "huniscope_routing": {
+        "tujuan_utama": "Kampus Universitas Muslim Indonesia (UMI)",
+        "estimasi_rute": {
+          "mobil": { "jarak_km": 1.2, "waktu_menit": 4 },
+          "motor": { "jarak_km": 1.1, "waktu_menit": 3 },
+          "jalan_kaki": { "jarak_km": 0.95, "waktu_menit": 12 }
+        },
+        "titik_terdekat": {
+          "transportasi": [
+            { "nama": "Halte Koridor Utama AP Pettarani", "jarak_km": 0.45 },
+            { "nama": "Akses Tol Layang Reformasi", "jarak_km": 0.9 },
+            { "nama": "Pelabuhan Soekarno-Hatta Makassar", "jarak_km": 6.4 }
+          ],
+          "spbu": [
+            { "nama": "SPBU Pertamina Urip Sumoharjo", "jarak_km": 0.6 },
+            { "nama": "SPBU Pertamina Pettarani", "jarak_km": 0.85 },
+            { "nama": "SPBU Pertamina Racing Centre", "jarak_km": 1.3 }
+          ],
+          "sd": [
+            { "nama": "SDN Panaikang 1", "jarak_km": 0.7 },
+            { "nama": "SD Islam Al-Azhar Makassar", "jarak_km": 2.4 },
+            { "nama": "SD Kartika XX-1", "jarak_km": 1.9 }
+          ],
+          "smp": [
+            { "nama": "SMPN 8 Makassar", "jarak_km": 1.1 },
+            { "nama": "SMPN 6 Makassar", "jarak_km": 2.3 },
+            { "nama": "SMP Bosowa School", "jarak_km": 2.8 }
+          ],
+          "sma": [
+            { "nama": "SMAN 5 Makassar", "jarak_km": 1.9 },
+            { "nama": "SMA Kartika Wirabuana", "jarak_km": 2.0 },
+            { "nama": "SMAN 1 Makassar", "jarak_km": 3.4 }
+          ],
+          "kampus": [
+            { "nama": "Universitas Muslim Indonesia (UMI)", "jarak_km": 0.8 },
+            { "nama": "Universitas Bosowa", "jarak_km": 1.1 },
+            { "nama": "Universitas Fajar (Unifa)", "jarak_km": 1.6 }
+          ],
+          "kesehatan": [
+            { "nama": "RS Ibnu Sina YW-UMI", "jarak_km": 0.75 },
+            { "nama": "RS Awal Bros Makassar", "jarak_km": 1.2 },
+            { "nama": "RS Hermina Makassar", "jarak_km": 2.1 }
+          ],
+          "kebutuhan_pokok": [
+            { "nama": "Nipah Park / Mall", "jarak_km": 0.9 },
+            { "nama": "Mall Panakkukang", "jarak_km": 1.8 },
+            { "nama": "Pasar Segar Panakkukang", "jarak_km": 1.5 }
+          ],
+          "jasa_harian": [
+            { "nama": "JNE & J&T Express Urip Sumoharjo", "jarak_km": 0.3 },
+            { "nama": "Kantor Pos Panakkukang", "jarak_km": 1.1 },
+            { "nama": "Laundry Express Mahasiswa UMI", "jarak_km": 0.08 }
+          ],
+          "kuliner": [
+            { "nama": "Sentra Kuliner Kampus UMI", "jarak_km": 0.25 },
+            { "nama": "Kuliner Boulevard Panakkukang", "jarak_km": 1.6 },
+            { "nama": "Nipah Rooftop Dining", "jarak_km": 0.9 }
+          ],
+          "rekreasi_olahraga": [
+            { "nama": "Rooftop Garden Nipah Park", "jarak_km": 0.9 },
+            { "nama": "Lapangan Karebosi Makassar", "jarak_km": 4.1 },
+            { "nama": "Taman Pakui Sayang", "jarak_km": 1.7 }
+          ],
+          "keagamaan": [
+            { "nama": "Masjid Umar Bin Khattab UMI", "jarak_km": 0.85 },
+            { "nama": "Masjid Al-Markaz Al-Islami", "jarak_km": 2.8 },
+            { "nama": "Gereja Katedral Makassar", "jarak_km": 4.6 }
+          ]
+        }
+      },
+      "huniscope_fingerprint": {
+        "skor_livability_total": 8.5,
+        "risiko_banjir": { "skor": 8.0, "label": "Rendah (Drainase Primer Terkelola)" },
+        "risiko_banjir_bandang": { "skor": 9.5, "label": "Sangat Rendah" },
+        "risiko_gempa": { "skor": 8.3, "label": "Rendah" },
+        "risiko_tsunami_rob": { "skor": 9.6, "label": "Bebas Risiko Rob" },
+        "risiko_longsor": { "skor": 9.9, "label": "Bebas Risiko Longsor" },
+        "risiko_erupsi_gunung": { "skor": 9.7, "label": "Sangat Rendah" },
+        "risiko_angin_kencang": { "skor": 8.1, "label": "Rendah" },
+        "risiko_likuifaksi": { "skor": 8.5, "label": "Sangat Rendah" },
+        "keamanan_sosial": { "skor": 9.1, "label": "Sangat Aman (900m dari Polsek Panakkukang)" },
+        "kenyamanan_lingkungan": { "skor": 8.2, "label": "Tertib & Bersih" },
+        "kualitas_udara": { "skor": 7.6, "label": "Cukup Baik" },
+        "kualitas_air": { "skor": 8.3, "label": "Baik (PDAM + Sumur Bor)" },
+        "kondisi_cuaca": { "skor": 8.0, "label": "Cukup Sejuk (28.3°C)" },
+        "akses_pusat_transportasi": { "skor": 9.3, "label": "Sangat Dekat Poros Urip & Pettarani" },
+        "akses_layanan_dasar": { "skor": 9.4, "label": "Sangat Lengkap" },
+        "akses_pusat_ekonomi": { "skor": 9.3, "label": "Jantung Komersial Makassar" },
+        "proyeksi_2100": {
+          "skor_investasi": 8.6,
+          "harga_2030": "Rp 9,2 Jt / m²",
+          "harga_2050": "Rp 18,4 Jt / m²",
+          "harga_2100": "Rp 41,0 Jt / m²",
+          "cagr": "+7.9% / tahun",
+          "iklim_cmip6": "Moderat (Perlu Pemeliharaan Drainase Mikro)"
+        }
+      },
+      "spesifikasi": {
+        "tipe_kos": "Cewe",
+        "fasilitas_kosan_bersama": {
+          "taman": "Ada",
+          "wifi": "Ada",
+          "penjaga_kos": "Ada",
+          "cctv": "Ada",
+          "dapur_umum": "Ada",
+          "kompor": "Ada",
+          "kulkas": "Ada",
+          "dispenser": "Ada",
+          "ruang_tamu": "Ada",
+          "ruang_jemur": "Ada",
+          "parkir_mobil": "Tidak Ada",
+          "parkir_motor": "Ada",
+          "pagar_gerbang": "Ada"
+        },
+        "jumlah_kamar_mandi_umum": 1,
+        "fasilitas_kamar_mandi_umum": {
+          "wc_jongkok": "Ada",
+          "wc_duduk": "Tidak Ada",
+          "shower": "Ada",
+          "water_heater": "Tidak Ada",
+          "bak_mandi": "Tidak Ada"
+        },
+        "ukuran_kamar": "3 x 4 Meter",
+        "fasilitas_kamar": {
+          "token_sendiri": "Ada",
+          "ac": "Ada",
+          "kipas_angin": "Tidak Ada",
+          "meja": "Ada",
+          "jendela": "Ada",
+          "bantal": "Ada",
+          "kasur": "Ada",
+          "lemari": "Ada",
+          "selimut": "Ada",
+          "cermin": "Ada",
+          "kursi": "Ada",
+          "kulkas": "Tidak Ada",
+          "tv": "Tidak Ada",
+          "rak_sepatu": "Ada",
+          "mini_pantry": "Tidak Ada",
+          "kamar_mandi_dalam": "Ada"
+        },
+        "fasilitas_kamar_mandi_pribadi": {
+          "wc_jongkok": "Tidak Ada",
+          "wc_duduk": "Ada",
+          "shower": "Ada",
+          "water_heater": "Tidak Ada",
+          "bak_mandi": "Tidak Ada"
+        },
+        "peraturan_kosan": {
+          "tamu_menginap": "Tidak Boleh",
+          "tamu_menginap_biaya": "Tidak",
+          "jam_malam": "Ya (22.30 WITA)",
+          "maks_perkamar": 1,
+          "pasutri_buku_nikah": "Tidak",
+          "bawa_anak_kk": "Tidak",
+          "bawa_hewan_surat_sehat": "Tidak",
+          "pakai_deposit": "Tidak",
+          "biaya_parkir_mobil": "Tidak Tersedia",
+          "merokok_di_kamar": "Tidak Boleh",
+          "merokok_di_lingkungan": "Tidak Boleh",
+          "membawa_lawan_jenis": "Tidak Boleh"
+        },
+        "deskripsi": "Kamar kost bersih dan nyaman khusus mahasiswi UMI, Unibos, dan karyawati. Berjalan kaki 10 menit ke Kampus UMI dan Nipah Park.",
+        "developer_pemilik": "Ibu Hj. Rahmawati (Pemilik Langsung)",
+        "nomor_wa": "6281234567890"
+      }
+    },
+    {
+      "id": "HS-SLS-003",
+      "nama_properti": "Ruko Komersial 3 Lantai Poros Boulevard Rappocini",
+      "tipe_properti": "Ruko",
+      "tipe_komersil": "Dijual",
+      "lokasi": {
+        "kecamatan": "Rappocini",
+        "kabupaten_kota": "Kota Makassar",
+        "provinsi": "Sulawesi Selatan"
+      },
+      "waktu_upload": "2026-11-27",
+      "status": "Tersedia",
+      "harga": 2450000000,
+      "harga_label": "Rp 2,45 Miliar",
+      "harga_per_m2": null,
+      "lat": -5.1635,
+      "lng": 119.4368,
+      "gambar": "../../shared/assets/images/sls-03.jpg",
+      "fallback_gambar": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80",
+      "ai_market_price": {
+        "status_harga": "Di Atas Harga Pasar",
+        "badge_type": "over",
+        "selisih_persen": 6.5,
+        "estimasi_nego_wajar": 2300000000,
+        "estimasi_nego_wajar_label": "Rp 2,30 Miliar"
+      },
+      "huniscope_routing": {
+        "tujuan_utama": "Kawasan Bisnis Pettarani & Mall Panakkukang",
+        "estimasi_rute": {
+          "mobil": { "jarak_km": 2.8, "waktu_menit": 7 },
+          "motor": { "jarak_km": 2.7, "waktu_menit": 6 },
+          "jalan_kaki": { "jarak_km": 2.6, "waktu_menit": 32 }
+        },
+        "titik_terdekat": {
+          "transportasi": [
+            { "nama": "Akses Tol Layang AP Pettarani", "jarak_km": 0.4 },
+            { "nama": "Halte Trans Mamminasata Pettarani", "jarak_km": 0.35 },
+            { "nama": "Terminal Malengkeri", "jarak_km": 3.2 }
+          ],
+          "spbu": [
+            { "nama": "SPBU Pertamina AP Pettarani", "jarak_km": 0.5 },
+            { "nama": "SPBU Pertamina Sultan Alauddin", "jarak_km": 1.6 },
+            { "nama": "SPBU Pertamina Hertasning", "jarak_km": 1.2 }
+          ],
+          "sd": [
+            { "nama": "SDN Rappocini", "jarak_km": 0.6 },
+            { "nama": "SD Telkom Makassar", "jarak_km": 1.4 },
+            { "nama": "SD Islam Al-Azhar Hertasning", "jarak_km": 1.9 }
+          ],
+          "smp": [
+            { "nama": "SMP Telkom Makassar", "jarak_km": 1.4 },
+            { "nama": "SMPN 13 Makassar", "jarak_km": 1.1 },
+            { "nama": "SMPN 3 Makassar", "jarak_km": 2.3 }
+          ],
+          "sma": [
+            { "nama": "SMAN 2 Makassar", "jarak_km": 1.7 },
+            { "nama": "SMA Telkom Makassar", "jarak_km": 1.4 },
+            { "nama": "SMKN 6 Makassar", "jarak_km": 1.2 }
+          ],
+          "kampus": [
+            { "nama": "Universitas Negeri Makassar (UNM Gunung Sari)", "jarak_km": 1.3 },
+            { "nama": "UIN Alauddin Makassar (Kampus 1)", "jarak_km": 2.1 },
+            { "nama": "Universitas Muhammadiyah Makassar", "jarak_km": 2.8 }
+          ],
+          "kesehatan": [
+            { "nama": "RS Faisal Makassar", "jarak_km": 0.9 },
+            { "nama": "RS Grestelina", "jarak_km": 1.8 },
+            { "nama": "RS Siloam Makassar", "jarak_km": 4.2 }
+          ],
+          "kebutuhan_pokok": [
+            { "nama": "Living Plaza Pettarani", "jarak_km": 0.7 },
+            { "nama": "Mall Panakkukang", "jarak_km": 2.5 },
+            { "nama": "Pasar Pa'baeng-baeng", "jarak_km": 1.9 }
+          ],
+          "jasa_harian": [
+            { "nama": "Kantor Wilayah Bank BTN & Mandiri Pettarani", "jarak_km": 0.5 },
+            { "nama": "JNE Main Office Pettarani", "jarak_km": 0.6 },
+            { "nama": "Kantor Pos Pusat Pettarani", "jarak_km": 0.8 }
+          ],
+          "kuliner": [
+            { "nama": "Sentra Kuliner Hertasning & Pettarani", "jarak_km": 0.2 },
+            { "nama": "Coto & Pallubasa Pettarani", "jarak_km": 0.4 },
+            { "nama": "Kafe Komersial Boulevard", "jarak_km": 0.1 }
+          ],
+          "rekreasi_olahraga": [
+            { "nama": "Taman Macan Makassar", "jarak_km": 2.9 },
+            { "nama": "GOR Pettarani UNM", "jarak_km": 1.2 },
+            { "nama": "Pantai Losari", "jarak_km": 4.5 }
+          ],
+          "keagamaan": [
+            { "nama": "Masjid HM Asyik Pettarani", "jarak_km": 0.65 },
+            { "nama": "Masjid Raya Makassar", "jarak_km": 3.8 },
+            { "nama": "Gereja Toraja Jemaat Rama", "jarak_km": 1.1 }
+          ]
+        }
+      },
+      "huniscope_fingerprint": {
+        "skor_livability_total": 8.4,
+        "risiko_banjir": { "skor": 8.1, "label": "Rendah" },
+        "risiko_banjir_bandang": { "skor": 9.5, "label": "Sangat Rendah" },
+        "risiko_gempa": { "skor": 8.3, "label": "Rendah" },
+        "risiko_tsunami_rob": { "skor": 9.5, "label": "Bebas Risiko Rob" },
+        "risiko_longsor": { "skor": 9.9, "label": "Bebas Risiko Longsor" },
+        "risiko_erupsi_gunung": { "skor": 9.7, "label": "Sangat Rendah" },
+        "risiko_angin_kencang": { "skor": 8.1, "label": "Rendah" },
+        "risiko_likuifaksi": { "skor": 8.5, "label": "Sangat Rendah" },
+        "keamanan_sosial": { "skor": 8.8, "label": "Aman (Koridor Bisnis Utama)" },
+        "kenyamanan_lingkungan": { "skor": 7.6, "label": "Ramai Komersial" },
+        "kualitas_udara": { "skor": 7.1, "label": "Cukup Baik" },
+        "kualitas_air": { "skor": 8.2, "label": "Baik (PDAM Utama)" },
+        "kondisi_cuaca": { "skor": 7.7, "label": "Hangat Urban (29.1°C)" },
+        "akses_pusat_transportasi": { "skor": 9.5, "label": "Akses Langsung Tol Layang" },
+        "akses_layanan_dasar": { "skor": 9.2, "label": "Sangat Lengkap" },
+        "akses_pusat_ekonomi": { "skor": 9.6, "label": "Koridor Bisnis Nomor 1 Makassar" },
+        "proyeksi_2100": {
+          "skor_investasi": 9.0,
+          "harga_2030": "Rp 14,5 Jt / m²",
+          "harga_2050": "Rp 29,0 Jt / m²",
+          "harga_2100": "Rp 64,2 Jt / m²",
+          "cagr": "+9.1% / tahun",
+          "iklim_cmip6": "Aman Infrastruktur Komersial"
+        }
+      },
+      "spesifikasi": {
+        "lebar_jalan_akses": "2 Jalur (Arteri Utama 4 Lajur)",
+        "area_parkir_mobil": 5,
+        "luas_tanah": 110,
+        "pxl_tanah": "5 x 22 Meter",
+        "luas_bangunan": 285,
+        "pxl_bangunan": "5 x 19 Meter (3 Lantai)",
+        "kamar_mandi": 3,
+        "jumlah_lantai": 3,
+        "hadap_bangunan": "Barat",
+        "sumber_air": "PAM",
+        "sertifikat": "SHM",
+        "daya_listrik": 7700,
+        "kondisi_properti": "Baru",
+        "tahun_pembangunan": 2024,
+        "tahun_renovasi_terakhir": 2025,
+        "kondisi_perabotan": "Unfurnished",
+        "fasilitas_ruko": {
+          "rooftop": "Ada",
+          "ac": "Tidak Ada",
+          "telepon": "Ada",
+          "kanopi": "Ada",
+          "lift": "Tidak Ada",
+          "dapur": "Ada"
+        },
+        "deskripsi": "Ruko komersial baru 3 lantai tepat di koridor utama Pettarani-Rappocini. Eksposur lalu lintas sangat tinggi, cocok untuk kantor cabang bank, klinik, atau gerai retail.",
+        "developer_pemilik": "Andi Pratama Property",
+        "nomor_wa": "6281234567890"
+      }
+    },
+    {
+      "id": "HS-SLS-004",
+      "nama_properti": "Lahan Kavling Siap Bangun Zona Hijau Manggala",
+      "tipe_properti": "Lahan",
+      "tipe_komersil": "Dijual",
+      "lokasi": {
+        "kecamatan": "Manggala",
+        "kabupaten_kota": "Kota Makassar",
+        "provinsi": "Sulawesi Selatan"
+      },
+      "waktu_upload": "2026-11-28",
+      "status": "Tersedia",
+      "harga": 420000000,
+      "harga_label": "Rp 420 Juta (Rp 2,1 Jt/m²)",
+      "harga_per_m2": 2100000,
+      "lat": -5.1712,
+      "lng": 119.4965,
+      "gambar": "../../shared/assets/images/sls-04.jpg",
+      "fallback_gambar": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80",
+      "ai_market_price": {
+        "status_harga": "Di Bawah Harga Pasar",
+        "badge_type": "under",
+        "selisih_persen": -12.0,
+        "estimasi_nego_wajar": 400000000,
+        "estimasi_nego_wajar_label": "Rp 400 Juta"
+      },
+      "huniscope_routing": {
+        "tujuan_utama": "Pusat Kota / Pantai Losari Makassar",
+        "estimasi_rute": {
+          "mobil": { "jarak_km": 9.4, "waktu_menit": 21 },
+          "motor": { "jarak_km": 9.1, "waktu_menit": 17 },
+          "jalan_kaki": { "jarak_km": 8.8, "waktu_menit": 110 }
+        },
+        "titik_terdekat": {
+          "transportasi": [
+            { "nama": "Jalan Poros Antang Raya", "jarak_km": 0.9 },
+            { "nama": "Halte Angkutan Koridor Antang - Panakkukang", "jarak_km": 1.1 },
+            { "nama": "Akses Lingkar Tengah Hertasning Baru", "jarak_km": 2.3 }
+          ],
+          "spbu": [
+            { "nama": "SPBU Pertamina Antang Raya", "jarak_km": 1.2 },
+            { "nama": "SPBU Pertamina Tamangapa", "jarak_km": 1.6 },
+            { "nama": "SPBU Pertamina Bukit Baruga", "jarak_km": 2.5 }
+          ],
+          "sd": [
+            { "nama": "SDN Manggala", "jarak_km": 0.7 },
+            { "nama": "SD Islam Athirah Bukit Baruga", "jarak_km": 2.4 },
+            { "nama": "SD Inpres Antang 1", "jarak_km": 1.3 }
+          ],
+          "smp": [
+            { "nama": "SMPN 19 Makassar", "jarak_km": 1.1 },
+            { "nama": "SMP Islam Athirah Bukit Baruga", "jarak_km": 2.4 },
+            { "nama": "SMPN 17 Makassar", "jarak_km": 1.9 }
+          ],
+          "sma": [
+            { "nama": "SMAN 10 Makassar", "jarak_km": 1.4 },
+            { "nama": "SMA Islam Athirah Bukit Baruga", "jarak_km": 2.4 },
+            { "nama": "SMAN 12 Makassar", "jarak_km": 1.8 }
+          ],
+          "kampus": [
+            { "nama": "Universitas Megarezky Antang", "jarak_km": 1.5 },
+            { "nama": "Universitas UVRI Antang", "jarak_km": 1.7 },
+            { "nama": "Universitas Hasanuddin (Unhas)", "jarak_km": 5.2 }
+          ],
+          "kesehatan": [
+            { "nama": "RSUD Daya / RS Hermina Makassar", "jarak_km": 3.4 },
+            { "nama": "RSIA Permata Hati Antang", "jarak_km": 1.6 },
+            { "nama": "Puskesmas Antang", "jarak_km": 1.1 }
+          ],
+          "kebutuhan_pokok": [
+            { "nama": "Pasar Tradisional Antang", "jarak_km": 1.4 },
+            { "nama": "Alfamidi Super Antang Raya", "jarak_km": 0.95 },
+            { "nama": "Mall Panakkukang", "jarak_km": 5.6 }
+          ],
+          "jasa_harian": [
+            { "nama": "JNE & J&T Express Antang", "jarak_km": 0.9 },
+            { "nama": "Kantor Pos Manggala", "jarak_km": 1.5 },
+            { "nama": "Bank BRI & BNI Unit Antang", "jarak_km": 1.2 }
+          ],
+          "kuliner": [
+            { "nama": "Sentra Kuliner Antang Raya", "jarak_km": 0.9 },
+            { "nama": "Kuliner Bukit Baruga", "jarak_km": 2.3 },
+            { "nama": "Kafe Tepian Danau Balang Tonjong", "jarak_km": 1.8 }
+          ],
+          "rekreasi_olahraga": [
+            { "nama": "Bugis Waterpark & Driving Range Baruga", "jarak_km": 2.5 },
+            { "nama": "Danau Balang Tonjong", "jarak_km": 1.8 },
+            { "nama": "Lapangan Olahraga Manggala", "jarak_km": 0.8 }
+          ],
+          "keagamaan": [
+            { "nama": "Masjid Jami Nurul Iman Manggala", "jarak_km": 0.45 },
+            { "nama": "Masjid Raya Bukit Baruga", "jarak_km": 2.4 },
+            { "nama": "Gereja Toraja Jemaat Antang", "jarak_km": 1.3 }
+          ]
+        }
+      },
+      "huniscope_fingerprint": {
+        "skor_livability_total": 8.4,
+        "risiko_banjir": { "skor": 8.8, "label": "Sangat Rendah (Kontur Datar Tinggi)" },
+        "risiko_banjir_bandang": { "skor": 9.4, "label": "Sangat Rendah" },
+        "risiko_gempa": { "skor": 8.4, "label": "Sangat Rendah" },
+        "risiko_tsunami_rob": { "skor": 9.9, "label": "Bebas Risiko Rob & Tsunami" },
+        "risiko_longsor": { "skor": 9.2, "label": "Sangat Rendah" },
+        "risiko_erupsi_gunung": { "skor": 9.7, "label": "Sangat Rendah" },
+        "risiko_angin_kencang": { "skor": 8.3, "label": "Rendah" },
+        "risiko_likuifaksi": { "skor": 9.0, "label": "Sangat Rendah" },
+        "keamanan_sosial": { "skor": 8.3, "label": "Aman" },
+        "kenyamanan_lingkungan": { "skor": 9.1, "label": "Rindang & Tenang" },
+        "kualitas_udara": { "skor": 9.4, "label": "Sangat Bersih (Indeks 94/100)" },
+        "kualitas_air": { "skor": 9.1, "label": "Sangat Baik (Akuifer Tanah Tinggi)" },
+        "kondisi_cuaca": { "skor": 8.8, "label": "Sejuk Alami (27.2°C)" },
+        "akses_pusat_transportasi": { "skor": 7.6, "label": "Cukup Baik" },
+        "akses_layanan_dasar": { "skor": 8.2, "label": "Lengkap" },
+        "akses_pusat_ekonomi": { "skor": 8.0, "label": "Koridor Ekspansi Timur" },
+        "proyeksi_2100": {
+          "skor_investasi": 9.5,
+          "harga_2030": "Rp 3,6 Jt / m²",
+          "harga_2050": "Rp 8,9 Jt / m²",
+          "harga_2100": "Rp 24,0 Jt / m²",
+          "cagr": "+10.6% / tahun",
+          "iklim_cmip6": "Sangat Tahan Iklim & Minim Urban Heat Island"
+        }
+      },
+      "spesifikasi": {
+        "luas_tanah": 200,
+        "sertifikat": "SHM",
+        "kondisi_lahan": "Kosong (Sudah Urug & Matang)",
+        "hadap_gigit_jalan": "Utara (Menempel Jalan Lingkungan 2 Jalur)",
+        "deskripsi": "Tanah kavling matang seluas 200 m² di koridor ekspansi timur Makassar dengan kualitas udara terbaik dan bebas banjir. Potensi kenaikan nilai tanah tinggi menuju 2030.",
+        "developer_pemilik": "PT Timur Raya Land",
+        "nomor_wa": "6281234567890"
+      }
+    },
+    {
+      "id": "HS-SLS-005",
+      "nama_properti": "CPI Sunset View Apartment 2BR Tanjung Bunga",
+      "tipe_properti": "Apartemen",
+      "tipe_komersil": "Dijual",
+      "lokasi": {
+        "kecamatan": "Tamalate",
+        "kabupaten_kota": "Kota Makassar",
+        "provinsi": "Sulawesi Selatan"
+      },
+      "waktu_upload": "2026-11-29",
+      "status": "Tersedia",
+      "harga": 1250000000,
+      "harga_label": "Rp 1,25 Miliar",
+      "harga_per_m2": null,
+      "lat": -5.1684,
+      "lng": 119.3982,
+      "gambar": "../../shared/assets/images/sls-05.jpg",
+      "fallback_gambar": "https://images.unsplash.com/photo-1515263487990-61b07816b324?auto=format&fit=crop&w=900&q=80",
+      "ai_market_price": {
+        "status_harga": "Normal / Harga Wajar",
+        "badge_type": "fair",
+        "selisih_persen": 1.1,
+        "estimasi_nego_wajar": 1200000000,
+        "estimasi_nego_wajar_label": "Rp 1,20 Miliar"
+      },
+      "huniscope_routing": {
+        "tujuan_utama": "Center Point of Indonesia (CPI) & Pantai Losari",
+        "estimasi_rute": {
+          "mobil": { "jarak_km": 2.5, "waktu_menit": 6 },
+          "motor": { "jarak_km": 2.4, "waktu_menit": 5 },
+          "jalan_kaki": { "jarak_km": 2.2, "waktu_menit": 27 }
+        },
+        "titik_terdekat": {
+          "transportasi": [
+            { "nama": "Jalan Metro Tanjung Bunga", "jarak_km": 0.2 },
+            { "nama": "Pelabuhan Penyebrangan Kayu Bangkoa", "jarak_km": 3.4 },
+            { "nama": "Halte Trans Mamminasata CPI", "jarak_km": 1.8 }
+          ],
+          "spbu": [
+            { "nama": "SPBU Pertamina Metro Tanjung Bunga", "jarak_km": 0.9 },
+            { "nama": "SPBU Pertamina Cendrawasih", "jarak_km": 2.3 },
+            { "nama": "SPBU Pertamina Ratulangi", "jarak_km": 3.1 }
+          ],
+          "sd": [
+            { "nama": "SD Dian Harapan Makassar", "jarak_km": 0.8 },
+            { "nama": "SD Stella Gracia School", "jarak_km": 1.2 },
+            { "nama": "SDN Maccini Sombala", "jarak_km": 1.5 }
+          ],
+          "smp": [
+            { "nama": "SMP Dian Harapan Makassar", "jarak_km": 0.8 },
+            { "nama": "SMP Stella Gracia", "jarak_km": 1.2 },
+            { "nama": "SMP Zion Makassar", "jarak_km": 2.9 }
+          ],
+          "sma": [
+            { "nama": "SMA Dian Harapan Makassar", "jarak_km": 0.8 },
+            { "nama": "SMA Zion Makassar", "jarak_km": 2.9 },
+            { "nama": "SMAN 3 Makassar", "jarak_km": 3.6 }
+          ],
+          "kampus": [
+            { "nama": "Universitas Ciputra Makassar (CPI)", "jarak_km": 1.7 },
+            { "nama": "Politeknik Pariwisata Makassar", "jarak_km": 2.1 },
+            { "nama": "Universitas Atma Jaya Makassar", "jarak_km": 1.9 }
+          ],
+          "kesehatan": [
+            { "nama": "RS Siloam Hospitals Makassar", "jarak_km": 1.5 },
+            { "nama": "RS Stella Maris", "jarak_km": 3.2 },
+            { "nama": "RS Labuang Baji", "jarak_km": 3.1 }
+          ],
+          "kebutuhan_pokok": [
+            { "nama": "Trans Studio Mall (TSM) Makassar", "jarak_km": 0.65 },
+            { "nama": "Hypermart TSM Makassar", "jarak_km": 0.65 },
+            { "nama": "Pasar Senggol Makassar", "jarak_km": 2.8 }
+          ],
+          "jasa_harian": [
+            { "nama": "Sentra Perbankan & ATM TSM", "jarak_km": 0.65 },
+            { "nama": "JNE Tanjung Bunga", "jarak_km": 0.8 },
+            { "nama": "Kantor Pos Losari", "jarak_km": 3.3 }
+          ],
+          "kuliner": [
+            { "nama": "Sunset Quay CPI Culinary", "jarak_km": 1.9 },
+            { "nama": "Food Court Trans Studio Mall", "jarak_km": 0.65 },
+            { "nama": "Pisang Epe & Kuliner Pantai Losari", "jarak_km": 3.2 }
+          ],
+          "rekreasi_olahraga": [
+            { "nama": "Trans Studio Theme Park", "jarak_km": 0.65 },
+            { "nama": "Pantai Akkarena & Tanjung Bayang", "jarak_km": 2.4 },
+            { "nama": "Lego-Lego CPI Waterfront", "jarak_km": 2.1 }
+          ],
+          "keagamaan": [
+            { "nama": "Masjid 99 Kubah Asmaul Husna", "jarak_km": 2.2 },
+            { "nama": "Masjid Amirul Mukminin (Masjid Terapung)", "jarak_km": 3.1 },
+            { "nama": "Gereja Maria Ratu Rosari", "jarak_km": 2.5 }
+          ]
+        }
+      },
+      "huniscope_fingerprint": {
+        "skor_livability_total": 8.3,
+        "risiko_banjir": { "skor": 8.0, "label": "Rendah (Polder Tanjung Bunga)" },
+        "risiko_banjir_bandang": { "skor": 9.4, "label": "Sangat Rendah" },
+        "risiko_gempa": { "skor": 8.1, "label": "Rendah" },
+        "risiko_tsunami_rob": { "skor": 6.8, "label": "Moderat (Kawasan Waterfront Reklamasi)" },
+        "risiko_longsor": { "skor": 9.9, "label": "Bebas Risiko Longsor" },
+        "risiko_erupsi_gunung": { "skor": 9.7, "label": "Sangat Rendah" },
+        "risiko_angin_kencang": { "skor": 7.5, "label": "Rendah - Moderat (Angin Laut)" },
+        "risiko_likuifaksi": { "skor": 7.6, "label": "Rendah - Moderat" },
+        "keamanan_sosial": { "skor": 8.9, "label": "Sangat Aman (Kawasan Terpadu)" },
+        "kenyamanan_lingkungan": { "skor": 8.6, "label": "Modern & Resort Living" },
+        "kualitas_udara": { "skor": 8.5, "label": "Baik (Angin Laut Segar)" },
+        "kualitas_air": { "skor": 8.1, "label": "Baik (PDAM & WTP Kawasan)" },
+        "kondisi_cuaca": { "skor": 8.1, "label": "Cukup Nyaman (28.5°C)" },
+        "akses_pusat_transportasi": { "skor": 8.4, "label": "Akses Mudah" },
+        "akses_layanan_dasar": { "skor": 8.8, "label": "Lengkap (Dekat RS Siloam)" },
+        "akses_pusat_ekonomi": { "skor": 9.1, "label": "Ikon Pariwisata & Bisnis CPI" },
+        "proyeksi_2100": {
+          "skor_investasi": 8.7,
+          "harga_2030": "Rp 23,5 Jt / m²",
+          "harga_2050": "Rp 44,0 Jt / m²",
+          "harga_2100": "Rp 92,0 Jt / m²",
+          "cagr": "+8.1% / tahun",
+          "iklim_cmip6": "Dilindungi Tanggul Laut CPI & Sistem Polder"
+        }
+      },
+      "spesifikasi": {
+        "lebar_jalan_akses": "2 Jalur (Boulevard Metro Tanjung Bunga)",
+        "luas_unit": 56,
+        "kamar_tidur": 2,
+        "kamar_mandi": 1,
+        "kondisi_perabotan": "Fully Furnished",
+        "nomor_lantai": 15,
+        "sertifikat": "Lengkap (Strata Title)",
+        "daya_listrik": 3500,
+        "kondisi_properti": "Baru",
+        "pemandangan": "Sunset Laut Selat Makassar & Masjid 99 Kubah",
+        "fasilitas": {
+          "tempat_jemur": "Ada",
+          "security_24_jam": "Ada",
+          "mini_market": "Ada"
+        },
+        "deskripsi": "Apartemen resort tepi laut dekat Trans Studio Mall dan Universitas Ciputra CPI. Pemandangan langsung ke sunset Selat Makassar dan Masjid 99 Kubah.",
+        "developer_pemilik": "PT Tanjung Bunga Waterfront",
+        "nomor_wa": "6281234567890"
+      }
+    },
+    {
+      "id": "HS-SLS-006",
+      "nama_properti": "Rumah Tunggal Asri Sungguminasa Gowa Tipe 110",
+      "tipe_properti": "Rumah Tunggal",
+      "tipe_komersil": "Dijual",
+      "lokasi": {
+        "kecamatan": "Somba Opu",
+        "kabupaten_kota": "Kabupaten Gowa",
+        "provinsi": "Sulawesi Selatan"
+      },
+      "waktu_upload": "2026-11-26",
+      "status": "Tersedia",
+      "harga": 740000000,
+      "harga_label": "Rp 740 Juta",
+      "harga_per_m2": null,
+      "lat": -5.2045,
+      "lng": 119.4562,
+      "gambar": "../../shared/assets/images/sls-06.jpg",
+      "fallback_gambar": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
+      "ai_market_price": {
+        "status_harga": "Di Bawah Harga Pasar",
+        "badge_type": "under",
+        "selisih_persen": -6.3,
+        "estimasi_nego_wajar": 710000000,
+        "estimasi_nego_wajar_label": "Rp 710 Juta"
+      },
+      "huniscope_routing": {
+        "tujuan_utama": "Perbatasan Makassar (Jalan Sultan Alauddin)",
+        "estimasi_rute": {
+          "mobil": { "jarak_km": 3.6, "waktu_menit": 9 },
+          "motor": { "jarak_km": 3.4, "waktu_menit": 7 },
+          "jalan_kaki": { "jarak_km": 3.2, "waktu_menit": 39 }
+        },
+        "titik_terdekat": {
+          "transportasi": [
+            { "nama": "Jalan Poros Sultan Hasanuddin Gowa", "jarak_km": 0.7 },
+            { "nama": "Halte Trans Mamminasata Sungguminasa", "jarak_km": 1.1 },
+            { "nama": "Terminal Malengkeri", "jarak_km": 3.1 }
+          ],
+          "spbu": [
+            { "nama": "SPBU Pertamina Sungguminasa", "jarak_km": 0.8 },
+            { "nama": "SPBU Pertamina Pallangga", "jarak_km": 1.9 },
+            { "nama": "SPBU Pertamina Tun Abdul Razak", "jarak_km": 2.4 }
+          ],
+          "sd": [
+            { "nama": "SDN Sungguminasa 1", "jarak_km": 0.6 },
+            { "nama": "SD Inpres Katangka", "jarak_km": 1.1 },
+            { "nama": "SD Islam Al-Azhar Hertasning", "jarak_km": 3.5 }
+          ],
+          "smp": [
+            { "nama": "SMPN 1 Sungguminasa", "jarak_km": 0.85 },
+            { "nama": "SMPN 4 Sungguminasa", "jarak_km": 1.4 },
+            { "nama": "SMP Muhammadiyah Limbung", "jarak_km": 4.2 }
+          ],
+          "sma": [
+            { "nama": "SMAN 1 Gowa (Salis)", "jarak_km": 0.9 },
+            { "nama": "SMAN 2 Gowa", "jarak_km": 1.7 },
+            { "nama": "SMKN 1 Gowa", "jarak_km": 2.1 }
+          ],
+          "kampus": [
+            { "nama": "UIN Alauddin Makassar (Kampus 2 Samata)", "jarak_km": 3.8 },
+            { "nama": "Universitas Muhammadiyah Makassar", "jarak_km": 3.5 },
+            { "nama": "IPDN Kampus Sulawesi Selatan", "jarak_km": 4.9 }
+          ],
+          "kesehatan": [
+            { "nama": "RSUD Syekh Yusuf Gowa", "jarak_km": 1.2 },
+            { "nama": "RSU Thalia Irham", "jarak_km": 2.3 },
+            { "nama": "Puskesmas Somba Opu", "jarak_km": 0.75 }
+          ],
+          "kebutuhan_pokok": [
+            { "nama": "Pasar Sentral Sungguminasa", "jarak_km": 1.1 },
+            { "nama": "Alfamidi Super Tun Abdul Razak", "jarak_km": 2.1 },
+            { "nama": "Mall Ratu Indah Makassar", "jarak_km": 6.8 }
+          ],
+          "jasa_harian": [
+            { "nama": "Kantor Pos Sungguminasa", "jarak_km": 1.0 },
+            { "nama": "JNE & J&T Express Gowa", "jarak_km": 0.65 },
+            { "nama": "Bank Sulselbar & BRI Cabang Gowa", "jarak_km": 0.9 }
+          ],
+          "kuliner": [
+            { "nama": "Sentra Kuliner Lapangan Syekh Yusuf", "jarak_km": 1.1 },
+            { "nama": "Coto Gagak & Pallubasa Sungguminasa", "jarak_km": 0.85 },
+            { "nama": "Koridor Kafe Tun Abdul Razak", "jarak_km": 2.2 }
+          ],
+          "rekreasi_olahraga": [
+            { "nama": "RTH Syekh Yusuf Discovery", "jarak_km": 1.1 },
+            { "nama": "Museum Balla Lompoa", "jarak_km": 1.3 },
+            { "nama": "Bendungan Bili-Bili (Wisata Alam)", "jarak_km": 18.0 }
+          ],
+          "keagamaan": [
+            { "nama": "Masjid Agung Syekh Yusuf Gowa", "jarak_km": 1.0 },
+            { "nama": "Masjid Tua Katangka", "jarak_km": 1.4 },
+            { "nama": "Gereja Katolik St. Simon Petrus Gowa", "jarak_km": 1.5 }
+          ]
+        }
+      },
+      "huniscope_fingerprint": {
+        "skor_livability_total": 8.5,
+        "risiko_banjir": { "skor": 8.4, "label": "Rendah" },
+        "risiko_banjir_bandang": { "skor": 9.1, "label": "Sangat Rendah" },
+        "risiko_gempa": { "skor": 8.4, "label": "Sangat Rendah" },
+        "risiko_tsunami_rob": { "skor": 9.8, "label": "Bebas Risiko Rob & Tsunami" },
+        "risiko_longsor": { "skor": 9.5, "label": "Sangat Rendah" },
+        "risiko_erupsi_gunung": { "skor": 9.6, "label": "Sangat Rendah" },
+        "risiko_angin_kencang": { "skor": 8.3, "label": "Rendah" },
+        "risiko_likuifaksi": { "skor": 8.8, "label": "Sangat Rendah" },
+        "keamanan_sosial": { "skor": 8.7, "label": "Aman (Dekat Pusat Pemerintahan Gowa)" },
+        "kenyamanan_lingkungan": { "skor": 8.6, "label": "Asri & Kekeluargaan" },
+        "kualitas_udara": { "skor": 8.5, "label": "Baik" },
+        "kualitas_air": { "skor": 8.7, "label": "Sangat Baik" },
+        "kondisi_cuaca": { "skor": 8.2, "label": "Nyaman (27.9°C)" },
+        "akses_pusat_transportasi": { "skor": 8.3, "label": "Dekat Poros Makassar-Gowa" },
+        "akses_layanan_dasar": { "skor": 8.8, "label": "Lengkap" },
+        "akses_pusat_ekonomi": { "skor": 8.4, "label": "Pusat Kota Sungguminasa" },
+        "proyeksi_2100": {
+          "skor_investasi": 8.8,
+          "harga_2030": "Rp 4,5 Jt / m²",
+          "harga_2050": "Rp 9,8 Jt / m²",
+          "harga_2100": "Rp 23,5 Jt / m²",
+          "cagr": "+8.0% / tahun",
+          "iklim_cmip6": "Ketahanan Iklim Baik"
+        }
+      },
+      "spesifikasi": {
+        "lebar_jalan_akses": "2 Jalur (Jalan Lingkungan Paving)",
+        "luas_tanah": 135,
+        "luas_bangunan": 110,
+        "kamar_tidur": 3,
+        "kamar_mandi": 2,
+        "jumlah_lantai": 1,
+        "hadap_rumah": "Selatan",
+        "sumber_air": "Sumur Bor",
+        "sertifikat": "SHM",
+        "daya_listrik": 2200,
+        "kondisi_properti": "Bekas (Sangat Terawat)",
+        "fasilitas_rumah": {
+          "taman": "Ada",
+          "carport": "Ada",
+          "kolam": "Tidak Ada"
+        },
+        "fasilitas_rumah_lainnya": "Halaman Samping Luas, Gudang Belakang",
+        "deskripsi": "Rumah tunggal non-kluster di pusat kota Sungguminasa Gowa dengan halaman luas dan lingkungan tenang. Hanya 9 menit menuju batas Kota Makassar dan Kampus UIN Alauddin.",
+        "developer_pemilik": "Bpk. H. Syamsuddin Dg. Naba",
+        "nomor_wa": "6281234567890"
+      }
+    },
+    {
+      "id": "HS-SLS-007",
+      "nama_properti": "Kost Mahasiswa Putra Teknik Unhas Gowa",
+      "tipe_properti": "Kosan",
+      "tipe_komersil": "Disewa",
+      "lokasi": {
+        "kecamatan": "Bontomarannu",
+        "kabupaten_kota": "Kabupaten Gowa",
+        "provinsi": "Sulawesi Selatan"
+      },
+      "waktu_upload": "2026-11-28",
+      "status": "Tersedia",
+      "harga": 850000,
+      "harga_label": "Rp 850 Rb / bulan",
+      "harga_per_m2": null,
+      "lat": -5.2312,
+      "lng": 119.5015,
+      "gambar": "../../shared/assets/images/sls-07.jpg",
+      "fallback_gambar": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=900&q=80",
+      "ai_market_price": {
+        "status_harga": "Di Bawah Harga Pasar",
+        "badge_type": "under",
+        "selisih_persen": -10.5,
+        "estimasi_nego_wajar": 800000,
+        "estimasi_nego_wajar_label": "Rp 800 Rb / bulan"
+      },
+      "huniscope_routing": {
+        "tujuan_utama": "Fakultas Teknik Universitas Hasanuddin (Gowa)",
+        "estimasi_rute": {
+          "mobil": { "jarak_km": 1.1, "waktu_menit": 3 },
+          "motor": { "jarak_km": 1.0, "waktu_menit": 2 },
+          "jalan_kaki": { "jarak_km": 0.85, "waktu_menit": 10 }
+        },
+        "titik_terdekat": {
+          "transportasi": [
+            { "nama": "Jalan Poros Malino Bontomarannu", "jarak_km": 0.3 },
+            { "nama": "Halte Bus Kampus Unhas Gowa", "jarak_km": 0.85 },
+            { "nama": "Terminal Sungguminasa", "jarak_km": 6.5 }
+          ],
+          "spbu": [
+            { "nama": "SPBU Pertamina Bontomarannu", "jarak_km": 0.7 },
+            { "nama": "SPBU Pertamina Pakatto", "jarak_km": 2.8 },
+            { "nama": "SPBU Pertamina Sungguminasa", "jarak_km": 6.2 }
+          ],
+          "sd": [
+            { "nama": "SDN Bontomarannu", "jarak_km": 0.9 },
+            { "nama": "SD Inpres Borongloe", "jarak_km": 1.2 },
+            { "nama": "SD Negeri Romanglompoa", "jarak_km": 1.5 }
+          ],
+          "smp": [
+            { "nama": "SMPN 1 Bontomarannu", "jarak_km": 1.1 },
+            { "nama": "SMPN 2 Bontomarannu", "jarak_km": 2.3 },
+            { "nama": "SMP Negeri 3 Sungguminasa", "jarak_km": 4.8 }
+          ],
+          "sma": [
+            { "nama": "SMAN 4 Gowa (Bontomarannu)", "jarak_km": 1.3 },
+            { "nama": "SMA Insan Cendekia Syekh Yusuf", "jarak_km": 2.6 },
+            { "nama": "SMKN 3 Gowa", "jarak_km": 3.4 }
+          ],
+          "kampus": [
+            { "nama": "Fakultas Teknik Unhas (Kampus Gowa)", "jarak_km": 0.85 },
+            { "nama": "STPP / Polbangtan Gowa", "jarak_km": 1.9 },
+            { "nama": "UIN Alauddin Samata", "jarak_km": 5.4 }
+          ],
+          "kesehatan": [
+            { "nama": "Puskesmas Bontomarannu", "jarak_km": 1.2 },
+            { "nama": "Klinik Pratama Teknik Unhas", "jarak_km": 0.9 },
+            { "nama": "RSUD Syekh Yusuf Gowa", "jarak_km": 6.8 }
+          ],
+          "kebutuhan_pokok": [
+            { "nama": "Indomaret & Alfamart Poros Malino", "jarak_km": 0.3 },
+            { "nama": "Pasar Rakyat Bontomarannu", "jarak_km": 1.4 },
+            { "nama": "Minimarket Koperasi Teknik", "jarak_km": 0.85 }
+          ],
+          "jasa_harian": [
+            { "nama": "J&T & JNE Agen Kampus Teknik", "jarak_km": 0.25 },
+            { "nama": "Laundry & Percetakan Gambar Teknik", "jarak_km": 0.15 },
+            { "nama": "ATM Center BNI/BRI Unhas Gowa", "jarak_km": 0.85 }
+          ],
+          "kuliner": [
+            { "nama": "Warung Makan & Warkop Mahasiswa Teknik", "jarak_km": 0.1 },
+            { "nama": "Kantin CSA Fakultas Teknik Unhas", "jarak_km": 0.85 },
+            { "nama": "Kuliner Poros Malino", "jarak_km": 0.35 }
+          ],
+          "rekreasi_olahraga": [
+            { "nama": "Lapangan Sepak Bola & Basket Teknik Unhas", "jarak_km": 0.95 },
+            { "nama": "Kawasan Hijau Kampus Gowa", "jarak_km": 0.85 },
+            { "nama": "Wisata Hutan Pinus Malino", "jarak_km": 42.0 }
+          ],
+          "keagamaan": [
+            { "nama": "Masjid Al-Muhandis Teknik Unhas", "jarak_km": 0.9 },
+            { "nama": "Masjid Nurul Yaqin Bontomarannu", "jarak_km": 0.4 },
+            { "nama": "Gereja Toraja Jemaat Bontomarannu", "jarak_km": 1.6 }
+          ]
+        }
+      },
+      "huniscope_fingerprint": {
+        "skor_livability_total": 8.4,
+        "risiko_banjir": { "skor": 9.2, "label": "Sangat Rendah (Perbukitan Landai)" },
+        "risiko_banjir_bandang": { "skor": 9.3, "label": "Sangat Rendah" },
+        "risiko_gempa": { "skor": 8.4, "label": "Sangat Rendah" },
+        "risiko_tsunami_rob": { "skor": 9.9, "label": "Bebas Risiko Rob & Tsunami" },
+        "risiko_longsor": { "skor": 9.0, "label": "Rendah" },
+        "risiko_erupsi_gunung": { "skor": 9.6, "label": "Sangat Rendah" },
+        "risiko_angin_kencang": { "skor": 8.3, "label": "Rendah" },
+        "risiko_likuifaksi": { "skor": 9.1, "label": "Sangat Rendah" },
+        "keamanan_sosial": { "skor": 8.3, "label": "Aman (Lingkungan Mahasiswa)" },
+        "kenyamanan_lingkungan": { "skor": 9.0, "label": "Sejuk & Banyak Pepohonan" },
+        "kualitas_udara": { "skor": 9.5, "label": "Sangat Bersih & Segar" },
+        "kualitas_air": { "skor": 9.0, "label": "Sangat Baik (Air Tanah Pegunungan)" },
+        "kondisi_cuaca": { "skor": 8.9, "label": "Sejuk (26.8°C)" },
+        "akses_pusat_transportasi": { "skor": 7.5, "label": "Akses Poros Malino" },
+        "akses_layanan_dasar": { "skor": 7.8, "label": "Cukup Lengkap" },
+        "akses_pusat_ekonomi": { "skor": 7.9, "label": "Ekonomi Kampus Berkembang" },
+        "proyeksi_2100": {
+          "skor_investasi": 8.9,
+          "harga_2030": "Rp 2,1 Jt / m²",
+          "harga_2050": "Rp 5,2 Jt / m²",
+          "harga_2100": "Rp 14,5 Jt / m²",
+          "cagr": "+9.5% / tahun",
+          "iklim_cmip6": "Sangat Tahan Iklim & Sejuk"
+        }
+      },
+      "spesifikasi": {
+        "tipe_kos": "Cowo",
+        "fasilitas_kosan_bersama": {
+          "taman": "Ada",
+          "wifi": "Ada",
+          "penjaga_kos": "Ada",
+          "cctv": "Ada",
+          "dapur_umum": "Ada",
+          "kompor": "Ada",
+          "kulkas": "Tidak Ada",
+          "dispenser": "Ada",
+          "ruang_tamu": "Ada",
+          "ruang_jemur": "Ada",
+          "parkir_mobil": "Tidak Ada",
+          "parkir_motor": "Ada",
+          "pagar_gerbang": "Ada"
+        },
+        "jumlah_kamar_mandi_umum": 2,
+        "fasilitas_kamar_mandi_umum": {
+          "wc_jongkok": "Ada",
+          "wc_duduk": "Tidak Ada",
+          "shower": "Ada",
+          "water_heater": "Tidak Ada",
+          "bak_mandi": "Tidak Ada"
+        },
+        "ukuran_kamar": "3 x 3.5 Meter",
+        "fasilitas_kamar": {
+          "token_sendiri": "Ada",
+          "ac": "Tidak Ada",
+          "kipas_angin": "Ada",
+          "meja": "Ada",
+          "jendela": "Ada",
+          "bantal": "Ada",
+          "kasur": "Ada",
+          "lemari": "Ada",
+          "selimut": "Tidak Ada",
+          "cermin": "Ada",
+          "kursi": "Ada",
+          "kulkas": "Tidak Ada",
+          "tv": "Tidak Ada",
+          "rak_sepatu": "Ada",
+          "mini_pantry": "Tidak Ada",
+          "kamar_mandi_dalam": "Ada"
+        },
+        "fasilitas_kamar_mandi_pribadi": {
+          "wc_jongkok": "Ada",
+          "wc_duduk": "Tidak Ada",
+          "shower": "Ada",
+          "water_heater": "Tidak Ada",
+          "bak_mandi": "Tidak Ada"
+        },
+        "peraturan_kosan": {
+          "tamu_menginap": "Boleh (Khusus Teman Kuliah Laki-laki)",
+          "tamu_menginap_biaya": "Tidak",
+          "jam_malam": "Tidak",
+          "maks_perkamar": 2,
+          "pasutri_buku_nikah": "Tidak",
+          "bawa_anak_kk": "Tidak",
+          "bawa_hewan_surat_sehat": "Tidak",
+          "pakai_deposit": "Tidak",
+          "biaya_parkir_mobil": "Tidak Tersedia",
+          "merokok_di_kamar": "Tidak Boleh",
+          "merokok_di_lingkungan": "Boleh (Area Teras)",
+          "membawa_lawan_jenis": "Tidak Boleh"
+        },
+        "deskripsi": "Kost mahasiswa putra hanya 10 menit jalan kaki ke Fakultas Teknik Unhas Gowa. Udara sejuk alami, kualitas udara terbaik, dan Wi-Fi kencang untuk tugas kuliah.",
+        "developer_pemilik": "Bpk. Daeng Tutu (Pemilik Kost)",
+        "nomor_wa": "6281234567890"
+      }
+    },
+    {
+      "id": "HS-SLS-008",
+      "nama_properti": "Lahan Strategis Koridor Bandara Sultan Hasanuddin",
+      "tipe_properti": "Lahan",
+      "tipe_komersil": "Dijual",
+      "lokasi": {
+        "kecamatan": "Mandai",
+        "kabupaten_kota": "Kabupaten Maros",
+        "provinsi": "Sulawesi Selatan"
+      },
+      "waktu_upload": "2026-11-27",
+      "status": "Tersedia",
+      "harga": 950000000,
+      "harga_label": "Rp 950 Juta (Rp 1,9 Jt/m²)",
+      "harga_per_m2": 1900000,
+      "lat": -5.0765,
+      "lng": 119.5482,
+      "gambar": "../../shared/assets/images/sls-08.jpg",
+      "fallback_gambar": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80",
+      "ai_market_price": {
+        "status_harga": "Di Bawah Harga Pasar",
+        "badge_type": "under",
+        "selisih_persen": -13.5,
+        "estimasi_nego_wajar": 900000000,
+        "estimasi_nego_wajar_label": "Rp 900 Juta"
+      },
+      "huniscope_routing": {
+        "tujuan_utama": "Bandara Internasional Sultan Hasanuddin",
+        "estimasi_rute": {
+          "mobil": { "jarak_km": 2.9, "waktu_menit": 6 },
+          "motor": { "jarak_km": 2.8, "waktu_menit": 5 },
+          "jalan_kaki": { "jarak_km": 2.6, "waktu_menit": 32 }
+        },
+        "titik_terdekat": {
+          "transportasi": [
+            { "nama": "Bandara Internasional Sultan Hasanuddin", "jarak_km": 2.9 },
+            { "nama": "Stasiun Kereta Api Mandai (Trans Sulawesi)", "jarak_km": 2.2 },
+            { "nama": "Gerbang Tol Sutami Bandara", "jarak_km": 2.6 }
+          ],
+          "spbu": [
+            { "nama": "SPBU Pertamina Bandara Mandai", "jarak_km": 1.1 },
+            { "nama": "SPBU Pertamina Batangase", "jarak_km": 1.8 },
+            { "nama": "SPBU Pertamina Sudiang", "jarak_km": 3.4 }
+          ],
+          "sd": [
+            { "nama": "SDN 103 Inpres Hasanuddin", "jarak_km": 0.9 },
+            { "nama": "SD Angkasa 1 Lanud Hasanuddin", "jarak_km": 1.5 },
+            { "nama": "SDN Mandai", "jarak_km": 1.3 }
+          ],
+          "smp": [
+            { "nama": "SMP Angkasa Lanud Hasanuddin", "jarak_km": 1.6 },
+            { "nama": "SMPN 5 Mandai", "jarak_km": 1.4 },
+            { "nama": "SMPN 1 Maros", "jarak_km": 6.8 }
+          ],
+          "sma": [
+            { "nama": "SMA Angkasa Lanud Hasanuddin", "jarak_km": 1.6 },
+            { "nama": "SMAN 8 Maros", "jarak_km": 2.1 },
+            { "nama": "SMKN 1 Maros", "jarak_km": 6.5 }
+          ],
+          "kampus": [
+            { "nama": "Politeknik Penerbangan Makassar (Poltekbang)", "jarak_km": 1.4 },
+            { "nama": "Universitas Muslim Maros (UMMA)", "jarak_km": 7.2 },
+            { "nama": "Universitas Hasanuddin (Unhas)", "jarak_km": 9.8 }
+          ],
+          "kesehatan": [
+            { "nama": "RSAU dr. Dody Sardjoto Lanud Hasanuddin", "jarak_km": 1.7 },
+            { "nama": "RSUD dr. La Palaloi Maros", "jarak_km": 6.4 },
+            { "nama": "Puskesmas Mandai", "jarak_km": 1.2 }
+          ],
+          "kebutuhan_pokok": [
+            { "nama": "Grand Mall Maros (Batangase)", "jarak_km": 2.1 },
+            { "nama": "Pasar Tradisional Batangase", "jarak_km": 1.9 },
+            { "nama": "Alfamidi Super Poros Maros", "jarak_km": 0.8 }
+          ],
+          "jasa_harian": [
+            { "nama": "Kargo Bandara & Logistik Udara", "jarak_km": 2.5 },
+            { "nama": "JNE & J&T Hub Mandai", "jarak_km": 0.9 },
+            { "nama": "Kantor Pos Mandai", "jarak_km": 1.3 }
+          ],
+          "kuliner": [
+            { "nama": "Sentra Kuliner Batangase & Grand Mall", "jarak_km": 2.0 },
+            { "nama": "Coto Maros & Sop Konro Mandai", "jarak_km": 1.1 },
+            { "nama": "Kafe Transit Bandara", "jarak_km": 1.5 }
+          ],
+          "rekreasi_olahraga": [
+            { "nama": "Lapangan Golf & Sport Center Lanud", "jarak_km": 2.1 },
+            { "nama": "Taman Wisata Alam Bantimurung", "jarak_km": 18.5 },
+            { "nama": "Pantai Tak Berombak Maros", "jarak_km": 7.5 }
+          ],
+          "keagamaan": [
+            { "nama": "Masjid Raya Darussalam Mandai", "jarak_km": 0.8 },
+            { "nama": "Masjid Al-Markaz Al-Islami Maros", "jarak_km": 7.4 },
+            { "nama": "Gereja Oikumene Lanud Hasanuddin", "jarak_km": 1.8 }
+          ]
+        }
+      },
+      "huniscope_fingerprint": {
+        "skor_livability_total": 8.3,
+        "risiko_banjir": { "skor": 8.6, "label": "Sangat Rendah" },
+        "risiko_banjir_bandang": { "skor": 9.3, "label": "Sangat Rendah" },
+        "risiko_gempa": { "skor": 8.4, "label": "Sangat Rendah" },
+        "risiko_tsunami_rob": { "skor": 9.8, "label": "Bebas Risiko Rob & Tsunami" },
+        "risiko_longsor": { "skor": 9.8, "label": "Bebas Risiko Longsor" },
+        "risiko_erupsi_gunung": { "skor": 9.7, "label": "Sangat Rendah" },
+        "risiko_angin_kencang": { "skor": 8.1, "label": "Rendah" },
+        "risiko_likuifaksi": { "skor": 8.9, "label": "Sangat Rendah" },
+        "keamanan_sosial": { "skor": 8.9, "label": "Sangat Aman (Zona Obvitnas Bandara)" },
+        "kenyamanan_lingkungan": { "skor": 8.1, "label": "Kawasan Transit & Logistik" },
+        "kualitas_udara": { "skor": 8.5, "label": "Baik" },
+        "kualitas_air": { "skor": 8.6, "label": "Baik" },
+        "kondisi_cuaca": { "skor": 8.1, "label": "Cukup Nyaman (28.2°C)" },
+        "akses_pusat_transportasi": { "skor": 9.6, "label": "Sangat Dekat Bandara, Kereta & Tol" },
+        "akses_layanan_dasar": { "skor": 8.4, "label": "Lengkap" },
+        "akses_pusat_ekonomi": { "skor": 8.9, "label": "Hub Logistik & Aerotropolis" },
+        "proyeksi_2100": {
+          "skor_investasi": 9.6,
+          "harga_2030": "Rp 3,4 Jt / m²",
+          "harga_2050": "Rp 8,5 Jt / m²",
+          "harga_2100": "Rp 22,5 Jt / m²",
+          "cagr": "+10.8% / tahun",
+          "iklim_cmip6": "Kawasan Pertumbuhan Aerotropolis Makassar-Maros"
+        }
+      },
+      "spesifikasi": {
+        "luas_tanah": 500,
+        "sertifikat": "SHM",
+        "kondisi_lahan": "Kosong (Datar Siap Bangun)",
+        "hadap_gigit_jalan": "Timur (Menempel Jalan Akses 2 Jalur)",
+        "deskripsi": "Lahan strategis 500 m² di koridor Aerotropolis Bandara Sultan Hasanuddin dan Stasiun Kereta Api Mandai. Sangat cocok untuk pergudangan ringan, hotel transit, atau kos taruna penerbangan.",
+        "developer_pemilik": "PT Maros Aerotropolis Land",
+        "nomor_wa": "6281234567890"
+      }
+    },
+    {
+      "id": "HS-SLS-009",
+      "nama_properti": "Sudiang Green Park Kluster Tipe 65",
+      "tipe_properti": "Rumah Kluster",
+      "tipe_komersil": "Dijual",
+      "lokasi": {
+        "kecamatan": "Biringkanaya",
+        "kabupaten_kota": "Kota Makassar",
+        "provinsi": "Sulawesi Selatan"
+      },
+      "waktu_upload": "2026-11-29",
+      "status": "Tersedia",
+      "harga": 545000000,
+      "harga_label": "Rp 545 Juta",
+      "harga_per_m2": null,
+      "lat": -5.0985,
+      "lng": 119.5142,
+      "gambar": "../../shared/assets/images/sls-09.jpg",
+      "fallback_gambar": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+      "ai_market_price": {
+        "status_harga": "Normal / Harga Wajar",
+        "badge_type": "fair",
+        "selisih_persen": -1.8,
+        "estimasi_nego_wajar": 530000000,
+        "estimasi_nego_wajar_label": "Rp 530 Juta"
+      },
+      "huniscope_routing": {
+        "tujuan_utama": "Kawasan Industri Makassar (KIMA) & Tol Sutami",
+        "estimasi_rute": {
+          "mobil": { "jarak_km": 3.8, "waktu_menit": 9 },
+          "motor": { "jarak_km": 3.6, "waktu_menit": 7 },
+          "jalan_kaki": { "jarak_km": 3.4, "waktu_menit": 42 }
+        },
+        "titik_terdekat": {
+          "transportasi": [
+            { "nama": "Gerbang Tol Sudiang / Bandara", "jarak_km": 2.4 },
+            { "nama": "Terminal Regional Daya", "jarak_km": 3.1 },
+            { "nama": "Bandara Internasional Sultan Hasanuddin", "jarak_km": 4.8 }
+          ],
+          "spbu": [
+            { "nama": "SPBU Pertamina Sudiang Raya", "jarak_km": 0.9 },
+            { "nama": "SPBU Pertamina Daya", "jarak_km": 2.7 },
+            { "nama": "SPBU Pertamina Pai", "jarak_km": 1.6 }
+          ],
+          "sd": [
+            { "nama": "SDN Sudiang", "jarak_km": 0.7 },
+            { "nama": "SD Inpres Pai 1", "jarak_km": 1.2 },
+            { "nama": "SD Telkom / Athirah Daya", "jarak_km": 3.4 }
+          ],
+          "smp": [
+            { "nama": "SMPN 14 Makassar", "jarak_km": 1.1 },
+            { "nama": "SMPN 9 Makassar", "jarak_km": 2.3 },
+            { "nama": "SMP Muhammadiyah 12", "jarak_km": 1.8 }
+          ],
+          "sma": [
+            { "nama": "SMAN 15 Makassar", "jarak_km": 1.2 },
+            { "nama": "SMAN 18 Makassar", "jarak_km": 2.4 },
+            { "nama": "SMKN 7 Makassar", "jarak_km": 2.8 }
+          ],
+          "kampus": [
+            { "nama": "Politeknik Ilmu Pelayaran (PIP) Sudiang", "jarak_km": 1.9 },
+            { "nama": "Universitas Dipa Makassar", "jarak_km": 4.9 },
+            { "nama": "Universitas Hasanuddin (Unhas)", "jarak_km": 5.6 }
+          ],
+          "kesehatan": [
+            { "nama": "RSUD Daya Kota Makassar", "jarak_km": 2.6 },
+            { "nama": "RS Tadjuddin Chalid", "jarak_km": 3.1 },
+            { "nama": "Puskesmas Sudiang Raya", "jarak_km": 0.95 }
+          ],
+          "kebutuhan_pokok": [
+            { "nama": "Pasar Niaga Daya", "jarak_km": 2.9 },
+            { "nama": "Alfamidi Super Sudiang Raya", "jarak_km": 0.8 },
+            { "nama": "Grand Mall Maros", "jarak_km": 4.5 }
+          ],
+          "jasa_harian": [
+            { "nama": "JNE & J&T Express Sudiang", "jarak_km": 0.7 },
+            { "nama": "Kantor Pos Daya", "jarak_km": 2.8 },
+            { "nama": "Bank BTN & BRI Cabang Daya", "jarak_km": 2.9 }
+          ],
+          "kuliner": [
+            { "nama": "Sentra Kuliner Sudiang Raya", "jarak_km": 0.7 },
+            { "nama": "Kuliner Asrama Haji Sudiang", "jarak_km": 1.4 },
+            { "nama": "Kuliner Poros Daya", "jarak_km": 2.8 }
+          ],
+          "rekreasi_olahraga": [
+            { "nama": "GOR Sudiang Makassar", "jarak_km": 1.6 },
+            { "nama": "Stadion Barombong / Lapangan Sudiang", "jarak_km": 1.5 },
+            { "nama": "Taman Wisata Bantimurung", "jarak_km": 21.0 }
+          ],
+          "keagamaan": [
+            { "nama": "Masjid Jami Babussalam Sudiang", "jarak_km": 0.5 },
+            { "nama": "Masjid Asrama Haji Sudiang", "jarak_km": 1.4 },
+            { "nama": "Gereja Toraja Jemaat Sudiang", "jarak_km": 1.1 }
+          ]
+        }
+      },
+      "huniscope_fingerprint": {
+        "skor_livability_total": 8.4,
+        "risiko_banjir": { "skor": 8.7, "label": "Sangat Rendah" },
+        "risiko_banjir_bandang": { "skor": 9.4, "label": "Sangat Rendah" },
+        "risiko_gempa": { "skor": 8.4, "label": "Sangat Rendah" },
+        "risiko_tsunami_rob": { "skor": 9.8, "label": "Bebas Risiko Rob & Tsunami" },
+        "risiko_longsor": { "skor": 9.8, "label": "Bebas Risiko Longsor" },
+        "risiko_erupsi_gunung": { "skor": 9.7, "label": "Sangat Rendah" },
+        "risiko_angin_kencang": { "skor": 8.2, "label": "Rendah" },
+        "risiko_likuifaksi": { "skor": 8.9, "label": "Sangat Rendah" },
+        "keamanan_sosial": { "skor": 8.5, "label": "Aman" },
+        "kenyamanan_lingkungan": { "skor": 8.6, "label": "Tenang & Hijau" },
+        "kualitas_udara": { "skor": 8.7, "label": "Baik" },
+        "kualitas_air": { "skor": 8.8, "label": "Sangat Baik" },
+        "kondisi_cuaca": { "skor": 8.2, "label": "Nyaman (28.0°C)" },
+        "akses_pusat_transportasi": { "skor": 8.9, "label": "Dekat Bandara & Tol Sutami" },
+        "akses_layanan_dasar": { "skor": 8.6, "label": "Lengkap" },
+        "akses_pusat_ekonomi": { "skor": 8.5, "label": "Dekat KIMA & Daya" },
+        "proyeksi_2100": {
+          "skor_investasi": 8.9,
+          "harga_2030": "Rp 4,2 Jt / m²",
+          "harga_2050": "Rp 9,4 Jt / m²",
+          "harga_2100": "Rp 22,8 Jt / m²",
+          "cagr": "+8.5% / tahun",
+          "iklim_cmip6": "Tahan Iklim & Minim Genangan"
+        }
+      },
+      "spesifikasi": {
+        "lebar_jalan_akses": "2 Jalur (Row 7 Meter)",
+        "luas_tanah": 90,
+        "luas_bangunan": 65,
+        "kamar_tidur": 2,
+        "kamar_mandi": 1,
+        "jumlah_lantai": 1,
+        "hadap_rumah": "Utara",
+        "sumber_air": "Sumur Bor",
+        "sertifikat": "SHM",
+        "daya_listrik": 1300,
+        "kondisi_properti": "Baru",
+        "fasilitas_rumah": {
+          "taman": "Ada",
+          "carport": "Ada",
+          "kolam": "Tidak Ada"
+        },
+        "fasilitas_rumah_lainnya": "Dapur Belakang Tertutup, Canopy",
+        "fasilitas_kluster": {
+          "kolam_renang": "Tidak Ada",
+          "security": "Ada",
+          "club_house": "Tidak Ada",
+          "masjid": "Ada",
+          "taman_hijau": "Ada",
+          "aula_musyawarah": "Tidak Ada",
+          "lapangan_olahraga": "Ada",
+          "minimarket": "Tidak Ada"
+        },
+        "fasilitas_kluster_lainnya": "Lapangan Bulu Tangkis & Jogging Track",
+        "deskripsi": "Rumah kluster terjangkau cocok untuk KPR pertama keluarga muda di Sudiang. Dekat Bandara Sultan Hasanuddin, GOR Sudiang, dan RSUD Daya.",
+        "developer_pemilik": "PT Biringkanaya Sejahtera Property",
+        "nomor_wa": "6281234567890"
+      }
+    },
+    {
+      "id": "HS-SLS-010",
+      "nama_properti": "Losari Waterfront Studio Suites",
+      "tipe_properti": "Apartemen",
+      "tipe_komersil": "Disewa",
+      "lokasi": {
+        "kecamatan": "Ujung Pandang",
+        "kabupaten_kota": "Kota Makassar",
+        "provinsi": "Sulawesi Selatan"
+      },
+      "waktu_upload": "2026-11-21",
+      "status": "Closed",
+      "harga": 4800000,
+      "harga_label": "Rp 4,80 Jt / bulan",
+      "harga_per_m2": null,
+      "lat": -5.1415,
+      "lng": 119.4095,
+      "gambar": "../../shared/assets/images/sls-10.jpg",
+      "fallback_gambar": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80",
+      "ai_market_price": {
+        "status_harga": "Normal / Harga Wajar",
+        "badge_type": "fair",
+        "selisih_persen": 0.4,
+        "estimasi_nego_wajar": 4600000,
+        "estimasi_nego_wajar_label": "Rp 4,60 Jt / bulan"
+      },
+      "huniscope_routing": {
+        "tujuan_utama": "Pelabuhan Soekarno-Hatta & Balai Kota Makassar",
+        "estimasi_rute": {
+          "mobil": { "jarak_km": 2.1, "waktu_menit": 6 },
+          "motor": { "jarak_km": 2.0, "waktu_menit": 5 },
+          "jalan_kaki": { "jarak_km": 1.8, "waktu_menit": 22 }
+        },
+        "titik_terdekat": {
+          "transportasi": [
+            { "nama": "Pelabuhan Soekarno-Hatta Makassar", "jarak_km": 2.3 },
+            { "nama": "Halte Trans Mamminasata Losari", "jarak_km": 0.3 },
+            { "nama": "Akses Tol Reformasi", "jarak_km": 3.4 }
+          ],
+          "spbu": [
+            { "nama": "SPBU Pertamina Penghibur / Haji Bau", "jarak_km": 0.9 },
+            { "nama": "SPBU Pertamina Sudirman", "jarak_km": 1.4 },
+            { "nama": "SPBU Pertamina Gunung Bawakaraeng", "jarak_km": 2.1 }
+          ],
+          "sd": [
+            { "nama": "SDN Sudirman 1 Makassar", "jarak_km": 1.2 },
+            { "nama": "SD Katolik Rajawali", "jarak_km": 0.8 },
+            { "nama": "SD Muhammadiyah 1", "jarak_km": 1.5 }
+          ],
+          "smp": [
+            { "nama": "SMPN 6 Makassar", "jarak_km": 1.1 },
+            { "nama": "SMP Katolik Rajawali", "jarak_km": 0.8 },
+            { "nama": "SMPN 1 Makassar", "jarak_km": 1.6 }
+          ],
+          "sma": [
+            { "nama": "SMAN 1 Makassar", "jarak_km": 1.7 },
+            { "nama": "SMA Katolik Rajawali", "jarak_km": 0.8 },
+            { "nama": "SMAN 16 Makassar", "jarak_km": 1.4 }
+          ],
+          "kampus": [
+            { "nama": "Universitas Atma Jaya Makassar", "jarak_km": 1.9 },
+            { "nama": "Politeknik Negeri Media Kreatif Makassar", "jarak_km": 2.8 },
+            { "nama": "Universitas Bosowa", "jarak_km": 4.2 }
+          ],
+          "kesehatan": [
+            { "nama": "RS Stella Maris Makassar", "jarak_km": 0.6 },
+            { "nama": "RS Pelamonia", "jarak_km": 1.1 },
+            { "nama": "RS Akademis Jaury", "jarak_km": 1.8 }
+          ],
+          "kebutuhan_pokok": [
+            { "nama": "Mall Ratu Indah (MaRI)", "jarak_km": 1.7 },
+            { "nama": "Trans Studio Mall Makassar", "jarak_km": 2.9 },
+            { "nama": "Pasar Sentral Makassar", "jarak_km": 2.2 }
+          ],
+          "jasa_harian": [
+            { "nama": "Kantor Pos Pusat Makassar (Slamet Riyadi)", "jarak_km": 0.9 },
+            { "nama": "Sentra Bank Utama Sudirman & Ahmad Yani", "jarak_km": 0.8 },
+            { "nama": "JNE Losari", "jarak_km": 0.4 }
+          ],
+          "kuliner": [
+            { "nama": "Anjungan Pantai Losari Culinary", "jarak_km": 0.25 },
+            { "nama": "Kawasan Kuliner Jalan Somba Opu & Haji Bau", "jarak_km": 0.4 },
+            { "nama": "Seafood Losari", "jarak_km": 0.3 }
+          ],
+          "rekreasi_olahraga": [
+            { "nama": "Anjungan Pantai Losari", "jarak_km": 0.25 },
+            { "nama": "Benteng Fort Rotterdam", "jarak_km": 0.95 },
+            { "nama": "Lapangan Karebosi", "jarak_km": 1.4 }
+          ],
+          "keagamaan": [
+            { "nama": "Masjid Amirul Mukminin Losari", "jarak_km": 0.3 },
+            { "nama": "Gereja Katedral Hati Kudus Yesus", "jarak_km": 0.7 },
+            { "nama": "Klenteng Xiang Ma", "jarak_km": 1.6 }
+          ]
+        }
+      },
+      "huniscope_fingerprint": {
+        "skor_livability_total": 8.4,
+        "risiko_banjir": { "skor": 8.2, "label": "Rendah" },
+        "risiko_banjir_bandang": { "skor": 9.5, "label": "Sangat Rendah" },
+        "risiko_gempa": { "skor": 8.2, "label": "Rendah" },
+        "risiko_tsunami_rob": { "skor": 7.0, "label": "Moderat (Kawasan Pesisir)" },
+        "risiko_longsor": { "skor": 9.9, "label": "Bebas Risiko Longsor" },
+        "risiko_erupsi_gunung": { "skor": 9.7, "label": "Sangat Rendah" },
+        "risiko_angin_kencang": { "skor": 7.6, "label": "Rendah - Moderat" },
+        "risiko_likuifaksi": { "skor": 7.9, "label": "Rendah" },
+        "keamanan_sosial": { "skor": 9.1, "label": "Sangat Aman (Pusat Kota & Pemerintahan)" },
+        "kenyamanan_lingkungan": { "skor": 8.4, "label": "Pusat Heritage & Wisata" },
+        "kualitas_udara": { "skor": 8.2, "label": "Baik" },
+        "kualitas_air": { "skor": 8.0, "label": "Baik (PDAM)" },
+        "kondisi_cuaca": { "skor": 8.0, "label": "Cukup Nyaman (28.6°C)" },
+        "akses_pusat_transportasi": { "skor": 9.0, "label": "Pusat Kota & Pelabuhan" },
+        "akses_layanan_dasar": { "skor": 9.3, "label": "Sangat Lengkap" },
+        "akses_pusat_ekonomi": { "skor": 9.4, "label": "Pusat Bisnis & Pariwisata Utama" },
+        "proyeksi_2100": {
+          "skor_investasi": 8.6,
+          "harga_2030": "Rp 21,0 Jt / m²",
+          "harga_2050": "Rp 39,5 Jt / m²",
+          "harga_2100": "Rp 82,0 Jt / m²",
+          "cagr": "+7.7% / tahun",
+          "iklim_cmip6": "Perlu Mitigasi Kenaikan Muka Air Laut Jangka Panjang"
+        }
+      },
+      "spesifikasi": {
+        "lebar_jalan_akses": "2 Jalur (Jalan Penghibur Losari)",
+        "luas_unit": 34,
+        "kamar_tidur": 1,
+        "kamar_mandi": 1,
+        "kondisi_perabotan": "Furnished",
+        "nomor_lantai": 11,
+        "sertifikat": "Lengkap (Strata Title)",
+        "daya_listrik": 2200,
+        "kondisi_properti": "Baru",
+        "pemandangan": "Anjungan Pantai Losari",
+        "fasilitas": {
+          "tempat_jemur": "Ada",
+          "security_24_jam": "Ada",
+          "mini_market": "Ada"
+        },
+        "deskripsi": "Unit studio menghadap Anjungan Pantai Losari dan Fort Rotterdam (Status: Sudah Tersewa / Closed).",
+        "developer_pemilik": "Ibu dr. Mariana Limoa",
+        "nomor_wa": "6281234567890"
+      }
+    }
+  ]
+}
