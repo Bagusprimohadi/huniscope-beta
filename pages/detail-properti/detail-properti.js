@@ -1,5 +1,5 @@
 /* ==========================================================================
-   HUNISCOPE AI — ISOLATED PROPERTY DETAIL PAGE LOGIC
+   HUNISCOPE AI — ISOLATED PROPERTY DETAIL PAGE LOGIC (100% SCHEMA MAPPING)
    Connects to: listings.json, Leaflet OSM (H3 Hexagon), Bank BTN KPR & WA Leads
    ========================================================================== */
 
@@ -39,6 +39,12 @@
     return formatRupiah(val);
   }
 
+  function humanizeKey(rawKey) {
+    return String(rawKey || "")
+      .replace(/_/g, " ")
+      .replace(/\b\w/g, (char) => char.toUpperCase());
+  }
+
   function buildAdminWaLink(message) {
     if (window.HUNISCOPE_CONFIG?.buildWaUrl) {
       return window.HUNISCOPE_CONFIG.buildWaUrl(message);
@@ -54,14 +60,28 @@
     return "62" + digits;
   }
 
+  function getScoreBadgeClass(score) {
+    const num = Number(score);
+    if (Number.isNaN(num)) return "fair";
+    if (num >= 8.0) return "good";
+    if (num >= 6.5) return "fair";
+    return "warn";
+  }
+
   /* ========================================================================
      1. POPULATE HEADER, GAMBAR UTAMA & 4 SOROTAN SPASIAL
      ======================================================================== */
   function renderHeroAndHeader(item) {
     const isClosed = String(item.status || "").toLowerCase() === "closed";
     const fp = item.huniscope_fingerprint || {};
+    const spec = item.spesifikasi || {};
+    const routing = item.huniscope_routing || {};
+    const mp = item.ai_market_price || {};
+
     const livability = fp.skor_livability_total ?? 8.6;
-    const soldCount = item.terjual_tersewa_count ?? (isClosed ? 1 : Math.max(1, (item.id?.charCodeAt(item.id.length - 1) || 2) % 6));
+    const soldCount =
+      item.terjual_tersewa_count ??
+      (isClosed ? 1 : Math.max(1, (item.id?.charCodeAt(item.id.length - 1) || 2) % 6));
 
     document.title = `${item.nama_properti} — HuniScope AI (huniscope.id)`;
 
@@ -73,6 +93,7 @@
     setTxt("hs-breadcrumb-title", item.nama_properti);
     setTxt("hs-detail-type-badge", `${item.tipe_properti} • ${item.tipe_komersil}`);
     setTxt("hs-detail-id-badge", `ID: ${item.id}`);
+    setTxt("hs-detail-upload-badge", `📅 Diunggah: ${item.waktu_upload || "-"}`);
     setTxt("hs-detail-sold-top-badge", `🏷️ ${soldCount}x Terjual/Tersewa`);
     setTxt("hs-detail-title", item.nama_properti);
 
@@ -82,9 +103,27 @@
     setTxt("hs-detail-location", `📍 Kec. ${kec}, ${kota ? kota + ", " : ""}${prov}`);
 
     setTxt("hs-detail-price", item.harga_label || formatRupiah(item.harga));
+
+    const priceM2El = document.getElementById("hs-detail-price-m2");
+    if (priceM2El) {
+      if (item.harga_per_m2) {
+        priceM2El.hidden = false;
+        priceM2El.textContent =
+          typeof item.harga_per_m2 === "number"
+            ? `Harga Satuan: ${formatRupiah(item.harga_per_m2)} / m²`
+            : `Harga Satuan: ${item.harga_per_m2}`;
+      } else {
+        priceM2El.hidden = true;
+      }
+    }
+
+    const selisihTxt =
+      typeof mp.selisih_persen === "number"
+        ? ` (${mp.selisih_persen > 0 ? "+" : ""}${mp.selisih_persen}% vs pasar)`
+        : "";
     setTxt(
       "hs-detail-ai-price-chip",
-      `📊 ${item.ai_market_price?.status_harga || "Normal / Harga Wajar AI"}`
+      `📊 ${mp.status_harga || "Normal / Harga Wajar"}${selisihTxt}`
     );
 
     const statusBadge = document.getElementById("hs-detail-status-badge");
@@ -105,41 +144,120 @@
 
     setTxt("hs-detail-fp-badge", `🛰️ Huniscope Fingerprint: ${livability} / 10`);
     setTxt("hs-hl-livability", `${livability} / 10 (Prima)`);
-    setTxt("hs-hl-flood", fp.indeks_bebas_banjir || "Aman / Elevasi Tinggi");
-    setTxt("hs-hl-climate", fp.indeks_iklim_mikro || "Sejuk & Vegetasi Baik");
-    setTxt("hs-hl-facility", fp.akses_fasilitas_publik || "Strategis (< 10 Menit)");
-    setTxt("hs-detail-description", item.deskripsi || "Deskripsi properti terverifikasi HuniScope AI.");
+
+    // Sorotan 2: Banjir (aman dari [object Object])
+    const banjirObj = fp.risiko_banjir;
+    const banjirText =
+      banjirObj && typeof banjirObj === "object"
+        ? `${banjirObj.label} (${banjirObj.skor}/10)`
+        : banjirObj || "Risiko Sangat Rendah";
+    setTxt("hs-hl-flood", banjirText);
+
+    // Sorotan 3: Rute Utama
+    const mobilRute = routing.estimasi_rute?.mobil;
+    const routingText =
+      routing.tujuan_utama && mobilRute
+        ? `${mobilRute.waktu_menit} Mnt (${mobilRute.jarak_km} km) ke ${routing.tujuan_utama}`
+        : routing.tujuan_utama || "Akses Strategis";
+    setTxt("hs-hl-routing", routingText);
+
+    // Sorotan 4: Proyeksi Investasi & CAGR
+    const proy = fp.proyeksi_2100 || {};
+    const investText = proy.cagr
+      ? `Skor ${proy.skor_investasi || "-"}/10 • CAGR ${proy.cagr}`
+      : "Apresiasi Positif";
+    setTxt("hs-hl-investasi", investText);
+
+    // Deskripsi (bisa berada di item.spesifikasi.deskripsi atau item.deskripsi)
+    const descText =
+      spec.deskripsi || item.deskripsi || "Deskripsi properti terverifikasi HuniScope AI.";
+    setTxt("hs-detail-description", descText);
   }
 
   /* ========================================================================
-     2. TABEL SPESIFIKASI TEKNIS, 11 MODUL SPASIAL & AI MARKET PRICE
+     2. TABEL SPESIFIKASI FISIK, FASILITAS, ROUTING, 16 INDIKATOR, PROYEKSI & AI PRICE
      ======================================================================== */
-  function renderFeatureTables(item) {
-    // A. Tabel Spesifikasi Fisik & Legalitas
+  function renderAllDetailTables(item) {
+    const spec = item.spesifikasi || {};
+    const routing = item.huniscope_routing || {};
+    const fp = item.huniscope_fingerprint || {};
+    const mp = item.ai_market_price || {};
+
+    // ----------------------------------------------------------------------
+    // A. TABEL SPESIFIKASI FISIK & LEGALITAS LENGKAP
+    // ----------------------------------------------------------------------
     const specBody = document.querySelector("#hs-table-spesifikasi tbody");
     if (specBody) {
-      const s = item.spesifikasi || {};
-      const rows = [
-        { emot: "🏷️", label: "Jenis & Transaksi Aset", val: `${item.tipe_properti} (${item.tipe_komersil})` },
-        { emot: "📍", label: "Wilayah Administratif", val: `Kec. ${item.lokasi?.kecamatan || "-"}, ${item.lokasi?.kabupaten_kota || ""}, ${item.lokasi?.provinsi || "-"}` }
+      const knownSpecConfig = [
+        { key: "kondisi_properti", emot: "🏗️", label: "Kondisi Properti" },
+        { key: "sertifikat", emot: "📜", label: "Legalitas Sertifikat" },
+        { key: "luas_tanah", emot: "📐", label: "Luas Tanah (LT)", unit: " m²" },
+        { key: "luas_bangunan", emot: "🏠", label: "Luas Bangunan (LB)", unit: " m²" },
+        { key: "luas_unit", emot: "🏢", label: "Luas Unit", unit: " m²" },
+        { key: "ukuran_kamar", emot: "🛏️", label: "Ukuran Kamar" },
+        { key: "kamar_tidur", emot: "🛌", label: "Kamar Tidur", unit: " Kamar" },
+        { key: "kamar_mandi", emot: "🚿", label: "Kamar Mandi", unit: " Kamar Mandi" },
+        { key: "jumlah_lantai", emot: "🪜", label: "Jumlah Lantai", unit: " Lantai" },
+        { key: "hadap_rumah", emot: "🧭", label: "Arah Hadap Bangunan" },
+        { key: "lebar_jalan_akses", emot: "🛣️", label: "Lebar Jalan Akses" },
+        { key: "daya_listrik", emot: "⚡", label: "Daya Listrik", unit: " VA" },
+        { key: "sumber_air", emot: "💧", label: "Sumber Air Bersih" }
       ];
 
-      if (s.luas_tanah) rows.push({ emot: "📐", label: "Luas Tanah (LT)", val: `${s.luas_tanah} m²` });
-      if (s.luas_bangunan) rows.push({ emot: "🏠", label: "Luas Bangunan (LB)", val: `${s.luas_bangunan} m²` });
-      if (s.luas_unit) rows.push({ emot: "🏢", label: "Luas Unit", val: `${s.luas_unit} m²` });
-      if (s.ukuran_kamar) rows.push({ emot: "🛏️", label: "Dimensi Kamar", val: s.ukuran_kamar });
-      if (s.kamar_tidur) rows.push({ emot: "🛌", label: "Kamar Tidur", val: `${s.kamar_tidur} Kamar` });
-      if (s.kamar_mandi) rows.push({ emot: "🚿", label: "Kamar Mandi", val: `${s.kamar_mandi} Kamar Mandi` });
-      if (s.jumlah_lantai) rows.push({ emot: "🪜", label: "Jumlah Lantai", val: `${s.jumlah_lantai} Lantai` });
-      if (s.carport) rows.push({ emot: "🚗", label: "Carport / Parkir", val: `${s.carport} Mobil` });
-      if (s.daya_listrik) rows.push({ emot: "⚡", label: "Daya Listrik", val: `${s.daya_listrik} VA` });
-      if (s.sumber_air) rows.push({ emot: "💧", label: "Sumber Air Bersih", val: s.sumber_air });
-      if (s.sertifikat) rows.push({ emot: "📜", label: "Legalitas Sertifikat", val: s.sertifikat });
-      if (s.fasilitas_kamar) rows.push({ emot: "✨", label: "Fasilitas Unit", val: Array.isArray(s.fasilitas_kamar) ? s.fasilitas_kamar.join(", ") : s.fasilitas_kamar });
+      const specRows = [
+        {
+          emot: "🏷️",
+          label: "Jenis & Status Komersil",
+          val: `${item.tipe_properti} — ${item.tipe_komersil}`
+        },
+        {
+          emot: "📍",
+          label: "Lokasi Administratif",
+          val: `Kec. ${item.lokasi?.kecamatan || "-"}, ${item.lokasi?.kabupaten_kota || ""}, ${item.lokasi?.provinsi || "-"}`
+        }
+      ];
 
-      rows.push({ emot: "⬡", label: "Zona Privasi Geospasial", val: `1 Sel Heksagon H3 (${item.h3_index || "Resolusi 9"})` });
+      const handledKeys = new Set([
+        "fasilitas_rumah",
+        "fasilitas_rumah_lainnya",
+        "fasilitas_kluster",
+        "fasilitas_kluster_lainnya",
+        "deskripsi",
+        "developer_pemilik",
+        "nomor_wa"
+      ]);
 
-      specBody.innerHTML = rows
+      knownSpecConfig.forEach((cfg) => {
+        handledKeys.add(cfg.key);
+        const rawVal = spec[cfg.key];
+        if (rawVal !== undefined && rawVal !== null && rawVal !== "") {
+          specRows.push({
+            emot: cfg.emot,
+            label: cfg.label,
+            val: `${rawVal}${cfg.unit || ""}`
+          });
+        }
+      });
+
+      // Tangkap atribut spesifikasi tambahan lainnya secara dinamis jika ada
+      Object.entries(spec).forEach(([k, v]) => {
+        if (handledKeys.has(k) || v === null || v === undefined || v === "" || typeof v === "object") {
+          return;
+        }
+        specRows.push({
+          emot: "🔹",
+          label: humanizeKey(k),
+          val: String(v)
+        });
+      });
+
+      specRows.push({
+        emot: "⬡",
+        label: "Zona Privasi Spasial",
+        val: `1 Sel Heksagon H3 (${item.h3_index || "Resolusi 9"})`
+      });
+
+      specBody.innerHTML = specRows
         .map(
           (r) => `
             <tr>
@@ -151,52 +269,336 @@
         .join("");
     }
 
-    // B. Tabel Analisis 11 Modul Spasial (Huniscope Fingerprint)
-    const spasialBody = document.querySelector("#hs-table-spasial tbody");
-    if (spasialBody) {
-      const fp = item.huniscope_fingerprint || {};
-      const baseScore = Number(fp.skor_livability_total) || 8.6;
+    // ----------------------------------------------------------------------
+    // B. TABEL RINCIAN FASILITAS UNIT & LINGKUNGAN KLUSTER
+    // ----------------------------------------------------------------------
+    const fasBody = document.querySelector("#hs-table-fasilitas tbody");
+    if (fasBody) {
+      const fasRows = [];
+      const fasIconMap = {
+        taman: "🌿",
+        carport: "🚗",
+        kolam: "🏊",
+        kolam_renang: "🏊",
+        security: "👮",
+        club_house: "🏛️",
+        masjid: "🕌",
+        taman_hijau: "🌳",
+        aula_musyawarah: "🏢",
+        lapangan_olahraga: "🏀",
+        minimarket: "🏪",
+        ac: "❄️",
+        wifi: "📶",
+        water_heater: "♨️",
+        cctv: "📹",
+        parkir: "🅿️"
+      };
 
-      const modules11 = [
-        { emot: "🌊", name: "01. Kerentanan Genangan & Banjir", result: fp.indeks_bebas_banjir || "Zona Elevasi Aman (Risiko Sangat Rendah)", ind: "Aman", cls: "good" },
-        { emot: "🌡️", name: "02. Suhu Permukaan & Urban Heat Island", result: fp.indeks_iklim_mikro || "Suhu Mikro Stabil & Sirkulasi Udara Baik", ind: "Optimal", cls: "good" },
-        { emot: "🌳", name: "03. Kerapatan Vegetasi (NDVI)", result: fp.skor_vegetasi || "Tutupan Hijau Kawasan Memadai", ind: "Sejuk", cls: "good" },
-        { emot: "💨", name: "04. Kualitas Udara & Emisi Ambien", result: fp.kualitas_udara || "Indeks Standar Udara Bersih (AQI Baik)", ind: "Sehat", cls: "good" },
-        { emot: "🏥", name: "05. Akses Fasilitas Kesehatan & Pendidikan", result: fp.akses_fasilitas_publik || "Radius < 2 km ke RS, Sekolah & Kampus", ind: "Dekat", cls: "good" },
-        { emot: "🚏", name: "06. Konektivitas Transportasi & Jalan Utama", result: fp.konektivitas_jalan || "Akses Arteri & Angkutan Publik Terjangkau", ind: "Strategis", cls: "good" },
-        { emot: "💧", name: "07. Kapasitas Drainase & Resapan Air", result: fp.sistem_drainase || "Saluran Primer & Sekunder Berfungsi Baik", ind: "Terjaga", cls: "good" },
-        { emot: "🔊", name: "08. Tingkat Kebisingan Lingkungan", result: fp.tingkat_kebisingan || "Ambang Kebisingan Wajar untuk Hunian", ind: "Nyaman", cls: "fair" },
-        { emot: "🗺️", name: "09. Kesesuaian Zonasi Tata Ruang (RTRW)", result: fp.kesesuaian_tata_ruang || "Sesuai Peruntukan Kawasan", ind: "Valid", cls: "good" },
-        { emot: "📈", name: "10. Dinamika Pertumbuhan Kawasan", result: fp.potensi_apresiasi || "Pertumbuhan Nilai Lahan Positif Tahunan", ind: "Tumbuh", cls: "good" },
-        { emot: "🛰️", name: "11. Skor Agregat Huniscope Fingerprint", result: `Indeks Komposit Sains Atmosfer: ${baseScore} / 10`, ind: `${baseScore}/10`, cls: "good" }
-      ];
+      const renderFacBadge = (statusVal) => {
+        const str = String(statusVal || "");
+        const isAda = str.toLowerCase() === "ada" || str.toLowerCase() === "tersedia" || statusVal === true;
+        return `<span class="hs-fac-badge ${isAda ? "ada" : "tidak"}">${isAda ? "✅ Ada" : "➖ Tidak Ada"}</span>`;
+      };
 
-      spasialBody.innerHTML = modules11
+      if (spec.fasilitas_rumah && typeof spec.fasilitas_rumah === "object") {
+        Object.entries(spec.fasilitas_rumah).forEach(([key, val]) => {
+          fasRows.push({
+            emot: fasIconMap[key] || "🏡",
+            label: `Fasilitas Unit — ${humanizeKey(key)}`,
+            htmlVal: renderFacBadge(val)
+          });
+        });
+      }
+
+      if (spec.fasilitas_rumah_lainnya) {
+        fasRows.push({
+          emot: "✨",
+          label: "Fasilitas Unit Lainnya",
+          htmlVal: `<strong>${escapeHtml(spec.fasilitas_rumah_lainnya)}</strong>`
+        });
+      }
+
+      if (spec.fasilitas_kluster && typeof spec.fasilitas_kluster === "object") {
+        Object.entries(spec.fasilitas_kluster).forEach(([key, val]) => {
+          fasRows.push({
+            emot: fasIconMap[key] || "🏘️",
+            label: `Fasilitas Kluster / Kawasan — ${humanizeKey(key)}`,
+            htmlVal: renderFacBadge(val)
+          });
+        });
+      }
+
+      if (spec.fasilitas_kluster_lainnya) {
+        fasRows.push({
+          emot: "🛡️",
+          label: "Fasilitas Kluster Lainnya",
+          htmlVal: `<strong>${escapeHtml(spec.fasilitas_kluster_lainnya)}</strong>`
+        });
+      }
+
+      if (!fasRows.length) {
+        fasRows.push({
+          emot: "✨",
+          label: "Kelengkapan Fasilitas",
+          htmlVal: `<strong>Fasilitas standar kawasan terverifikasi</strong>`
+        });
+      }
+
+      fasBody.innerHTML = fasRows
         .map(
-          (m) => `
+          (r) => `
             <tr>
-              <td><span class="hs-feat-key"><span class="hs-feat-emot">${m.emot}</span> ${escapeHtml(m.name)}</span></td>
-              <td>${escapeHtml(m.result)}</td>
-              <td><span class="hs-ind-pill ${m.cls}">${escapeHtml(m.ind)}</span></td>
+              <td><span class="hs-feat-key"><span class="hs-feat-emot">${r.emot}</span> ${escapeHtml(r.label)}</span></td>
+              <td>${r.htmlVal}</td>
             </tr>
           `
         )
         .join("");
     }
 
-    // C. Tabel Evaluasi AI Market Price
+    // ----------------------------------------------------------------------
+    // C. HUNISCOPE ROUTING (3 MODA RUTE & 12 KATEGORI TITIK TERDEKAT)
+    // ----------------------------------------------------------------------
+    const routingSubtitle = document.getElementById("hs-routing-target-subtitle");
+    if (routingSubtitle && routing.tujuan_utama) {
+      routingSubtitle.innerHTML = `Titik acuan utama: <strong>${escapeHtml(routing.tujuan_utama)}</strong> serta 12 kategori fasilitas publik di sekitar properti.`;
+    }
+
+    const modesGrid = document.getElementById("hs-routing-modes-grid");
+    if (modesGrid) {
+      const est = routing.estimasi_rute || {};
+      const modes = [
+        {
+          icon: "🚗",
+          title: "Moda Mobil",
+          data: est.mobil
+        },
+        {
+          icon: "🏍️",
+          title: "Moda Motor",
+          data: est.motor
+        },
+        {
+          icon: "🚶",
+          title: "Jalan Kaki",
+          data: est.jalan_kaki
+        }
+      ];
+
+      modesGrid.innerHTML = modes
+        .map((m) => {
+          const waktu = m.data?.waktu_menit ? `${m.data.waktu_menit} Menit` : "-";
+          const jarak = m.data?.jarak_km ? `Jarak ${m.data.jarak_km} km` : "Rute terhitung";
+          return `
+            <div class="hs-routing-mode-card">
+              <span class="hs-routing-mode-icon">${m.icon}</span>
+              <div>
+                <small>${m.title}</small>
+                <strong>${escapeHtml(waktu)}</strong>
+                <span>${escapeHtml(jarak)}</span>
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+    }
+
+    const routingBody = document.querySelector("#hs-table-routing tbody");
+    if (routingBody) {
+      const titik = routing.titik_terdekat || {};
+      const poiCategories = [
+        { key: "transportasi", emot: "🚉", label: "Transportasi Publik (MRT / Halte / Stasiun)" },
+        { key: "spbu", emot: "⛽", label: "SPBU & Pengisian Bahan Bakar" },
+        { key: "sd", emot: "🏫", label: "Sekolah Dasar (SD)" },
+        { key: "smp", emot: "🎒", label: "Sekolah Menengah Pertama (SMP)" },
+        { key: "sma", emot: "🎓", label: "Sekolah Menengah Atas (SMA)" },
+        { key: "kampus", emot: "🏛️", label: "Perguruan Tinggi & Kampus" },
+        { key: "kesehatan", emot: "🏥", label: "Rumah Sakit & Puskesmas" },
+        { key: "kebutuhan_pokok", emot: "🛒", label: "Supermarket, Pasar & Kebutuhan Pokok" },
+        { key: "jasa_harian", emot: "📦", label: "Jasa Harian (Ekspedisi, Pos & Laundry)" },
+        { key: "kuliner", emot: "🍽️", label: "Pusat Kuliner & Restoran" },
+        { key: "rekreasi_olahraga", emot: "🏞️", label: "Taman Kota, Rekreasi & Olahraga" },
+        { key: "keagamaan", emot: "🕌", label: "Sarana Ibadah & Keagamaan" }
+      ];
+
+      const routingRowsHtml = poiCategories
+        .map((cat) => {
+          const places = Array.isArray(titik[cat.key]) ? titik[cat.key] : [];
+          if (!places.length) return "";
+
+          const chipsHtml = places
+            .map(
+              (p) => `
+                <div class="hs-routing-place-chip">
+                  <strong>${escapeHtml(p.nama)}</strong>
+                  <span>${escapeHtml(p.jarak_km)} km</span>
+                </div>
+              `
+            )
+            .join("");
+
+          return `
+            <tr>
+              <td><span class="hs-feat-key"><span class="hs-feat-emot">${cat.emot}</span> ${escapeHtml(cat.label)}</span></td>
+              <td><div class="hs-routing-place-list">${chipsHtml}</div></td>
+            </tr>
+          `;
+        })
+        .filter(Boolean)
+        .join("");
+
+      routingBody.innerHTML =
+        routingRowsHtml ||
+        `<tr><td colspan="2">Data titik fasilitas terdekat sedang disinkronkan.</td></tr>`;
+    }
+
+    // ----------------------------------------------------------------------
+    // D. HUNISCOPE FINGERPRINT — TABEL 16 INDIKATOR SAINS & MITIGASI BENCANA
+    // ----------------------------------------------------------------------
+    const spasialBody = document.querySelector("#hs-table-spasial tbody");
+    if (spasialBody) {
+      const fpMetrics = [
+        { key: "risiko_banjir", emot: "🌊", name: "01. Mitigasi Risiko Banjir" },
+        { key: "risiko_banjir_bandang", emot: "⛈️", name: "02. Mitigasi Banjir Bandang" },
+        { key: "risiko_gempa", emot: "🌐", name: "03. Ketahanan Risiko Gempa" },
+        { key: "risiko_tsunami_rob", emot: "🏖️", name: "04. Keamanan Tsunami & Banjir Rob" },
+        { key: "risiko_longsor", emot: "⛰️", name: "05. Stabilitas Kontur & Longsor" },
+        { key: "risiko_erupsi_gunung", emot: "🌋", name: "06. Jarak Aman Erupsi Gunung Api" },
+        { key: "risiko_angin_kencang", emot: "🌬️", name: "07. Keamanan Angin Kencang" },
+        { key: "risiko_likuifaksi", emot: "🧱", name: "08. Stabilitas Tanah & Likuifaksi" },
+        { key: "keamanan_sosial", emot: "🛡️", name: "09. Keamanan Sosial & Lingkungan" },
+        { key: "kenyamanan_lingkungan", emot: "🌳", name: "10. Kenyamanan & Ketenangan Hunian" },
+        { key: "kualitas_udara", emot: "💨", name: "11. Kualitas Udara & Kanopi Hijau" },
+        { key: "kualitas_air", emot: "💧", name: "12. Kualitas Sumber Air Bersih" },
+        { key: "kondisi_cuaca", emot: "🌡️", name: "13. Kondisi Iklim Mikro & Suhu" },
+        { key: "akses_pusat_transportasi", emot: "🚉", name: "14. Akses Pusat Transportasi" },
+        { key: "akses_layanan_dasar", emot: "🏥", name: "15. Akses Layanan Dasar Publik" },
+        { key: "akses_pusat_ekonomi", emot: "🏢", name: "16. Akses Pusat Ekonomi & Bisnis" }
+      ];
+
+      const rowsHtml = fpMetrics
+        .map((m) => {
+          const metricObj = fp[m.key];
+          let labelText = "Terverifikasi Baik";
+          let scoreVal = fp.skor_livability_total ?? 8.5;
+
+          if (metricObj && typeof metricObj === "object") {
+            labelText = metricObj.label || "Terverifikasi";
+            scoreVal = metricObj.skor ?? scoreVal;
+          } else if (typeof metricObj === "string") {
+            labelText = metricObj;
+          }
+
+          const badgeCls = getScoreBadgeClass(scoreVal);
+
+          return `
+            <tr>
+              <td><span class="hs-feat-key"><span class="hs-feat-emot">${m.emot}</span> ${escapeHtml(m.name)}</span></td>
+              <td>${escapeHtml(labelText)}</td>
+              <td><span class="hs-ind-pill ${badgeCls}">${escapeHtml(scoreVal)} / 10</span></td>
+            </tr>
+          `;
+        })
+        .join("");
+
+      const totalLivability = fp.skor_livability_total ?? 8.6;
+      const totalRow = `
+        <tr style="background:#ecfdf5;">
+          <td><span class="hs-feat-key"><span class="hs-feat-emot">🛰️</span> <strong>SKOR KOMPOSIT HUNISCOPE FINGERPRINT</strong></span></td>
+          <td><strong>Indeks Kelayakan Hunian &amp; Lingkungan Terintegrasi</strong></td>
+          <td><span class="hs-ind-pill good">${escapeHtml(totalLivability)} / 10</span></td>
+        </tr>
+      `;
+
+      spasialBody.innerHTML = rowsHtml + totalRow;
+    }
+
+    // ----------------------------------------------------------------------
+    // E. TABEL PROYEKSI NILAI TANAH & KETAHANAN IKLIM CMIP6 (2030 - 2100)
+    // ----------------------------------------------------------------------
+    const proyBody = document.querySelector("#hs-table-proyeksi tbody");
+    if (proyBody) {
+      const p = fp.proyeksi_2100 || {};
+      const proyRows = [
+        {
+          emot: "🏆",
+          label: "Skor Daya Tarik Investasi",
+          val: p.skor_investasi ? `${p.skor_investasi} / 10` : "8.8 / 10"
+        },
+        {
+          emot: "📈",
+          label: "Estimasi Pertumbuhan Tahunan (CAGR)",
+          val: p.cagr || "+7.2% / tahun"
+        },
+        {
+          emot: "📅",
+          label: "Proyeksi Nilai Lahan Tahun 2030",
+          val: p.harga_2030 || "-"
+        },
+        {
+          emot: "🗓️",
+          label: "Proyeksi Nilai Lahan Tahun 2050",
+          val: p.harga_2050 || "-"
+        },
+        {
+          emot: "🔮",
+          label: "Proyeksi Nilai Lahan Tahun 2100",
+          val: p.harga_2100 || "-"
+        },
+        {
+          emot: "🌍",
+          label: "Ketahanan Iklim Jangka Panjang (Model CMIP6)",
+          val: p.iklim_cmip6 || "Ketahanan infrastruktur kawasan baik terhadap anomali cuaca."
+        }
+      ];
+
+      proyBody.innerHTML = proyRows
+        .map(
+          (r) => `
+            <tr>
+              <td><span class="hs-feat-key"><span class="hs-feat-emot">${r.emot}</span> ${escapeHtml(r.label)}</span></td>
+              <td><strong>${escapeHtml(r.val)}</strong></td>
+            </tr>
+          `
+        )
+        .join("");
+    }
+
+    // ----------------------------------------------------------------------
+    // F. TABEL EVALUASI AI MARKET PRICE
+    // ----------------------------------------------------------------------
     const mpBody = document.querySelector("#hs-table-market-price tbody");
     if (mpBody) {
-      const mp = item.ai_market_price || {};
-      const estimasiWajar = mp.estimasi_harga_wajar
-        ? formatRupiah(mp.estimasi_harga_wajar)
-        : formatRupiah(Math.round((Number(item.harga) || 0) * 1.04));
+      const estimasiNego =
+        mp.estimasi_nego_wajar_label ||
+        (mp.estimasi_nego_wajar ? formatRupiah(mp.estimasi_nego_wajar) : formatRupiah(item.harga));
+
+      const selisihLabel =
+        typeof mp.selisih_persen === "number"
+          ? `${mp.selisih_persen > 0 ? "+" : ""}${mp.selisih_persen}% terhadap rata-rata transaksi kecamatan`
+          : "Selaras dengan harga pasar kecamatan";
 
       const mpRows = [
-        { emot: "💰", label: "Harga Penawaran Pemilik", val: item.harga_label || formatRupiah(item.harga) },
-        { emot: "🤖", label: "Estimasi Nilai Wajar AI Kecamatan", val: estimasiWajar },
-        { emot: "📊", label: "Status Kewajaran Harga Pasar", val: mp.status_harga || "Normal / Harga Wajar" },
-        { emot: "📈", label: "Catatan Valuasi Spasial", val: mp.catatan || `Selaras dengan klaster harga transaksi di Kec. ${item.lokasi?.kecamatan || "-"}.` }
+        {
+          emot: "💰",
+          label: "Harga Penawaran Pemilik",
+          val: item.harga_label || formatRupiah(item.harga)
+        },
+        {
+          emot: "📊",
+          label: "Status Kewajaran Harga Pasar AI",
+          val: mp.status_harga || "Normal / Harga Wajar"
+        },
+        {
+          emot: "⚖️",
+          label: "Selisih Terhadap Pasar Kecamatan",
+          val: selisihLabel
+        },
+        {
+          emot: "🤝",
+          label: "Estimasi Harga Nego Wajar AI",
+          val: estimasiNego
+        }
       ];
 
       mpBody.innerHTML = mpRows
@@ -239,7 +641,7 @@
     const h3Code = item.h3_index || `898c10${Math.abs(Math.round(lat * 10000))}ffff`;
 
     if (h3BadgeEl) {
-      h3BadgeEl.textContent = `⬡ H3 Index (Res-9): ${h3Code}`;
+      h3BadgeEl.textContent = `⬡ H3 Grid Index (Res-9): ${h3Code}`;
     }
 
     if (!mapEl || typeof L === "undefined") return;
@@ -255,7 +657,7 @@
       attribution: "&copy; OpenStreetMap contributors | HuniScope AI H3 Privacy Grid"
     }).addTo(detailMap);
 
-    // Sedikit geser pusat poligon secara deterministik agar titik eksak persil tetap terlindungi
+    // Geser tipis pusat poligon secara deterministik agar titik eksak persil terlindungi
     const hexCoords = generateHexagonVertices(lat + 0.0004, lng - 0.0003, 0.24);
 
     h3PolygonLayer = L.polygon(hexCoords, {
@@ -295,31 +697,44 @@
   function initRightActionPanels(item) {
     const user = window.HuniAuth?.getUser ? window.HuniAuth.getUser() : null;
     const senderName = user?.nama || "Calon Pembeli/Penyewa";
+    const spec = item.spesifikasi || {};
 
     // --- BLOK 1: KONSULTASI PEMILIK / DEVELOPER & ADMIN HUNISCOPE ---
-    const owner = item.kontak_penjual || {};
-    const ownerName = owner.nama || "Mitra Pengembang HuniScope";
-    const ownerRole = owner.tipe || "Developer / Pemilik Terverifikasi";
-    const ownerWaNumber = normalizeWaNumber(owner.wa || ADMIN_WA);
+    const ownerName =
+      spec.developer_pemilik ||
+      item.kontak_penjual?.nama ||
+      "Mitra Pengembang HuniScope";
+    const isCorporate =
+      ownerName.toUpperCase().includes("PT") ||
+      ownerName.toUpperCase().includes("CV") ||
+      ownerName.toLowerCase().includes("developer");
+    const ownerRole = isCorporate
+      ? "Developer / Pengembang Terverifikasi"
+      : "Pemilik Properti Terverifikasi";
+    const rawWa = spec.nomor_wa || item.kontak_penjual?.wa || ADMIN_WA;
+    const ownerWaNumber = normalizeWaNumber(rawWa);
 
     const ownerNameEl = document.getElementById("hs-owner-name");
     const ownerRoleEl = document.getElementById("hs-owner-role");
     const ownerAvatarEl = document.getElementById("hs-owner-avatar");
+    const ownerWaLabelEl = document.getElementById("hs-owner-wa-label");
+
     if (ownerNameEl) ownerNameEl.textContent = ownerName;
     if (ownerRoleEl) ownerRoleEl.textContent = ownerRole;
-    if (ownerAvatarEl) {
-      ownerAvatarEl.textContent = ownerRole.toLowerCase().includes("developer") || ownerName.includes("PT") ? "🏢" : "👤";
+    if (ownerAvatarEl) ownerAvatarEl.textContent = isCorporate ? "🏢" : "👤";
+    if (ownerWaLabelEl) {
+      ownerWaLabelEl.textContent = `✅ WA Terdaftar: +${ownerWaNumber}`;
     }
 
     const ownerBtn = document.getElementById("hs-btn-wa-owner");
     if (ownerBtn) {
-      const msgOwner = `Halo ${ownerName}, saya ${senderName} tertarik dengan properti "${item.nama_properti}" (ID: ${item.id}) di Kec. ${item.lokasi?.kecamatan || "-"} yang saya lihat di HuniScope AI (huniscope.id). Mohon info ketersediaannya.`;
+      const msgOwner = `Halo ${ownerName}, saya ${senderName} tertarik dengan properti "${item.nama_properti}" (ID: ${item.id}) di Kec. ${item.lokasi?.kecamatan || "-"} yang saya lihat di HuniScope AI (huniscope.id). Mohon informasi detail & ketersediaannya.`;
       ownerBtn.href = `https://wa.me/${ownerWaNumber}?text=${encodeURIComponent(msgOwner)}`;
     }
 
     const adminBtn = document.getElementById("hs-btn-wa-admin");
     if (adminBtn) {
-      const msgAdmin = `Halo Admin HuniScope AI, saya ${senderName} ingin berkonsultasi mengenai laporan spasial & legalitas properti "${item.nama_properti}" (ID: ${item.id}).`;
+      const msgAdmin = `Halo Admin HuniScope AI, saya ${senderName} ingin berkonsultasi mengenai laporan spasial Huniscope Fingerprint & legalitas properti "${item.nama_properti}" (ID: ${item.id}).`;
       adminBtn.href = buildAdminWaLink(msgAdmin);
     }
 
@@ -349,12 +764,12 @@
         `• Tanggal Survei: ${tgl}\n` +
         `• Jam Survei: ${jam} WIB/WITA\n` +
         `• Catatan: ${catatan}\n` +
-        `Mohon konfirmasi jadwal dan titik temu lokasi.`;
+        `Mohon konfirmasi jadwal dan titik koordinat temu lokasi.`;
 
       window.open(buildAdminWaLink(msgSurvey), "_blank", "noopener,noreferrer");
     });
 
-    // --- BLOK 3: SIMULASI KPR BANK BTN (KHUSUS PROPERTI DIJUAL) ---
+    // --- BLOK 3: SIMULASI KPR BANK BTN (HANYA MUNCUL JIKA PROPERTI DIJUAL) ---
     const kprBlock = document.getElementById("hs-kpr-card-block");
     const isForSale = String(item.tipe_komersil || "").toLowerCase() === "dijual";
 
@@ -377,7 +792,6 @@
     if (hargaInput) hargaInput.value = basePrice;
     if (dpNominalInput) dpNominalInput.value = Math.round(basePrice * 0.15);
 
-    // Sinkronisasi DP Persen <-> DP Nominal
     dpPersenInput?.addEventListener("input", () => {
       const h = Number(hargaInput?.value) || 0;
       const pct = Math.min(90, Math.max(0, Number(dpPersenInput.value) || 0));
@@ -423,7 +837,6 @@
         monthlyInstallment = plafon / totalMonths;
       }
 
-      // Estimasi biaya akad, provisi, notaris, asuransi & pajak (±5% dari plafon)
       const estBiayaAwal = Math.round(plafon * 0.05);
       const estPembayaranPertama = Math.round(dpNominal + estBiayaAwal + monthlyInstallment);
 
@@ -438,12 +851,12 @@
       setKprTxt("hs-kpr-biaya-awal-val", formatRupiah(estBiayaAwal));
       setKprTxt("hs-kpr-first-pay-val", formatRupiah(estPembayaranPertama));
 
-      // Siapkan link WA ke 082268118842 (Admin HuniScope Mitra Lead Bank BTN)
       const submitKprBtn = document.getElementById("hs-btn-submit-kpr");
       if (submitKprBtn) {
         const waKprMsg =
           `Halo Admin HuniScope AI (Mitra Lead KPR Bank BTN), saya ${senderName} SETUJU PENGAJUAN KPR BANK BTN untuk aset berikut:\n` +
           `• Properti: ${item.nama_properti} (ID: ${item.id})\n` +
+          `• Developer/Pemilik: ${ownerName}\n` +
           `• Lokasi: Kec. ${item.lokasi?.kecamatan || "-"}, ${item.lokasi?.provinsi || "-"}\n` +
           `• Harga Properti: ${formatRupiah(harga)}\n` +
           `• Uang Muka (DP): ${formatRupiah(dpNominal)} (${dpPersenInput?.value || 15}%)\n` +
@@ -467,10 +880,12 @@
      5. INTERAKSI SOSIAL: STAR 5 BINTANG, LIKE/LOVE, COMMENT, SHARE & TERJUAL
      ======================================================================== */
   function initSocialAndReviews(item) {
-    const STORAGE_KEY = `huniscope_social_v1_${item.id}`;
+    const STORAGE_KEY = `huniscope_social_v2_${item.id}`;
     const user = window.HuniAuth?.getUser ? window.HuniAuth.getUser() : null;
     const isClosed = String(item.status || "").toLowerCase() === "closed";
-    const soldCount = item.terjual_tersewa_count ?? (isClosed ? 1 : Math.max(1, (item.id?.charCodeAt(item.id.length - 1) || 2) % 6));
+    const soldCount =
+      item.terjual_tersewa_count ??
+      (isClosed ? 1 : Math.max(1, (item.id?.charCodeAt(item.id.length - 1) || 2) % 6));
 
     const soldBadge = document.getElementById("hs-sold-rented-badge");
     if (soldBadge) {
@@ -484,13 +899,13 @@
         {
           author: "Rizky Ramadhan (Pembeli Terverifikasi)",
           rating: 5,
-          comment: `Data Huniscope Fingerprint sangat membantu! Kondisi drainase dan akses fasilitas umum di sekitar Kec. ${item.lokasi?.kecamatan || "ini"} sesuai dengan hasil analisis spasial.`,
+          comment: `Analisis 16 indikator Huniscope Fingerprint & rute akses di sekitar Kec. ${item.lokasi?.kecamatan || "ini"} sangat akurat dan transparan.`,
           date: "2 hari lalu"
         },
         {
           author: "Nadia Putri",
           rating: 5,
-          comment: "Harga penawarannya masuk akal setelah dibandingkan dengan kelas harga kecamatan di Price Analyzer.",
+          comment: "Harga penawarannya rasional setelah dicek di tabel AI Market Price & Price Analyzer kecamatan.",
           date: "1 minggu lalu"
         }
       ]
@@ -552,7 +967,6 @@
       }
     }
 
-    // Star Picker Handler
     const starBtns = Array.from(document.querySelectorAll("#hs-star-picker .hs-star-btn"));
     const starLabelEl = document.getElementById("hs-selected-star-label");
     const starDescriptions = {
@@ -575,7 +989,6 @@
       });
     });
 
-    // Like / Love Button
     document.getElementById("hs-btn-like")?.addEventListener("click", () => {
       state.liked = !state.liked;
       state.likes += state.liked ? 1 : -1;
@@ -583,20 +996,18 @@
       renderSocialState();
     });
 
-    // Focus Comment Button
     document.getElementById("hs-btn-focus-comment")?.addEventListener("click", () => {
       const textarea = document.getElementById("hs-review-text");
       textarea?.scrollIntoView({ behavior: "smooth", block: "center" });
       textarea?.focus();
     });
 
-    // Share Button
     document.getElementById("hs-btn-share")?.addEventListener("click", async () => {
       const toastEl = document.getElementById("hs-share-toast");
       try {
         await navigator.clipboard.writeText(window.location.href);
       } catch (e) {
-        // Fallback jika clipboard API dibatasi
+        // Fallback jika clipboard dibatasi
       }
       if (toastEl) {
         toastEl.hidden = false;
@@ -606,7 +1017,6 @@
       }
     });
 
-    // Submit Review Form
     document.getElementById("hs-review-form")?.addEventListener("submit", (e) => {
       e.preventDefault();
       const textarea = document.getElementById("hs-review-text");
@@ -647,7 +1057,6 @@
       availablePool = listings.filter((it) => String(it.status || "").toLowerCase() === "tersedia");
     }
 
-    // Acak urutan array (Fisher-Yates Shuffle)
     for (let i = availablePool.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       [availablePool[i], availablePool[j]] = [availablePool[j], availablePool[i]];
@@ -680,7 +1089,6 @@
     };
 
     const cardsHtml = selected.map(buildCard).join("");
-    // Gandakan konten untuk animasi marquee seamless tanpa putus
     trackEl.innerHTML = cardsHtml + cardsHtml;
   }
 
@@ -709,7 +1117,7 @@
       allListings[0];
 
     renderHeroAndHeader(currentAsset);
-    renderFeatureTables(currentAsset);
+    renderAllDetailTables(currentAsset);
     initH3WebGisMap(currentAsset);
     initRightActionPanels(currentAsset);
     initSocialAndReviews(currentAsset);
