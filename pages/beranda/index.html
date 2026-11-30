@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beranda &amp; Marketplace Spasial — HuniScope AI (huniscope.id)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="../../shared/css/shared-layout.css" />
+  <link rel="stylesheet" href="./beranda.css" />
+</head>
+<body>
+
+  <!-- GLOBAL HEADER -->
+  <div id="hs-global-header"></div>
+
+  <main class="hs-beranda-main">
+
+    <!-- ====================================================================
+         1. BANNER PROMOSI ATAS (ALA MARKETPLACE RUMAH123)
+         ==================================================================== -->
+    <section class="hs-hero-banner-section" aria-label="Banner Promosi Utama">
+      <div class="hs-container">
+        <div class="hs-banner-slider" id="hs-promo-slider">
+          <!-- Slide 1 -->
+          <article class="hs-banner-slide active" data-slide="0">
+            <div class="hs-banner-content">
+              <span class="hs-banner-tag">🔥 PROMO EKSKLUSIF HUNISCOPE BETA</span>
+              <h1>Temukan Properti Bebas Banjir &amp; Terverifikasi Sains Atmosfer</h1>
+              <p>
+                Dari sekadar &ldquo;katanya&rdquo; menjadi &ldquo;nyatanya&rdquo;. Dapatkan potongan biaya akad &amp; laporan <strong>Huniscope Fingerprint</strong> gratis untuk unit bertanda Promo.
+              </p>
+              <div class="hs-banner-cta-group">
+                <a href="../../pages/properti/index.html?label=promo" class="hs-btn-emerald">
+                  Jelajahi Properti Promo &rarr;
+                </a>
+                <a href="#hs-section-webgis-a" class="hs-btn-outline-light">
+                  Cek Harga Pasar Kecamatan
+                </a>
+              </div>
+            </div>
+            <div class="hs-banner-visual">
+              <div class="hs-banner-stat-card">
+                <span class="hs-stat-badge">11 MODUL SPASIAL</span>
+                <strong>Skor Kelayakan Hunian Real-Time</strong>
+                <p>Drainase Mikro &bull; Indeks Vegetasi &bull; Akses Fasilitas Publik &bull; H3 Privacy Grid</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 2 -->
+          <article class="hs-banner-slide" data-slide="1">
+            <div class="hs-banner-content">
+              <span class="hs-banner-tag">🏦 KPR TERINTEGRASI &amp; TRANSPARAN</span>
+              <h1>Simulasi Cicilan KPR Akurat Langsung dari Aset Pilihan Anda</h1>
+              <p>
+                Bandingkan skema KPR subsidi maupun komersial dengan estimasi nilai apresiasi kawasan berbasis analisis spasial kecamatan.
+              </p>
+              <div class="hs-banner-cta-group">
+                <a href="../../pages/kpr/index.html" class="hs-btn-emerald">
+                  Hitung Simulasi KPR &rarr;
+                </a>
+                <a href="../../pages/properti/index.html?kategori=rumah" class="hs-btn-outline-light">
+                  Lihat Katalog Rumah
+                </a>
+              </div>
+            </div>
+            <div class="hs-banner-visual">
+              <div class="hs-banner-stat-card">
+                <span class="hs-stat-badge">ALGORITHMIC INTEGRITY</span>
+                <strong>0% Manipulasi Skor Lingkungan</strong>
+                <p>Data kebencanaan dan kualitas iklim mikro dihasilkan murni oleh model ilmiah.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 3 -->
+          <article class="hs-banner-slide" data-slide="2">
+            <div class="hs-banner-content">
+              <span class="hs-banner-tag">🏢 UNTUK PENGEMBANG &amp; PEMILIK LAHAN</span>
+              <h1>Validasi Potensi Kavling Anda dengan Inspektor Geospasial AI</h1>
+              <p>
+                Tingkatkan kepercayaan calon pembeli menggunakan sertifikat digital spasial dan tampil di etalase Segmen Prioritas Beranda.
+              </p>
+              <div class="hs-banner-cta-group">
+                <a href="../../pages/layanan/index.html" class="hs-btn-emerald">
+                  Coba Inspektor AI &rarr;
+                </a>
+                <a href="../../pages/kerja-sama/index.html" class="hs-btn-outline-light">
+                  Ketentuan Kerja Sama
+                </a>
+              </div>
+            </div>
+            <div class="hs-banner-visual">
+              <div class="hs-banner-stat-card">
+                <span class="hs-stat-badge">H3 HEXAGON PRIVACY</span>
+                <strong>Koordinat Eksak Tetap Aman</strong>
+                <p>Lokasi aset ditampilkan dalam 1 sel heksagon H3 hingga jadwal survei resmi disepakati.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Kontrol Slider -->
+          <button type="button" class="hs-slider-arrow prev" id="hs-banner-prev" aria-label="Slide sebelumnya">&#10094;</button>
+          <button type="button" class="hs-slider-arrow next" id="hs-banner-next" aria-label="Slide berikutnya">&#10095;</button>
+          <div class="hs-slider-dots" id="hs-banner-dots">
+            <button type="button" class="hs-dot active" data-target="0" aria-label="Slide 1"></button>
+            <button type="button" class="hs-dot" data-target="1" aria-label="Slide 2"></button>
+            <button type="button" class="hs-dot" data-target="2" aria-label="Slide 3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. PILIHAN BOX KATEGORI PROPERTI (ALA MARKETPLACE TOKOPEDIA)
+         ==================================================================== -->
+    <section class="hs-category-section" aria-label="Pilihan Kategori Properti">
+      <div class="hs-container">
+        <div class="hs-category-box">
+          <div class="hs-section-header-inline">
+            <div>
+              <h2>Kategori Properti Pilihan</h2>
+              <p>Pilih jenis aset untuk langsung menelusuri katalog lengkap dengan filter spasial</p>
+            </div>
+            <a href="../../pages/properti/index.html" class="hs-link-all">Lihat Semua Aset &rarr;</a>
+          </div>
+
+          <div class="hs-category-grid" id="hs-category-grid">
+            <a href="../../pages/properti/index.html?kategori=rumah" class="hs-cat-item">
+              <span class="hs-cat-icon">🏡</span>
+              <strong>Rumah Tapak</strong>
+              <small>Hunian siap huni &amp; inden</small>
+            </a>
+            <a href="../../pages/properti/index.html?kategori=lahan" class="hs-cat-item">
+              <span class="hs-cat-icon">🗺️</span>
+              <strong>Lahan &amp; Kavling</strong>
+              <small>Tanah matang &amp; investasi</small>
+            </a>
+            <a href="../../pages/properti/index.html?kategori=ruko" class="hs-cat-item">
+              <span class="hs-cat-icon">🏪</span>
+              <strong>Ruko &amp; Komersial</strong>
+              <small>Area bisnis strategis</small>
+            </a>
+            <a href="../../pages/properti/index.html?kategori=kos" class="hs-cat-item">
+              <span class="hs-cat-icon">🛏️</span>
+              <strong>Kos &amp; Kontrakan</strong>
+              <small>Properti pasif income</small>
+            </a>
+            <a href="../../pages/properti/index.html?kategori=apartemen" class="hs-cat-item">
+              <span class="hs-cat-icon">🏢</span>
+              <strong>Apartemen</strong>
+              <small>Hunian vertikal modern</small>
+            </a>
+            <a href="../../pages/properti/index.html?kategori=gudang" class="hs-cat-item">
+              <span class="hs-cat-icon">🏭</span>
+              <strong>Gudang &amp; Industri</strong>
+              <small>Logistik &amp; pergudangan</small>
+            </a>
+            <a href="../../pages/properti/index.html?transaksi=sewa" class="hs-cat-item">
+              <span class="hs-cat-icon">🔑</span>
+              <strong>Properti Disewa</strong>
+              <small>Sewa tahunan &amp; bulanan</small>
+            </a>
+            <a href="../../pages/properti/index.html" class="hs-cat-item hs-cat-all">
+              <span class="hs-cat-icon">🧭</span>
+              <strong>Semua Katalog</strong>
+              <small>Eksplorasi seluruh aset</small>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. CUPLIKAN PETA WEBGIS TIPE A — PRICE ANALYZER (BASEMAP OSM)
+         ==================================================================== -->
+    <section class="hs-webgis-section" id="hs-section-webgis-a" aria-label="Peta WebGIS Tipe A Price Analyzer">
+      <div class="hs-container">
+        <div class="hs-section-head">
+          <div>
+            <span class="hs-eyebrow">WEBGIS TIPE A &bull; ANALISA HARGA PASAR KECAMATAN</span>
+            <h2>Peta Price Analyzer &amp; Fasilitas Publik</h2>
+            <p>
+              Klik <strong>balon pin kecamatan</strong> pada peta OpenStreetMap untuk melihat distribusi persentase serta jumlah unit per kelas harga (<strong>Kategori Harga 1, 2, dan 3</strong>), lalu klik <strong>&ldquo;Info Detail&rdquo;</strong> untuk memfilter aset secara instan.
+            </p>
+          </div>
+          <div class="hs-webgis-legend-pill">
+            <span>🗺️ Basemap: OpenStreetMap (Fasilitas Publik Aktif)</span>
+            <span id="hs-pricelist-status">Memuat data kecamatan...</span>
+          </div>
+        </div>
+
+        <div class="hs-webgis-card">
+          <div class="hs-webgis-toolbar">
+            <div class="hs-webgis-guide">
+              <span class="hs-pin-dot"></span>
+              <span><strong>Cara Pakai:</strong> Klik balon pin kecamatan &rarr; Pilih jenis properti &amp; kelas harga (1 / 2 / 3) &rarr; Klik <em>Info Detail</em>.</span>
+            </div>
+            <div class="hs-webgis-quick-jump" id="hs-kecamatan-quick-chips">
+              <!-- Chip kecamatan terisi otomatis oleh beranda.js -->
+            </div>
+          </div>
+
+          <div id="hs-webgis-a-map" class="hs-webgis-map-canvas" role="region" aria-label="Peta Interaktif Price Analyzer Kecamatan"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. PROPERTI PILIHAN — FLASH SALE PROMO 24 JAM
+         ==================================================================== -->
+    <section class="hs-listings-section hs-flashsale-section" aria-label="Properti Pilihan Flash Sale 24 Jam">
+      <div class="hs-container">
+        <div class="hs-flashsale-header">
+          <div class="hs-flashsale-title-wrap">
+            <div class="hs-flashsale-badge-row">
+              <span class="hs-flash-tag">⚡ FLASH SALE PROMO</span>
+              <div class="hs-countdown-box" aria-label="Sisa waktu promo 24 jam">
+                <span>Berakhir dalam:</span>
+                <strong id="hs-flashsale-timer">23 : 59 : 59</strong>
+              </div>
+            </div>
+            <h2>Properti Pilihan Berlabel Promo</h2>
+            <p>Penawaran terbatas 24 jam dengan harga spesial dan verifikasi spasial aktif.</p>
+          </div>
+
+          <!-- Filter Jenis Properti Promo & Filter Provinsi -->
+          <div class="hs-filter-controls">
+            <div class="hs-select-group">
+              <label for="hs-promo-type-filter">Jenis Properti Promo</label>
+              <select id="hs-promo-type-filter" class="hs-select-input">
+                <option value="all">Semua Jenis Properti</option>
+                <option value="rumah">Rumah Tapak</option>
+                <option value="lahan">Lahan / Kavling</option>
+                <option value="ruko">Ruko &amp; Komersial</option>
+                <option value="kos">Kos &amp; Kontrakan</option>
+                <option value="apartemen">Apartemen</option>
+              </select>
+            </div>
+
+            <div class="hs-select-group">
+              <label for="hs-promo-prov-filter">Wilayah Provinsi</label>
+              <select id="hs-promo-prov-filter" class="hs-select-input hs-province-select">
+                <option value="all">Semua Provinsi (Indonesia)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="hs-listings-grid" id="hs-promo-listings-grid">
+          <div class="hs-loading-placeholder">Memuat daftar properti promo...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. PROPERTI UNGGULAN — SEGMEN PRIORITAS (BERBAYAR)
+         ==================================================================== -->
+    <section class="hs-listings-section hs-priority-section" aria-label="Properti Unggulan Segmen Prioritas">
+      <div class="hs-container">
+        <div class="hs-section-head">
+          <div>
+            <span class="hs-eyebrow">👑 SEGMEN PRIORITAS &bull; MITRA PENGEMBANG &amp; PEMILIK TERVERIFIKASI</span>
+            <h2>Properti Unggulan Pilihan</h2>
+            <p>
+              Etalase prioritas dari mitra pengembang dan pemilik aset terverifikasi. Penempatan iklan tidak memengaruhi skor objektif algoritma lingkungan.
+            </p>
+          </div>
+
+          <div class="hs-filter-controls">
+            <div class="hs-select-group">
+              <label for="hs-priority-prov-filter">Filter Provinsi Unggulan</label>
+              <select id="hs-priority-prov-filter" class="hs-select-input hs-province-select">
+                <option value="all">Semua Provinsi (Indonesia)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="hs-listings-grid" id="hs-priority-listings-grid">
+          <div class="hs-loading-placeholder">Memuat properti unggulan prioritas...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. 4 ALASAN UTAMA MENGGUNAKAN HUNISCOPE AI
+         ==================================================================== -->
+    <section class="hs-reasons-section" aria-label="4 Alasan Menggunakan HuniScope AI">
+      <div class="hs-container">
+        <div class="hs-section-head center">
+          <span class="hs-eyebrow">KENAPA MEMILIH HUNISCOPE AI?</span>
+          <h2>4 Alasan Utama Membeli &amp; Memasarkan di HuniScope</h2>
+          <p>Menghubungkan data sains kebumian, transparansi harga pasar, dan perlindungan privasi dalam satu ekosistem.</p>
+        </div>
+
+        <div class="hs-reasons-grid">
+          <article class="hs-reason-card">
+            <div class="hs-reason-num">01</div>
+            <div class="hs-reason-icon">🛰️</div>
+            <h3>11 Modul Spasial &amp; Sains Atmosfer</h3>
+            <p>
+              Setiap aset dievaluasi menggunakan parameter ilmiah mulai dari kerentanan genangan, suhu permukaan mikro, kepadatan vegetasi, hingga jarak ke fasilitas publik vital.
+            </p>
+          </article>
+
+          <article class="hs-reason-card">
+            <div class="hs-reason-num">02</div>
+            <div class="hs-reason-icon">⚖️</div>
+            <h3>Algorithmic Integrity (Anti-Manipulasi)</h3>
+            <p>
+              Pemasangan iklan prioritas hanya meningkatkan visibilitas etalase, tanpa pernah mengubah skor kebencanaan maupun kualitas lingkungan yang dihitung murni oleh algoritma.
+            </p>
+          </article>
+
+          <article class="hs-reason-card">
+            <div class="hs-reason-num">03</div>
+            <div class="hs-reason-icon">⬡</div>
+            <h3>Privasi Grid Heksagonal H3</h3>
+            <p>
+              Koordinat persil penjual tidak diumbar secara bebas. Peta menampilkan area dalam 1 sel heksagon H3 sehingga privasi pemilik aman sebelum jadwal survei resmi.
+            </p>
+          </article>
+
+          <article class="hs-reason-card">
+            <div class="hs-reason-num">04</div>
+            <div class="hs-reason-icon">📊</div>
+            <h3>Price Analyzer &amp; KPR Terpadu</h3>
+            <p>
+              Bandingkan kewajaran harga berdasarkan klaster harga kecamatan (Kelas 1, 2, 3) sekaligus hitung simulasi cicilan KPR sebelum mengajukan penawaran.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         7. TESTIMONI PENGGUNA & MITRA (2 PT, 1 PELANGGAN, 1 PEMILIK TUNGGAL)
+         ==================================================================== -->
+    <section class="hs-testimoni-section" aria-label="Testimoni Pengguna dan Mitra">
+      <div class="hs-container">
+        <div class="hs-section-head center">
+          <span class="hs-eyebrow">KEPERCAYAAN EKOSISTEM</span>
+          <h2>Kata Mereka Tentang HuniScope AI</h2>
+          <p>Pengalaman nyata dari pengembang korporasi (PT), pembeli rumah, dan pemilik aset tunggal.</p>
+        </div>
+
+        <div class="hs-testimoni-grid" id="hs-testimoni-grid">
+          <div class="hs-loading-placeholder">Memuat testimoni mitra &amp; pelanggan...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         8. BOX AJAKAN KERJA SAMA & LAYANAN INSPEKTOR GEOSPASIAL AI
+         ==================================================================== -->
+    <section class="hs-cta-partner-section" aria-label="Ajakan Kerja Sama dan Layanan Inspektor AI">
+      <div class="hs-container">
+        <div class="hs-partner-banner">
+          <div class="hs-partner-text">
+            <span class="hs-banner-tag">🤝 KEMITRAAN &amp; AUDIT SPASIAL AI</span>
+            <h2>Pasarkan Properti Anda atau Uji Kelayakan Lahan dengan Inspektor Geospasial AI</h2>
+            <p>
+              Jadilah bagian dari jaringan pengembang dan pemilik properti transparan di <strong>huniscope.id</strong>. Dapatkan laporan <em>Huniscope Fingerprint</em> untuk memperkuat nilai jual proyek Anda atau pelajari syarat kerja sama pemasaran kami.
+            </p>
+          </div>
+          <div class="hs-partner-actions">
+            <a href="../../pages/layanan/index.html" class="hs-btn-emerald">
+              🛰️ Coba Layanan Inspektor AI
+            </a>
+            <a href="../../pages/kerja-sama/index.html" class="hs-btn-outline-light">
+              📋 Lihat Ketentuan Kerja Sama
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         9. SEGMEN TERAKHIR: LAYANAN PENGADUAN & CS WHATSAPP ADMIN
+         ==================================================================== -->
+    <section class="hs-cs-section" aria-label="Layanan Pengaduan dan CS WhatsApp Admin">
+      <div class="hs-container">
+        <div class="hs-cs-card">
+          <div class="hs-cs-info">
+            <span class="hs-cs-badge">💬 PUSAT BANTUAN &amp; PENGADUAN</span>
+            <h3>Ada Pertanyaan Seputar Produk, Data Spasial, atau Kendala Aset?</h3>
+            <p>
+              Tim Customer Service &amp; Admin <strong>HuniScope AI</strong> (Panakkukang, Makassar) siap membantu Anda memverifikasi informasi listing, konsultasi inspeksi lahan, maupun pengaduan layanan.
+            </p>
+          </div>
+          <div class="hs-cs-action">
+            <a
+              href="https://wa.me/628119944511"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hs-btn-wa-cs"
+              id="hs-cs-wa-btn"
+            >
+              <span>💬 Hubungi CS WhatsApp Admin</span>
+              <small>+62 811-9944-511</small>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- GLOBAL FOOTER -->
+  <div id="hs-global-footer"></div>
+
+  <script src="../../shared/js/config.js"></script>
+  <script src="../../shared/js/auth-guard.js"></script>
+  <script src="../../shared/js/header.js"></script>
+  <script src="../../shared/js/footer.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="./beranda.js"></script>
+</body>
+</html>
