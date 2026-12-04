@@ -1,0 +1,996 @@
+/* ==========================================================================
+   HUNISCOPE AI — ISOLATED WEBGIS TYPE B (INSPEKSI LAHAN) STYLES
+   Theme: Hijau Emerald & Navy Dongker (Full-Screen GIS Workstation)
+   ========================================================================== */
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* ==========================================================================
+   1. FULL-SCREEN GIS WORKSPACE CONTAINER
+   ========================================================================== */
+.hs-gis-workspace {
+  display: flex;
+  width: 100%;
+  height: calc(100vh - 68px);
+  min-height: 620px;
+  background: #040f22;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ==========================================================================
+   2. PANEL KIRI: KATALOG 5 PILAR, 11 MODUL & 51 LAYER
+   ========================================================================== */
+.hs-gis-sidebar {
+  width: 390px;
+  max-width: 90vw;
+  height: 100%;
+  background: #ffffff;
+  border-right: 1px solid var(--hs-border);
+  display: flex;
+  flex-direction: column;
+  z-index: 500;
+  box-shadow: 6px 0 24px rgba(4, 15, 34, 0.14);
+  transition: margin-left 0.22s ease;
+  flex-shrink: 0;
+}
+
+.hs-gis-sidebar.collapsed {
+  margin-left: -390px;
+}
+
+.hs-sidebar-top {
+  background: linear-gradient(135deg, #040f22 0%, #0b2852 60%, #065f46 100%);
+  color: #ffffff;
+  padding: 16px 16px 14px;
+  border-bottom: 2px solid var(--hs-emerald);
+}
+
+.hs-sidebar-badge-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.hs-gis-badge {
+  font-size: 0.67rem;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  background: rgba(5, 16, 33, 0.65);
+  border: 1px solid rgba(110, 231, 183, 0.48);
+  color: #6ee7b7;
+  padding: 3px 9px;
+  border-radius: 99px;
+}
+
+.hs-icon-btn {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.hs-icon-btn:hover {
+  background: rgba(16, 185, 129, 0.3);
+}
+
+.hs-sidebar-top h1 {
+  font-size: 1.12rem;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.hs-sidebar-top p {
+  font-size: 0.76rem;
+  color: #d1fae5;
+  line-height: 1.45;
+  margin-bottom: 10px;
+}
+
+.hs-layer-search-box input {
+  width: 100%;
+  padding: 8px 11px;
+  border-radius: 9px;
+  border: 1px solid rgba(110, 231, 183, 0.45);
+  background: rgba(255, 255, 255, 0.96);
+  color: var(--hs-navy-dark);
+  font-family: inherit;
+  font-size: 0.79rem;
+  font-weight: 600;
+}
+
+.hs-layer-search-box input:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.3);
+}
+
+/* Tree Accordion Layer */
+.hs-layer-tree {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+  background: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hs-pillar-group {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(6, 21, 45, 0.04);
+}
+
+.hs-pillar-header {
+  width: 100%;
+  background: #f1f5f9;
+  border: none;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  cursor: pointer;
+  text-align: left;
+}
+
+.hs-pillar-header:hover {
+  background: #ecfdf5;
+}
+
+.hs-pillar-count {
+  font-size: 0.68rem;
+  font-weight: 800;
+  background: #071933;
+  color: #6ee7b7;
+  padding: 2px 7px;
+  border-radius: 99px;
+  white-space: nowrap;
+}
+
+.hs-pillar-body {
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.hs-module-block {
+  border-left: 3px solid var(--hs-emerald);
+  padding-left: 9px;
+}
+
+.hs-module-title {
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: var(--hs-emerald-dark);
+  margin-bottom: 5px;
+}
+
+.hs-layer-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hs-layer-item {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 7px 9px;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--hs-text);
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.hs-layer-item:hover {
+  border-color: var(--hs-emerald);
+  background: #f0fdf4;
+}
+
+.hs-layer-item.active {
+  background: linear-gradient(135deg, #0a1f3d 0%, #059669 100%);
+  border-color: #059669;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.hs-layer-radio {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid #94a3b8;
+  margin-top: 2px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hs-layer-item.active .hs-layer-radio {
+  border-color: #6ee7b7;
+  background: #34d399;
+}
+
+.hs-sidebar-footer {
+  padding: 11px 12px;
+  background: #ffffff;
+  border-top: 1px solid var(--hs-border);
+  display: grid;
+  grid-template-columns: 1.25fr 0.85fr;
+  gap: 8px;
+}
+
+.hs-btn-inspect-now {
+  background: linear-gradient(135deg, #10b981 0%, #046c4e 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 9px;
+  padding: 9px 10px;
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.hs-btn-print-gis {
+  background: #071933;
+  color: #6ee7b7;
+  border: none;
+  border-radius: 9px;
+  padding: 9px 10px;
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ==========================================================================
+   3. KANVAS PETA UTAMA & AKSESORIS GIS
+   ========================================================================== */
+.hs-gis-map-stage {
+  flex: 1;
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+}
+
+#hs-inspector-map {
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.hs-expand-sidebar-btn {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 450;
+  background: #071933;
+  color: #6ee7b7;
+  border: 1.5px solid var(--hs-emerald);
+  border-radius: 10px;
+  padding: 9px 13px;
+  font-family: inherit;
+  font-size: 0.79rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(4, 15, 34, 0.28);
+}
+
+/* Banner Judul Peta Dinamis + Teks Konsolidasi Wajib */
+.hs-map-title-banner {
+  position: absolute;
+  top: 14px;
+  left: 52px;
+  right: 360px;
+  z-index: 420;
+  background: rgba(6, 21, 45, 0.92);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(110, 231, 183, 0.45);
+  border-left: 5px solid var(--hs-emerald);
+  border-radius: 14px;
+  padding: 12px 16px;
+  color: #ffffff;
+  box-shadow: 0 12px 28px rgba(4, 15, 34, 0.32);
+}
+
+.hs-banner-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+.hs-active-pillar-pill {
+  font-size: 0.69rem;
+  font-weight: 800;
+  color: #6ee7b7;
+}
+
+.hs-sim-mode-pill {
+  font-size: 0.64rem;
+  font-weight: 800;
+  background: rgba(251, 191, 36, 0.2);
+  border: 1px solid rgba(251, 191, 36, 0.55);
+  color: #fde68a;
+  padding: 2px 7px;
+  border-radius: 5px;
+}
+
+.hs-map-title-banner h2 {
+  font-size: 1.04rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 5px;
+  line-height: 1.25;
+}
+
+.hs-consolidation-notice {
+  font-size: 0.75rem;
+  color: #e2e8f0;
+  line-height: 1.48;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 6px 10px;
+  border: 1px dashed rgba(110, 231, 183, 0.35);
+}
+
+/* Toolbar Kanan Atas */
+.hs-gis-top-tools {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 332px;
+  z-index: 420;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hs-tool-card {
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(6px);
+  border: 1px solid var(--hs-border);
+  border-radius: 11px;
+  padding: 8px 10px;
+  box-shadow: 0 6px 18px rgba(4, 15, 34, 0.14);
+}
+
+.hs-tool-card label {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  margin-bottom: 4px;
+}
+
+.hs-gis-select {
+  width: 100%;
+  padding: 6px 8px;
+  font-family: inherit;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--hs-navy-dark);
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+}
+
+.hs-coord-form {
+  display: flex;
+  gap: 6px;
+}
+
+.hs-coord-form input {
+  flex: 1;
+  padding: 6px 9px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background: #f8fafc;
+  color: var(--hs-navy-dark);
+}
+
+.hs-coord-form button {
+  background: linear-gradient(135deg, #0a1f3d 0%, #059669 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  padding: 6px 11px;
+  font-family: inherit;
+  font-size: 0.74rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.hs-tool-btn-group {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.hs-tool-btn {
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid var(--hs-border);
+  color: var(--hs-navy-dark);
+  font-family: inherit;
+  font-size: 0.71rem;
+  font-weight: 800;
+  padding: 7px 6px;
+  border-radius: 9px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(4, 15, 34, 0.12);
+}
+
+.hs-tool-btn.active {
+  background: #065f46;
+  color: #6ee7b7;
+  border-color: #059669;
+}
+
+/* Crosshair Tengah Peta */
+.hs-map-crosshair {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 350;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: rgba(6, 95, 70, 0.65);
+  pointer-events: none;
+  text-shadow: 0 0 4px #ffffff;
+}
+
+/* Legenda Kiri Bawah */
+.hs-gis-legend-card {
+  position: absolute;
+  bottom: 24px;
+  left: 14px;
+  width: 295px;
+  z-index: 410;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(6px);
+  border: 1px solid var(--hs-border);
+  border-top: 3px solid var(--hs-emerald);
+  border-radius: 12px;
+  padding: 10px 12px;
+  box-shadow: 0 8px 20px rgba(4, 15, 34, 0.16);
+}
+
+.hs-legend-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 0.72rem;
+  color: var(--hs-navy-dark);
+  margin-bottom: 6px;
+}
+
+.hs-legend-header span {
+  font-size: 0.66rem;
+  font-weight: 700;
+  color: var(--hs-emerald-dark);
+  max-width: 120px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hs-legend-gradient {
+  height: 9px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, #ef4444 0%, #f59e0b 50%, #10b981 100%);
+  margin-bottom: 4px;
+}
+
+.hs-legend-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--hs-muted);
+  margin-bottom: 6px;
+}
+
+.hs-legend-tip {
+  font-size: 0.69rem;
+  color: var(--hs-text);
+  line-height: 1.4;
+  padding-top: 6px;
+  border-top: 1px dashed #cbd5e1;
+}
+
+/* Telemetry Bar Kanan Bawah */
+.hs-gis-telemetry-bar {
+  position: absolute;
+  bottom: 24px;
+  right: 14px;
+  z-index: 410;
+  background: rgba(4, 15, 34, 0.9);
+  border: 1px solid rgba(110, 231, 183, 0.4);
+  color: #6ee7b7;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.71rem;
+  font-weight: 700;
+  padding: 7px 12px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hs-tele-sep {
+  color: rgba(255, 255, 255, 0.25);
+}
+
+/* ==========================================================================
+   4. POP-UP JENDELA ANALISA PROFIL GEOSPASIAL (51 INDIKATOR + MAKNA DATA)
+   ========================================================================== */
+.hs-report-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(4, 15, 34, 0.78);
+  backdrop-filter: blur(5px);
+  z-index: 2500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+
+.hs-report-modal {
+  background: #ffffff;
+  width: 100%;
+  max-width: 1120px;
+  max-height: 92vh;
+  border-radius: 20px;
+  border: 1px solid rgba(110, 231, 183, 0.45);
+  box-shadow: 0 26px 60px rgba(4, 15, 34, 0.45);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.hs-rep-header {
+  background: linear-gradient(128deg, #040f22 0%, #0b2852 55%, #065f46 100%);
+  color: #ffffff;
+  padding: 18px 22px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  border-bottom: 3px solid var(--hs-emerald);
+}
+
+.hs-rep-badges {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+
+.hs-rep-badge-main {
+  font-size: 0.69rem;
+  font-weight: 800;
+  background: rgba(5, 16, 33, 0.6);
+  border: 1px solid rgba(110, 231, 183, 0.5);
+  color: #6ee7b7;
+  padding: 3px 9px;
+  border-radius: 99px;
+}
+
+.hs-rep-badge-sim {
+  font-size: 0.67rem;
+  font-weight: 800;
+  background: #fbbf24;
+  color: #04151f;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.hs-rep-header h3 {
+  font-size: 1.24rem;
+  font-weight: 800;
+  margin-bottom: 3px;
+}
+
+.hs-rep-sub {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.75rem;
+  color: #cbd5e1;
+}
+
+.hs-rep-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hs-btn-reroll {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(110, 231, 183, 0.5);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 8px 12px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.hs-btn-reroll:hover {
+  background: rgba(16, 185, 129, 0.28);
+}
+
+.hs-btn-rep-print {
+  background: #ffffff;
+  color: var(--hs-navy-dark);
+  border: none;
+  font-family: inherit;
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 8px 12px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.hs-btn-rep-close {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  border: none;
+  font-size: 1.15rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+/* Strip Ringkasan Skor 5 Pilar + Valuasi */
+.hs-rep-summary-strip {
+  background: #f1f5f9;
+  border-bottom: 1px solid #cbd5e1;
+  padding: 12px 22px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+}
+
+.hs-sum-kpi {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-top: 3px solid var(--hs-emerald);
+  border-radius: 10px;
+  padding: 8px 10px;
+}
+
+.hs-sum-kpi.navy {
+  border-top-color: var(--hs-navy-dark);
+}
+
+.hs-sum-kpi small {
+  display: block;
+  font-size: 0.67rem;
+  font-weight: 700;
+  color: var(--hs-muted);
+  margin-bottom: 2px;
+}
+
+.hs-sum-kpi strong {
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+}
+
+/* Tabs Bar di Modal */
+.hs-rep-tabs-bar {
+  padding: 11px 22px;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hs-rep-pillar-tabs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.hs-rep-tab {
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  color: var(--hs-navy-dark);
+  font-family: inherit;
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.hs-rep-tab.active {
+  background: linear-gradient(135deg, #0a1f3d 0%, #059669 100%);
+  color: #ffffff;
+  border-color: #059669;
+}
+
+.hs-rep-search {
+  padding: 6px 11px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.77rem;
+  min-width: 220px;
+}
+
+.hs-rep-search:focus {
+  outline: none;
+  border-color: var(--hs-emerald);
+}
+
+/* Body Indikator & Definisi Makna Data */
+.hs-rep-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 18px 22px;
+  background: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.hs-rep-pillar-section {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(6, 21, 45, 0.04);
+}
+
+.hs-rep-pillar-banner {
+  background: linear-gradient(90deg, #071933 0%, #0b2c52 65%, #065f46 100%);
+  color: #ffffff;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.hs-rep-pillar-banner span {
+  font-size: 0.74rem;
+  background: rgba(255, 255, 255, 0.16);
+  padding: 2px 9px;
+  border-radius: 99px;
+  color: #6ee7b7;
+}
+
+.hs-rep-mod-group {
+  padding: 12px 15px;
+  border-bottom: 1px solid #eef2f6;
+}
+
+.hs-rep-mod-group:last-child {
+  border-bottom: none;
+}
+
+.hs-rep-mod-name {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--hs-emerald-dark);
+  margin-bottom: 10px;
+}
+
+.hs-param-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.hs-param-item {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hs-param-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.hs-param-name {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--hs-navy-dark);
+  line-height: 1.35;
+}
+
+.hs-param-score-pill {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 7px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.hs-param-score-pill.high {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.hs-param-score-pill.mid {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.hs-param-score-pill.low {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.hs-param-bar-bg {
+  width: 100%;
+  height: 6px;
+  background: #e2e8f0;
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.hs-param-bar-fill {
+  height: 100%;
+  border-radius: 99px;
+}
+
+.hs-param-meaning {
+  font-size: 0.75rem;
+  color: var(--hs-text);
+  line-height: 1.48;
+}
+
+.hs-param-meaning strong {
+  color: var(--hs-navy-dark);
+}
+
+/* Footer Modal */
+.hs-rep-footer {
+  background: #ffffff;
+  border-top: 1px solid #cbd5e1;
+  padding: 12px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.hs-rep-disclaimer {
+  font-size: 0.74rem;
+  color: var(--hs-muted);
+  max-width: 720px;
+  line-height: 1.45;
+}
+
+.hs-btn-wa-audit {
+  background: linear-gradient(135deg, #10b981 0%, #046c4e 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   RESPONSIVE & PRINT
+   ========================================================================== */
+@media (max-width: 1120px) {
+  .hs-map-title-banner {
+    right: 14px;
+  }
+
+  .hs-gis-top-tools {
+    top: auto;
+    bottom: 68px;
+    right: 14px;
+    width: 290px;
+  }
+
+  .hs-rep-summary-strip {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 780px) {
+  .hs-gis-sidebar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+  }
+
+  .hs-param-cards-grid,
+  .hs-rep-summary-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .hs-gis-legend-card {
+    display: none;
+  }
+}
+
+@media print {
+  #hs-global-header,
+  .hs-gis-sidebar,
+  .hs-gis-top-tools,
+  .hs-rep-header-actions,
+  .hs-rep-tabs-bar,
+  .hs-rep-footer {
+    display: none !important;
+  }
+
+  .hs-report-backdrop {
+    position: static;
+    background: none;
+    padding: 0;
+  }
+
+  .hs-report-modal {
+    max-height: none;
+    box-shadow: none;
+    border: none;
+  }
+}
