@@ -1,0 +1,41 @@
+{
+  "slug": "konektivitas-simpul-transit-vs-zona-penyangga-hunian",
+  "title": "Menimbang Kedekatan Simpul Transit (TOD) vs. Zona Penyangga Industri & TPA",
+  "category": "News & Analisis",
+  "pillar": "Pilar 3: Konektivitas",
+  "date": "2026-11-28",
+  "readTime": "6 menit baca",
+  "author": "Tim Analisis Perkotaan HuniScope AI",
+  "coverImage": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1200&q=80",
+  "summary": "Akses cepat ke stasiun dan fasilitas publik memang mendongkrak nilai properti, tetapi jarak aman dari pabrik berat, TPA, dan kebisingan malam tetap wajib dihitung.",
+  "tags": ["Konektivitas", "Transit TOD", "Zona Penyangga", "Fasilitas Publik"],
+  "sections": [
+    {
+      "heading": "Paradoks Lokasi Strategis: Dekat Akses, Tetapi Terlalu Dekat Gangguan",
+      "paragraphs": [
+        "Dalam dunia properti, istilah *strategis* sering kali hanya dimaknai sebagai kedekatan dengan pintu tol atau stasiun komuter. Padahal, kawasan yang berada di koridor logistik utama juga berpotensi beririsan dengan **zona industri berat**, jalur truk kontainer 24 jam, atau area pemrosesan sampah.",
+        "Analisis spasial modern memisahkan dua dimensi ini secara tegas: **tarikan positif fasilitas (Accessibility Attraction)** dan **jarak aman gangguan lingkungan (Buffer Decay)**."
+      ]
+    },
+    {
+      "heading": "Menyeimbangkan Daya Tarik Layanan Dasar & Ketenangan Kawasan",
+      "paragraphs": [
+        "Pada Pilar 3 HuniScope AI, kelayakan lokasi hunian maupun komersial dinilai dari keseimbangan antara kemudahan mobilitas harian dan kenyamanan bertetangga:"
+      ],
+      "bullets": [
+        "**Simpul Transit Utama & Lokal (05A & 05B):** Mengukur konektivitas jaringan jalan menuju stasiun KRL/MRT/LRT, terminal, serta halte bus pengumpan.",
+        "**Layanan Pendidikan & Kesehatan Darurat:** Jarak tempuh ke sekolah dasar–menengah, kampus, puskesmas, hingga Rumah Sakit dengan IGD 24 jam.",
+        "**Decay Jarak TPA, Pabrik & Tambang:** Semakin jauh tapak dari sumber bau lindi TPA, kebisingan mesin industri, dan lalu lintas truk berat, semakin tinggi skor ketenangan kawasannya.",
+        "**Vitalitas Ruang Ketiga:** Ketersediaan taman komunitas, sarana olahraga, pusat belanja kebutuhan pokok, dan ruang kuliner sebagai indikator daya hidup lingkungan."
+      ],
+      "quote": "Properti dengan nilai sewa dan jual kembali paling stabil berada pada 'zona manis' (sweet spot): 5–15 menit dari simpul transit utama, namun berada di luar radius kebisingan dan polusi zona industri."
+    },
+    {
+      "heading": "Panduan Cepat Cek Radius Lingkungan",
+      "paragraphs": [
+        "Gunakan fitur **Ukur Jarak** di kanvas peta WebGIS HuniScope untuk menarik garis lurus maupun mengecek sel heksagon H3 di sekitar kavling incaran Anda terhadap stasiun terdekat, rumah sakit rujukan, serta batas kawasan industri."
+      ],
+      "callout": "Tips Investor Kos & Kontrakan: Kombinasikan skor tinggi pada indikator Akses Pendidikan Tinggi (01E) dengan Akses Transit Lokal (05B) untuk menemukan kantong permintaan sewa dengan tingkat okupansi tertinggi."
+    }
+  ]
+}
