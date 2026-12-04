@@ -403,6 +403,9 @@
     }
   ];
 
+  // Menyimpan status buka/tutup accordion pilar agar tetap stabil saat scroll & klik layer
+  const openPillarsState = new Set(["pilar5", "pilar1", "pilar4"]);
+
   let activeLayer = {
     pillarId: "pilar5",
     pillarTitle: "Pilar 5: Mitigasi Bencana",
@@ -448,7 +451,7 @@
     return `89${latPart.slice(0, 4)}${lngPart.slice(0, 4)}ffff`;
   }
 
-  // Membuat poligon heksagon H3 (~174m radius) di sekitar titik klik
+  // Membuat poligon heksagon H3 (~185m radius) di sekitar titik klik
   function buildHexagonVertices(lat, lng, radiusMeters = 185) {
     const coords = [];
     const latRad = (lat * Math.PI) / 180;
@@ -469,10 +472,11 @@
     const treeContainer = document.getElementById("hs-layer-tree");
     if (!treeContainer) return;
 
+    const prevScrollTop = treeContainer.scrollTop;
     const q = searchQuery.trim().toLowerCase();
     treeContainer.innerHTML = "";
 
-    SPATIAL_HIERARCHY.forEach((pillar, pIdx) => {
+    SPATIAL_HIERARCHY.forEach((pillar) => {
       let totalMatchedInPillar = 0;
 
       const modulesHtml = pillar.modules
@@ -517,16 +521,19 @@
 
       if (totalMatchedInPillar === 0) return;
 
+      const isOpen = Boolean(q) || openPillarsState.has(pillar.pillarId);
       const groupEl = document.createElement("div");
-      groupEl.className = "hs-pillar-group";
-      const isExpandedByDefault = Boolean(q) || pIdx === 4 || pIdx === 0 || pIdx === 3;
+      groupEl.className = `hs-pillar-group ${isOpen ? "is-open" : ""}`;
 
       groupEl.innerHTML = `
-        <button type="button" class="hs-pillar-header">
-          <span>${escapeHtml(pillar.pillarTitle)}</span>
+        <button type="button" class="hs-pillar-header" aria-expanded="${isOpen}">
+          <span class="hs-pillar-header-left">
+            <span class="hs-pillar-chevron">▶</span>
+            <span>${escapeHtml(pillar.pillarTitle)}</span>
+          </span>
           <span class="hs-pillar-count">${totalMatchedInPillar} Layer</span>
         </button>
-        <div class="hs-pillar-body" ${isExpandedByDefault ? "" : "hidden"}>
+        <div class="hs-pillar-body" ${isOpen ? "" : "hidden"}>
           ${modulesHtml}
         </div>
       `;
@@ -534,7 +541,16 @@
       const headerBtn = groupEl.querySelector(".hs-pillar-header");
       const bodyDiv = groupEl.querySelector(".hs-pillar-body");
       headerBtn?.addEventListener("click", () => {
-        if (bodyDiv) bodyDiv.hidden = !bodyDiv.hidden;
+        if (!bodyDiv) return;
+        const willOpen = bodyDiv.hidden;
+        bodyDiv.hidden = !willOpen;
+        groupEl.classList.toggle("is-open", willOpen);
+        headerBtn.setAttribute("aria-expanded", String(willOpen));
+        if (willOpen) {
+          openPillarsState.add(pillar.pillarId);
+        } else {
+          openPillarsState.delete(pillar.pillarId);
+        }
       });
 
       groupEl.querySelectorAll(".hs-layer-item").forEach((btn) => {
@@ -545,6 +561,16 @@
 
       treeContainer.appendChild(groupEl);
     });
+
+    if (!treeContainer.children.length) {
+      treeContainer.innerHTML = `
+        <div style="text-align:center; padding:28px 14px; color:#64748b; font-size:0.8rem;">
+          Layer tidak ditemukan untuk kata kunci <strong>"${escapeHtml(searchQuery)}"</strong>.
+        </div>
+      `;
+    }
+
+    treeContainer.scrollTop = prevScrollTop;
   }
 
   function selectActiveLayer(layerId) {
@@ -552,6 +578,7 @@
       for (const mod of pillar.modules) {
         const found = mod.layers.find((l) => l.id === layerId);
         if (found) {
+          openPillarsState.add(pillar.pillarId);
           activeLayer = {
             pillarId: pillar.pillarId,
             pillarTitle: pillar.pillarTitle,
@@ -561,7 +588,6 @@
             meaning: found.meaning
           };
 
-          // Update Judul Peta Dinamis & Legenda
           const pillEl = document.getElementById("hs-active-pillar-pill");
           const titleEl = document.getElementById("hs-dynamic-map-title");
           const legShortEl = document.getElementById("hs-legend-layer-short");
@@ -598,16 +624,13 @@
       zoomControl: false
     });
 
-    // Zoom control diposisikan rapi di kiri tengah agar tidak tertabrak banner atas
     L.control.zoom({ position: "bottomleft" }).addTo(map);
 
-    // OSM Basemap Polos sesuai spesifikasi
     L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 19,
       attribution: "&copy; OpenStreetMap Contributors | HuniScope AI Inspector"
     }).addTo(map);
 
-    // Update Telemetry Koordinat saat kursor bergerak
     map.on("mousemove", (e) => {
       const lat = e.latlng.lat.toFixed(5);
       const lng = e.latlng.lng.toFixed(5);
@@ -618,7 +641,6 @@
       if (h3El) h3El.textContent = `H3 Cell: ${h3Id}`;
     });
 
-    // Klik pada Peta OSM -> Ukur jarak ATAU Ekstrak Data Random 0-100 & Buka Modal
     map.on("click", (e) => {
       if (isMeasureMode) {
         handleMeasureClick(e.latlng);
@@ -667,19 +689,21 @@
   }
 
   function clearMapOverlays() {
-    if (inspectMarker) {
+    if (inspectMarker && map) {
       map.removeLayer(inspectMarker);
       inspectMarker = null;
     }
-    if (h3Polygon) {
+    if (h3Polygon && map) {
       map.removeLayer(h3Polygon);
       h3Polygon = null;
     }
-    if (measureLine) {
+    if (measureLine && map) {
       map.removeLayer(measureLine);
       measureLine = null;
     }
-    measureMarkers.forEach((m) => map.removeLayer(m));
+    if (map) {
+      measureMarkers.forEach((m) => map.removeLayer(m));
+    }
     measureMarkers = [];
     measurePoints = [];
 
@@ -699,7 +723,6 @@
 
       const modulesResult = pillar.modules.map((mod) => {
         const layersResult = mod.layers.map((lyr) => {
-          // Nilai acak bebas 0 - 100 sesuai permintaan user
           const score = Math.floor(Math.random() * 101);
           sum += score;
           count += 1;
@@ -749,7 +772,6 @@
         Math.max(1, Object.keys(pillarScores).length)
     );
 
-    // Simulasi estimasi harga lahan (Rp/m²) berdasarkan kawasan koordinat (Jakarta vs Makassar)
     const isJakarta = lat < -5.8 && lat > -6.5 && lng > 106.5 && lng < 107.1;
     const baseLandPrice = isJakarta
       ? 14_500_000 + Math.floor(Math.random() * 18_000_000)
@@ -786,6 +808,13 @@
       });
 
       inspectMarker = L.marker([lat, lng], { icon: pinIcon }).addTo(map);
+      inspectMarker.bindTooltip(`H3: ${h3Index} (Klik untuk buka laporan)`, {
+        direction: "top",
+        offset: [0, -12]
+      });
+      inspectMarker.on("click", () => {
+        if (lastSimulationData) openReportModal(lastSimulationData);
+      });
 
       if (isH3Visible) {
         h3Polygon = L.polygon(buildHexagonVertices(lat, lng, 185), {
@@ -798,7 +827,17 @@
     }
 
     lastSimulationData = generateRandomSimulation(lat, lng);
+
+    const reopenBtn = document.getElementById("hs-btn-reopen-report");
+    if (reopenBtn) reopenBtn.hidden = false;
+
     openReportModal(lastSimulationData);
+  }
+
+  function closeReportModal() {
+    const backdrop = document.getElementById("hs-report-backdrop");
+    if (backdrop) backdrop.hidden = true;
+    document.body.style.overflow = "";
   }
 
   function openReportModal(sim) {
@@ -810,7 +849,7 @@
       coordLabel.textContent = `Koordinat: ${sim.lat.toFixed(5)}, ${sim.lng.toFixed(5)} • Sel Heksagon H3: ${sim.h3Index} • Layer Fokus: ${activeLayer.name}`;
     }
 
-    // Ringkasan KPI Strip
+    // Ringkasan Lengkap: Skor Total + Semua 5 Pilar + Proyeksi Valuasi Tanah
     const stripEl = document.getElementById("hs-rep-summary-strip");
     if (stripEl) {
       stripEl.innerHTML = `
@@ -831,21 +870,26 @@
           <strong>${sim.pillarScores.pilar3} / 100</strong>
         </div>
         <div class="hs-sum-kpi">
+          <small>Pilar 4 (Cerdas Investasi)</small>
+          <strong>${sim.pillarScores.pilar4} / 100</strong>
+        </div>
+        <div class="hs-sum-kpi navy">
           <small>Pilar 5 (Mitigasi Bencana)</small>
           <strong>${sim.pillarScores.pilar5} / 100</strong>
         </div>
-        <div class="hs-sum-kpi navy">
+        <div class="hs-sum-kpi">
           <small>Est. Tanah &amp; CAGR 2100</small>
           <strong>Rp ${(sim.baseLandPrice / 1_000_000).toFixed(1)} Jt/m&sup2; (+${sim.cagrPct}%)</strong>
         </div>
       `;
     }
 
-    renderReportBody();
+    renderReportBody(true);
     backdrop.hidden = false;
+    document.body.style.overflow = "hidden";
   }
 
-  function renderReportBody() {
+  function renderReportBody(resetScroll = false) {
     const bodyEl = document.getElementById("hs-rep-body");
     if (!bodyEl || !lastSimulationData) return;
 
@@ -873,11 +917,15 @@
             if (!matchedLayers.length) return "";
 
             const cardsHtml = matchedLayers
-              .map(
-                (l) => `
-                  <article class="hs-param-item">
+              .map((l) => {
+                const isFocused = l.id === activeLayer.id;
+                return `
+                  <article class="hs-param-item ${isFocused ? "is-focused-layer" : ""}" data-param-id="${escapeHtml(l.id)}">
                     <div class="hs-param-top">
-                      <div class="hs-param-name">${escapeHtml(l.name)}</div>
+                      <div class="hs-param-name">
+                        ${isFocused ? `<span class="hs-focus-tag">⭐ Layer Fokus Peta</span> ` : ""}
+                        ${escapeHtml(l.name)}
+                      </div>
                       <span class="hs-param-score-pill ${l.tierClass}">
                         ${l.score} / 100 &bull; ${escapeHtml(l.statusText)}
                       </span>
@@ -889,8 +937,8 @@
                       <strong>Makna Data:</strong> ${escapeHtml(l.meaning)}
                     </p>
                   </article>
-                `
-              )
+                `;
+              })
               .join("");
 
             return `
@@ -919,45 +967,61 @@
     bodyEl.innerHTML =
       html ||
       `<div style="text-align:center; padding:32px; color:#64748b; font-size:0.86rem;">Tidak ada indikator yang cocok dengan kata kunci pencarian Anda.</div>`;
+
+    if (resetScroll) {
+      bodyEl.scrollTop = 0;
+    }
   }
 
   /* ========================================================================
      5. EVENT BINDINGS & BOOTSTRAP
      ======================================================================== */
   function bindEvents() {
-    // Pencarian Layer di Sidebar Kiri
     document.getElementById("hs-layer-search-input")?.addEventListener("input", (e) => {
       renderSidebarLayerTree(e.target.value);
     });
 
-    // Collapse / Expand Sidebar
+    const workspace = document.getElementById("hs-gis-workspace");
     const sidebar = document.getElementById("hs-gis-sidebar");
     const expandBtn = document.getElementById("hs-btn-expand-sidebar");
+
     document.getElementById("hs-btn-collapse-sidebar")?.addEventListener("click", () => {
       sidebar?.classList.add("collapsed");
+      workspace?.classList.add("sidebar-is-collapsed");
       if (expandBtn) expandBtn.hidden = false;
       setTimeout(() => map?.invalidateSize(), 250);
     });
 
     expandBtn?.addEventListener("click", () => {
       sidebar?.classList.remove("collapsed");
+      workspace?.classList.remove("sidebar-is-collapsed");
       expandBtn.hidden = true;
       setTimeout(() => map?.invalidateSize(), 250);
     });
 
-    // Ekstrak Titik Tengah Peta
+    // Toggle Ringkas / Penuh Banner Atas Peta
+    document.getElementById("hs-btn-toggle-banner")?.addEventListener("click", (e) => {
+      const banner = document.getElementById("hs-map-title-banner");
+      if (!banner) return;
+      const minimized = banner.classList.toggle("is-minimized");
+      e.currentTarget.textContent = minimized ? "Tampilkan Info" : "Ringkas";
+    });
+
+    // Buka Kembali Hasil Inspeksi Terakhir
+    document.getElementById("hs-btn-reopen-report")?.addEventListener("click", () => {
+      if (lastSimulationData) openReportModal(lastSimulationData);
+    });
+
     document.getElementById("hs-btn-inspect-center")?.addEventListener("click", () => {
       if (!map) return;
       const c = map.getCenter();
       inspectLocationAt(c.lat, c.lng);
     });
 
-    // Cetak Peta
     document.getElementById("hs-btn-print-map")?.addEventListener("click", () => {
       window.print();
     });
 
-    // Lompat Kawasan Preset
     document.getElementById("hs-jump-preset")?.addEventListener("change", (e) => {
       const [latStr, lngStr, zoomStr] = String(e.target.value).split(",");
       const lat = Number(latStr);
@@ -968,7 +1032,6 @@
       }
     });
 
-    // Form Lompat & Inspeksi Koordinat Manual
     document.getElementById("hs-coord-jump-form")?.addEventListener("submit", (e) => {
       e.preventDefault();
       const raw = document.getElementById("hs-coord-input")?.value || "";
@@ -981,7 +1044,6 @@
       }
     });
 
-    // Alat Ukur Jarak
     document.getElementById("hs-tool-measure")?.addEventListener("click", (e) => {
       isMeasureMode = !isMeasureMode;
       const btn = e.currentTarget;
@@ -989,7 +1051,6 @@
       btn.textContent = isMeasureMode ? "📏 Mengukur..." : "📏 Ukur Jarak";
     });
 
-    // Toggle Grid H3
     document.getElementById("hs-tool-h3")?.addEventListener("click", (e) => {
       isH3Visible = !isH3Visible;
       const btn = e.currentTarget;
@@ -997,28 +1058,32 @@
       btn.textContent = isH3Visible ? "⬡ Grid H3: ON" : "⬡ Grid H3: OFF";
       if (!isH3Visible && h3Polygon) {
         map?.removeLayer(h3Polygon);
+      } else if (isH3Visible && inspectMarker && map) {
+        const ll = inspectMarker.getLatLng();
+        if (h3Polygon) map.removeLayer(h3Polygon);
+        h3Polygon = L.polygon(buildHexagonVertices(ll.lat, ll.lng, 185), {
+          color: "#059669",
+          weight: 2,
+          fillColor: "#10b981",
+          fillOpacity: 0.16
+        }).addTo(map);
       }
     });
 
-    // Bersihkan Overlay
     document.getElementById("hs-tool-clear")?.addEventListener("click", clearMapOverlays);
 
-    // Kontrol Modal Laporan
-    document.getElementById("hs-btn-close-report")?.addEventListener("click", () => {
-      const backdrop = document.getElementById("hs-report-backdrop");
-      if (backdrop) backdrop.hidden = true;
-    });
+    document.getElementById("hs-btn-close-report")?.addEventListener("click", closeReportModal);
 
     document.getElementById("hs-report-backdrop")?.addEventListener("click", (e) => {
       if (e.target.id === "hs-report-backdrop") {
-        e.currentTarget.hidden = true;
+        closeReportModal();
       }
     });
 
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
         const backdrop = document.getElementById("hs-report-backdrop");
-        if (backdrop && !backdrop.hidden) backdrop.hidden = true;
+        if (backdrop && !backdrop.hidden) closeReportModal();
       }
     });
 
@@ -1040,11 +1105,13 @@
         document
           .querySelectorAll("#hs-rep-pillar-tabs .hs-rep-tab")
           .forEach((t) => t.classList.toggle("active", t === tab));
-        renderReportBody();
+        renderReportBody(true);
       });
     });
 
-    document.getElementById("hs-rep-search-param")?.addEventListener("input", renderReportBody);
+    document.getElementById("hs-rep-search-param")?.addEventListener("input", () => {
+      renderReportBody(false);
+    });
 
     document.getElementById("hs-btn-order-official-audit")?.addEventListener("click", () => {
       const { lat, lng } = lastInspectedLatLng;
