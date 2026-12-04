@@ -1,0 +1,40 @@
+{
+  "slug": "densitas-layanan-tanggap-darurat-damkar-polisi-keamanan-properti",
+  "title": "Peran Jangkauan Pos Damkar, Kepolisian, dan Tanggap Darurat terhadap Keamanan Aset",
+  "category": "Riset Lingkungan",
+  "pillar": "Pilar 1: Aman & Legal",
+  "date": "2026-11-24",
+  "readTime": "4 menit baca",
+  "author": "Tim Riset Geospasial HuniScope AI",
+  "coverImage": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+  "summary": "Waktu tanggap pos pemadam kebakaran dan jaringan keamanan publik sering luput diperiksa pembeli, padahal sangat krusial bagi perlindungan aset jangka panjang.",
+  "tags": ["Keamanan Wilayah", "Damkar", "Mitigasi Kebakaran", "Pilar 1"],
+  "sections": [
+    {
+      "heading": "Mengapa Waktu Tanggap Darurat Menentukan Tingkat Kerugian Aset?",
+      "paragraphs": [
+        "Dalam manajemen risiko properti, *golden time* penanganan kebakaran permukiman maupun keadaan darurat keamanan berada pada rentang **10 hingga 15 menit pertama**. Jika lokasi hunian berada di kawasan pengembangan baru yang jauh dari pos pemadam kebakaran atau polsek terdekat, risiko eskalasi kerusakan fisik meningkat signifikan.",
+        "Bagi pengembang kawasan komersial, gudang, maupun hunian padat, kedekatan dengan infrastruktur tanggap darurat juga menjadi salah satu pertimbangan dalam evaluasi kelayakan operasional dan perlindungan aset."
+      ]
+    },
+    {
+      "heading": "Parameter Keamanan Sosial dalam Pilar 1 HuniScope AI",
+      "paragraphs": [
+        "Modul 3 (Keamanan Sosial) memetakan distribusi spasial fasilitas keamanan publik dan tanggap darurat di sekitar titik koordinat:"
+      ],
+      "bullets": [
+        "**Densitas & Jangkauan Pos Pemadam Kebakaran:** Menilai kedekatan lokasi terhadap pos damkar aktif untuk menekan risiko kerugian kebakaran bangunan.",
+        "**Densitas Pos/Kantor Polisi:** Mengukur cakupan patroli dan kemudahan akses layanan pengamanan wilayah.",
+        "**Kedekatan Fasilitas Teritorial TNI:** Indikator dukungan stabilitas wilayah serta kesiapsiagaan bantuan tanggap darurat skala besar.",
+        "**Jarak Penyangga Fasilitas Khusus (Lapas):** Memastikan lokasi hunian keluarga berada pada jarak spasial yang nyaman dan kondusif."
+      ],
+      "quote": "Keamanan lingkungan bukan hanya soal pagar tinggi dan CCTV internal klaster, melainkan juga seberapa cepat jaringan layanan darurat kota dapat menjangkau gerbang perumahan Anda."
+    },
+    {
+      "heading": "Checklist Lapangan Tambahan untuk Akses Darurat",
+      "paragraphs": [
+        "Selain memeriksa skor **Densitas Pemadam Kebakaran** di panel Pilar 1, pastikan lebar jalan akses masuk menuju kavling minimal 6 meter tanpa portal permanen yang menghambat manuver armada pemadam maupun ambulans."
+      ]
+    }
+  ]
+}
