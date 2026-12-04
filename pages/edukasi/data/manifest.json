@@ -1,0 +1,12 @@
+{
+  "articles": [
+    {
+      "file": "./data/artikel-1.json",
+      "featured": true
+    },
+    {
+      "file": "./data/artikel-2.md",
+      "featured": false
+    }
+  ]
+}
