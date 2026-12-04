@@ -1,0 +1,40 @@
+{
+  "slug": "memahami-kerentanan-banjir-sebelum-beli-kavling",
+  "title": "Memahami Kerentanan Banjir & Drainase Mikro Sebelum Beli Kavling",
+  "category": "Riset Lingkungan",
+  "pillar": "Pilar 5: Mitigasi Bencana",
+  "date": "2026-12-04",
+  "readTime": "5 menit baca",
+  "author": "Tim Riset Geospasial HuniScope AI",
+  "coverImage": "",
+  "summary": "Cara membaca elevasi mikro, akumulasi aliran permukaan, dan riwayat genangan agar terhindar dari biaya mitigasi tak terduga setelah akad.",
+  "tags": ["Banjir", "Mitigasi Bencana", "Elevasi Mikro", "Due Diligence"],
+  "sections": [
+    {
+      "heading": "Mengapa Peta Rawan Banjir Skala Kecamatan Saja Tidak Cukup?",
+      "paragraphs": [
+        "Banyak calon pembeli rumah atau kavling hanya melihat status banjir berdasarkan nama kelurahan atau kecamatan. Padahal, genangan lokal sering kali dipicu oleh perbedaan elevasi mikro sebesar 30–60 cm dibandingkan badan jalan dan saluran drainase sekunder di sekitarnya.",
+        "Satu klaster perumahan yang terlihat bebas genangan di musim kemarau bisa berubah menjadi cekungan penampung limpasan air saat curah hujan ekstrem 5-harian (Rx5day) meningkat dan area resapan di hulu mulai tertutup beton."
+      ],
+      "quote": "Memeriksa kontur mikro dan arah aliran air permukaan sebelum membeli lahan jauh lebih murah daripada meninggikan lantai bangunan di kemudian hari."
+    },
+    {
+      "heading": "3 Parameter Kunci dalam Audit Risiko Banjir Tapak",
+      "paragraphs": [
+        "Pada sistem analisis HuniScope AI (Modul 2: Risiko Bencana), evaluasi kerentanan genangan menggabungkan data topografi resolusi tinggi dengan dinamika tutupan lahan sekitar:"
+      ],
+      "bullets": [
+        "**Elevasi & Kelerengan Mikro (DEM):** Mengidentifikasi apakah bidang tanah berada di punggungan alami atau cekungan lokal (*sink area*).",
+        "**Jarak Sempadan Sungai & Saluran:** Memastikan posisi bangunan aman dari luapan banjir kiriman maupun banjir bandang.",
+        "**Perubahan Tutupan Lahan (LULC):** Melihat seberapa cepat ruang hijau di radius 500 m – 2 km berubah menjadi perkerasan kedap air."
+      ]
+    },
+    {
+      "heading": "Langkah Praktis Sebelum Menandatangani PPJB",
+      "paragraphs": [
+        "Gunakan fitur WebGIS Inspeksi Lahan untuk memetakan skor kerentanan banjir, lalu verifikasi di lapangan dengan mengamati bekas garis air (*water mark*) pada pagar tetangga, elevasi got jalan, serta lebar saluran pembuangan utama."
+      ],
+      "callout": "Tips HuniScope: Jika skor kerentanan banjir tapak berada di bawah 40/100, pastikan Anda memasukkan estimasi biaya peninggian peil lantai, sumur resapan, atau pompa drainase ke dalam perhitungan harga wajar properti."
+    }
+  ]
+}
