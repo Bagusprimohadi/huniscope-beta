@@ -145,7 +145,7 @@ body {
   box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.3);
 }
 
-/* Tree Accordion Layer — FIX SCROLL & ANTI-HIMPIT */
+/* Tree Accordion Layer — Scrollable & Anti-Himpit */
 .hs-layer-tree {
   flex: 1 1 auto;
   min-height: 0;
@@ -385,7 +385,6 @@ body {
   transition: left 0.22s ease;
 }
 
-/* Saat sidebar tersembunyi, geser banner ke kanan tombol Daftar Layer */
 .hs-gis-workspace.sidebar-is-collapsed .hs-map-title-banner {
   left: 174px;
 }
@@ -583,7 +582,7 @@ body {
   text-shadow: 0 0 4px #ffffff;
 }
 
-/* Legenda Kiri Bawah */
+/* Legenda Kiri Bawah (Di sebelah kanan Zoom Control Leaflet) */
 .hs-gis-legend-card {
   position: absolute;
   bottom: 24px;
@@ -685,7 +684,7 @@ body {
 .hs-report-modal {
   background: #ffffff;
   width: 100%;
-  max-width: 1140px;
+  max-width: 1160px;
   height: 90vh;
   height: 90dvh;
   max-height: 900px;
@@ -796,14 +795,14 @@ body {
   cursor: pointer;
 }
 
-/* Strip Ringkasan Skor 5 Pilar + Valuasi */
+/* Strip Ringkasan Skor 5 Pilar + Valuasi (7 Kolom Lengkap) */
 .hs-rep-summary-strip {
   flex-shrink: 0;
   background: #f1f5f9;
   border-bottom: 1px solid #cbd5e1;
   padding: 10px 22px;
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(7, minmax(0, 1fr));
   gap: 8px;
 }
 
@@ -822,7 +821,7 @@ body {
 
 .hs-sum-kpi small {
   display: block;
-  font-size: 0.65rem;
+  font-size: 0.64rem;
   font-weight: 700;
   color: var(--hs-muted);
   margin-bottom: 2px;
@@ -832,7 +831,7 @@ body {
 }
 
 .hs-sum-kpi strong {
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   font-weight: 800;
   color: var(--hs-navy-dark);
 }
@@ -889,7 +888,7 @@ body {
   border-color: var(--hs-emerald);
 }
 
-/* Body Indikator & Definisi Makna Data — FIX SCROLL & ANTI-HIMPIT */
+/* Body Indikator & Definisi Makna Data — Scrollable & Anti-Himpit */
 .hs-rep-body {
   flex: 1 1 auto;
   min-height: 0;
@@ -966,6 +965,24 @@ body {
   flex-direction: column;
   gap: 7px;
   min-width: 0;
+}
+
+.hs-param-item.is-focused-layer {
+  background: #ecfdf5;
+  border: 1.5px solid #10b981;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.14);
+}
+
+.hs-focus-tag {
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 800;
+  background: #065f46;
+  color: #6ee7b7;
+  padding: 2px 7px;
+  border-radius: 5px;
+  vertical-align: middle;
+  margin-right: 4px;
 }
 
 .hs-param-top {
@@ -1083,7 +1100,7 @@ body {
   }
 
   .hs-rep-summary-strip {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 
