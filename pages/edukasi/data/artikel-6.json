@@ -1,0 +1,40 @@
+{
+  "slug": "deteksi-intrusi-air-laut-dan-potensi-akuifer-air-tanah",
+  "title": "Waspada Intrusi Air Laut dan Kontaminasi Akuifer Dangkal Sebelum Ngebor Sumur",
+  "category": "Riset Lingkungan",
+  "pillar": "Pilar 2: Sehat & Nyaman",
+  "date": "2026-11-20",
+  "readTime": "5 menit baca",
+  "author": "Tim Hidrologi & Spasial HuniScope AI",
+  "coverImage": "https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=1200&q=80",
+  "summary": "Panduan memahami kondisi hidrogeologi bawah tanah agar tidak terjebak air sumur payau, berbau besi, atau kering saat musim kemarau panjang.",
+  "tags": ["Air Bersih", "Akuifer", "Intrusi Air Laut", "Hidrogeologi"],
+  "sections": [
+    {
+      "heading": "Masalah Air Tanah yang Sering Baru Terasa Setelah Rumah Ditempati",
+      "paragraphs": [
+        "Di banyak kawasan perkotaan pesisir maupun dataran aluvial padat, pembeli rumah sering kali baru menyadari kualitas air tanah bermasalah setelah beberapa bulan menempati hunian—mulai dari air terasa payau akibat **intrusi air laut**, keruh berbau logam, hingga debit sumur menyusut drastis di puncak musim kemarau.",
+        "Biaya pemasangan sistem filtrasi Reverse Osmosis (RO) skala rumah tangga atau pengeboran sumur dalam (*deep well*) di atas 80 meter bisa mencapai puluhan juta rupiah."
+      ],
+      "quote": "Ketersediaan dan kemurnian sumber air tawar adalah kebutuhan utilitas paling fundamental yang menentukan biaya hidup bulanan sebuah hunian."
+    },
+    {
+      "heading": "3 Indikator Hidrogeologi di Modul Kualitas Air Bersih",
+      "paragraphs": [
+        "HuniScope AI menggabungkan pemodelan elevasi, jarak garis pantai, formasi geologi pembawa air, dan kepadatan permukiman ke dalam 3 indikator utama:"
+      ],
+      "bullets": [
+        "**Indeks Bebas Intrusi Air Laut:** Memetakan batas zona transisi air tawar–air asin berdasarkan elevasi muka tanah dan jarak dari pesisir.",
+        "**Indeks Potensi Air Tanah Akuifer:** Mengestimasi ketebalan dan produktivitas lapisan batuan pembawa air (akuifer) agar pasokan air tetap stabil sepanjang tahun.",
+        "**Indeks Potensi Kontaminasi:** Mengevaluasi kerentanan akuifer dangkal terhadap rembesan septik tank kawasan padat maupun limbah industri sekitar."
+      ]
+    },
+    {
+      "heading": "Sinergi Air Tanah dan Jaringan Perpipaan Kota",
+      "paragraphs": [
+        "Apabila titik lokasi incaran Anda memiliki skor rendah pada **Indeks Bebas Intrusi Air Laut**, pastikan kawasan tersebut sudah terlayani jaringan perpipaan air bersih kota (**Indikator 04C: Utilitas Air Bersih** di Pilar 3) sebagai sumber air utama."
+      ],
+      "callout": "Tips Verifikasi: Saat survei fisik ke lokasi, mintalah izin melihat air keran dari sumber sumur warga terdekat di dalam wadah bening dan periksa apakah terdapat kerak putih/karat pada keran logam."
+    }
+  ]
+}
