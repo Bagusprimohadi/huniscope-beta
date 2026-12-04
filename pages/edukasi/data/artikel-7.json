@@ -1,0 +1,41 @@
+{
+  "slug": "audit-kelerengan-dem-sesar-gempa-dan-likuifaksi-konstruksi",
+  "title": "Audit Kelerengan Tanah, Zona Gempa, dan Potensi Likuifaksi untuk Efisiensi Konstruksi",
+  "category": "News & Analisis",
+  "pillar": "Pilar 5: Mitigasi Bencana",
+  "date": "2026-11-16",
+  "readTime": "6 menit baca",
+  "author": "Tim Geoteknik & Spasial HuniScope AI",
+  "coverImage": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
+  "summary": "Perbedaan kontur lereng dan jenis lapisan tanah bawah permukaan dapat membengkakkan biaya struktur pondasi hingga 35% jika tidak dipetakan sejak awal.",
+  "tags": ["Kelerengan", "Gempa Bumi", "Likuifaksi", "Konstruksi"],
+  "sections": [
+    {
+      "heading": "Mengapa Kontur Topografi & Daya Dukung Tanah Menentukan RAB Bangunan?",
+      "paragraphs": [
+        "Dua kavling dengan luas tanah yang sama di kawasan perbukitan atau pinggiran lembah bisa memiliki kebutuhan Rencana Anggaran Biaya (RAB) struktur yang sangat berbeda. Lahan dengan kelerengan curam membutuhkan pekerjaan *cut and fill*, dinding penahan tanah (*retaining wall*), dan sistem drainase lereng yang kompleks.",
+        "Di sisi lain, lahan datar di sekitar dataran banjir purba atau endapan pasir jenuh air perlu diperiksa terhadap risiko **likuifaksi**—hilangnya kekuatan daya dukung tanah saat terjadi guncangan gempa kuat."
+      ]
+    },
+    {
+      "heading": "Indikator Geoteknik & Kebencanaan Geologi di HuniScope AI",
+      "paragraphs": [
+        "Untuk membantu pembeli lahan dan pengembang melakukan penyaringan awal (*preliminary screening*), HuniScope menyediakan analisis berlapis:"
+      ],
+      "bullets": [
+        "**Indeks Kenyamanan Kelerengan (DEM):** Mengklasifikasikan kemiringan lereng tapak untuk menilai kemudahan konstruksi dan potensi erosi permukaan.",
+        "**Kerentanan Longsor:** Memadukan sudut lereng, jenis batuan pelapukan, dan intensitas curah hujan pemicu gerakan tanah.",
+        "**Kerentanan Gempa:** Mengukur posisi tapak terhadap jalur sesar aktif serta tingkat percepatan guncangan batuan dasar (PGA).",
+        "**Kerentanan Likuifaksi:** Mengidentifikasi lapisan sedimen jenuh air yang memerlukan rekayasa pondasi dalam (seperti tiang pancang atau *bored pile*)."
+      ],
+      "quote": "Data geospasial memandu kita memilih lokasi terbaik dan menentukan kebutuhan uji tanah lanjutan (seperti sondir atau boring test) secara tepat sasaran."
+    },
+    {
+      "heading": "Langkah Lanjutan Setelah Skrining WebGIS",
+      "paragraphs": [
+        "Jika hasil simulasi WebGIS menunjukkan skor rendah pada indikator **Kelerengan**, **Longsor**, atau **Likuifaksi**, gunakan temuan tersebut sebagai dasar untuk melakukan pengujian geoteknik titik (*soil investigation*) sebelum memulai desain struktur."
+      ],
+      "callout": "Ingat: Skrining spasial membantu Anda menyaring 80% lokasi berisiko tinggi sejak tahap pemilihan lahan, sehingga anggaran uji laboratorium tanah hanya difokuskan pada kandidat terbaik."
+    }
+  ]
+}
