@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inspeksi Lahan &amp; WebGIS Tipe B — HuniScope AI (huniscope.id)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="../../shared/css/shared-layout.css" />
+  <link rel="stylesheet" href="./webgis.css" />
+</head>
+<body>
+
+  <!-- GLOBAL HEADER -->
+  <div id="hs-global-header"></div>
+
+  <!-- ======================================================================
+       FULL-SCREEN WEBGIS TYPE B WORKSPACE
+       ====================================================================== -->
+  <main class="hs-gis-workspace" id="hs-gis-workspace">
+    <!-- ====================================================================
+         PANEL KIRI: LAYER SWITCHER & KATALOG 5 PILAR (51 PARAMETER SPASIAL)
+         ==================================================================== -->
+    <aside class="hs-gis-sidebar" id="hs-gis-sidebar" aria-label="Kontrol Layer Geospasial">
+      <div class="hs-sidebar-top">
+        <div class="hs-sidebar-badge-row">
+          <span class="hs-gis-badge">🛰️ WEBGIS TIPE B &bull; FULL INSPECTOR</span>
+          <button type="button" id="hs-btn-collapse-sidebar" class="hs-icon-btn" title="Sembunyikan/Tampilkan Panel Layer">
+            ◀
+          </button>
+        </div>
+        <h1>Katalog Parameter Spasial</h1>
+        <p>Pilih layer untuk memperbarui judul peta, lalu <strong>klik titik lokasi mana pun pada peta</strong> untuk mengekstrak profil lengkap 51 parameter.</p>
+
+        <!-- Pencarian Cepat Layer -->
+        <div class="hs-layer-search-box">
+          <input
+            type="text"
+            id="hs-layer-search-input"
+            placeholder="🔍 Cari layer (misal: Banjir, NO2, Kelerengan, LULC)..."
+            autocomplete="off"
+          />
+        </div>
+      </div>
+
+      <!-- Daftar Hierarki 5 Pilar -> Modul -> Layer -->
+      <div class="hs-layer-tree" id="hs-layer-tree">
+        <!-- Diisi dinamis oleh webgis.js -->
+      </div>
+
+      <!-- Footer Panel Kiri: Pintasan Lokasi & Cetak -->
+      <div class="hs-sidebar-footer">
+        <button type="button" id="hs-btn-inspect-center" class="hs-btn-inspect-now">
+          🎯 Ekstrak Data Titik Tengah Peta
+        </button>
+        <button type="button" id="hs-btn-print-map" class="hs-btn-print-gis">
+          🖨️ Cetak Peta &amp; Laporan
+        </button>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         KANVAS PETA UTAMA (OSM BASEMAP + JUDUL DINAMIS + AKSESORIS GIS)
+         ==================================================================== -->
+    <section class="hs-gis-map-stage">
+      <!-- Tombol Buka Panel Kiri saat tersembunyi -->
+      <button type="button" id="hs-btn-expand-sidebar" class="hs-expand-sidebar-btn" hidden>
+        ☰ Daftar Layer (51)
+      </button>
+
+      <!-- Header Mengambang: Judul Peta Dinamis + Teks Konsolidasi Wajib -->
+      <div class="hs-map-title-banner" id="hs-map-title-banner">
+        <div class="hs-banner-top-row">
+          <span class="hs-active-pillar-pill" id="hs-active-pillar-pill">Pilar 5: Mitigasi Bencana &bull; 2. Risiko Bencana</span>
+          <span class="hs-sim-mode-pill">MODE SIMULASI INTERAKTIF AKTIF</span>
+        </div>
+        <h2 id="hs-dynamic-map-title">Peta Analisis: Kerentanan Banjir</h2>
+        <p class="hs-consolidation-notice">
+          Data Nasional Geospasial Huniscope AI sedang dalam tahap konsolidasi, Namun Sistem kerja Huniscope Inspector tetap dapat digunakan dengan cara klik lokasi/lahan properti anda dimanapun anda inginkan untuk melihat Visualisasi Profil Data Geospasial Properti Huniscope
+        </p>
+      </div>
+
+      <!-- Toolbar Kanan Atas: Jump Lokasi, Input Koordinat & Alat Ukur -->
+      <div class="hs-gis-top-tools">
+        <div class="hs-tool-card">
+          <label for="hs-jump-preset">📍 Lompat Kawasan:</label>
+          <select id="hs-jump-preset" class="hs-gis-select">
+            <option value="-6.2255,106.8085,14">DKI Jakarta — SCBD / Sudirman (Pilot)</option>
+            <option value="-6.2297,106.8562,14">DKI Jakarta — Tebet / Jakarta Selatan</option>
+            <option value="-6.1618,106.9052,14">DKI Jakarta — Kelapa Gading / Jakut</option>
+            <option value="-6.1432,106.7351,14">DKI Jakarta — Puri Indah / Jakbar</option>
+            <option value="-5.1489,119.4482,13">Makassar — Panakkukang (Sulawesi Selatan)</option>
+            <option value="-5.2035,119.4712,13">Gowa — Somba Opu (Sulawesi Selatan)</option>
+          </select>
+        </div>
+
+        <form id="hs-coord-jump-form" class="hs-tool-card hs-coord-form">
+          <input
+            type="text"
+            id="hs-coord-input"
+            placeholder="Lat, Lng (misal: -6.225, 106.808)"
+            aria-label="Masukkan koordinat latitude dan longitude"
+          />
+          <button type="submit" title="Terbang & Inspeksi Koordinat">Inspeksi</button>
+        </form>
+
+        <div class="hs-tool-btn-group">
+          <button type="button" id="hs-tool-measure" class="hs-tool-btn" title="Ukur Jarak di Peta (Klik 2 titik atau lebih)">
+            📏 Ukur Jarak
+          </button>
+          <button type="button" id="hs-tool-h3" class="hs-tool-btn active" title="Tampilkan Zona Sel Heksagon H3 saat klik lokasi">
+            ⬡ Grid H3: ON
+          </button>
+          <button type="button" id="hs-tool-clear" class="hs-tool-btn" title="Bersihkan Pin & Pengukuran">
+            🧹 Bersihkan
+          </button>
+        </div>
+      </div>
+
+      <!-- Crosshair Tengah Peta -->
+      <div class="hs-map-crosshair" aria-hidden="true">+</div>
+
+      <!-- Kanvas Peta Leaflet (OSM Polos) -->
+      <div id="hs-inspector-map"></div>
+
+      <!-- Legenda Skala Skor 0–100 (Kiri Bawah) -->
+      <div class="hs-gis-legend-card">
+        <div class="hs-legend-header">
+          <strong>Legenda Indeks Spasial (0–100)</strong>
+          <span id="hs-legend-layer-short">Kerentanan Banjir</span>
+        </div>
+        <div class="hs-legend-gradient"></div>
+        <div class="hs-legend-labels">
+          <span>0 (Rendah / Kritis)</span>
+          <span>50 (Moderat)</span>
+          <span>100 (Optimal / Tinggi)</span>
+        </div>
+        <div class="hs-legend-tip">
+          💡 <strong>Klik kiri di titik mana saja</strong> pada peta OSM untuk memunculkan jendela hasil analisis 51 parameter.
+        </div>
+      </div>
+
+      <!-- Telemetry Status Bar (Kanan Bawah) -->
+      <div class="hs-gis-telemetry-bar">
+        <span id="hs-tele-coords">Lat: -6.22550 &bull; Lng: 106.80850</span>
+        <span class="hs-tele-sep">|</span>
+        <span id="hs-tele-h3">H3 Cell: 898c104b3abffff</span>
+        <span class="hs-tele-sep">|</span>
+        <span id="hs-tele-measure">Jarak Ukur: 0 m</span>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       POP-UP JENDELA ANALISA DATA DUMMY PROFIL LENGKAP & MAKNA DATA
+       ====================================================================== -->
+  <div class="hs-report-backdrop" id="hs-report-backdrop" hidden>
+    <div class="hs-report-modal" role="dialog" aria-modal="true" aria-labelledby="hs-rep-title">
+      <!-- Header Modal -->
+      <div class="hs-rep-header">
+        <div>
+          <div class="hs-rep-badges">
+            <span class="hs-rep-badge-main">🛰️ VISUALISASI PROFIL DATA GEOSPASIAL HUNISCOPE</span>
+            <span class="hs-rep-badge-sim">SIMULASI INTERAKTIF (0–100)</span>
+          </div>
+          <h3 id="hs-rep-title">Hasil Inspeksi Spasial &amp; Valuasi Lahan</h3>
+          <p class="hs-rep-sub" id="hs-rep-coord-label">
+            Koordinat: -6.22550, 106.80850 &bull; Sel Heksagon H3: 898c104b3abffff
+          </p>
+        </div>
+
+        <div class="hs-rep-header-actions">
+          <button type="button" id="hs-btn-reroll-sim" class="hs-btn-reroll" title="Acak ulang simulasi nilai 0-100">
+            🎲 Acak Ulang Simulasi
+          </button>
+          <button type="button" id="hs-btn-print-report" class="hs-btn-rep-print">
+            🖨️ Cetak / Simpan PDF
+          </button>
+          <button type="button" id="hs-btn-close-report" class="hs-btn-rep-close" aria-label="Tutup Jendela Analisis">
+            &times;
+          </button>
+        </div>
+      </div>
+
+      <!-- Ringkasan Skor Utama & Proyeksi Valuasi 2030-2100 -->
+      <div class="hs-rep-summary-strip" id="hs-rep-summary-strip">
+        <!-- Diisi dinamis oleh webgis.js -->
+      </div>
+
+      <!-- Filter Tab per Pilar di dalam Jendela Analisa -->
+      <div class="hs-rep-tabs-bar">
+        <div class="hs-rep-pillar-tabs" id="hs-rep-pillar-tabs">
+          <button type="button" class="hs-rep-tab active" data-rpillar="all">Semua Pilar (51 Indikator)</button>
+          <button type="button" class="hs-rep-tab" data-rpillar="pilar1">🛡️ Pilar 1: Aman &amp; Legal</button>
+          <button type="button" class="hs-rep-tab" data-rpillar="pilar2">🌿 Pilar 2: Sehat &amp; Nyaman</button>
+          <button type="button" class="hs-rep-tab" data-rpillar="pilar3">🚉 Pilar 3: Konektivitas</button>
+          <button type="button" class="hs-rep-tab" data-rpillar="pilar4">📈 Pilar 4: Cerdas Investasi</button>
+          <button type="button" class="hs-rep-tab" data-rpillar="pilar5">🌋 Pilar 5: Mitigasi Bencana</button>
+        </div>
+
+        <input
+          type="text"
+          id="hs-rep-search-param"
+          class="hs-rep-search"
+          placeholder="🔎 Filter indikator / makna data..."
+        />
+      </div>
+
+      <!-- Konten Daftar Indikator + Skor 0-100 + Definisi & Makna Data -->
+      <div class="hs-rep-body" id="hs-rep-body">
+        <!-- Diisi dinamis oleh webgis.js -->
+      </div>
+
+      <!-- Footer Modal: CTA Konsultasi & Pemesanan Laporan Resmi -->
+      <div class="hs-rep-footer">
+        <div class="hs-rep-disclaimer">
+          ℹ️ <strong>Catatan Mode Konsolidasi:</strong> Nilai numerik <code>0–100</code> di atas merupakan simulasi dinamis untuk mendemonstrasikan struktur analisis 5 Pilar &amp; 11 Modul HuniScope AI. Untuk audit sertifikat PDF resmi berbasis raster lokal, hubungi tim spasial kami.
+        </div>
+        <div class="hs-rep-footer-btns">
+          <button type="button" id="hs-btn-order-official-audit" class="hs-btn-wa-audit">
+            💬 Ajukan Audit Resmi Titik Ini via WhatsApp &rarr;
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="../../shared/js/config.js"></script>
+  <script src="../../shared/js/auth-guard.js"></script>
+  <script src="../../shared/js/header.js"></script>
+  <script src="./webgis.js"></script>
+</body>
+</html>
