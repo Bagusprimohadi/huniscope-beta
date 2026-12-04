@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edukasi Properti &amp; Riset Lingkungan — HuniScope AI (huniscope.id)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../shared/css/shared-layout.css" />
+  <link rel="stylesheet" href="./edukasi.css" />
+</head>
+<body>
+
+  <!-- GLOBAL HEADER -->
+  <div id="hs-global-header"></div>
+
+  <!-- Reading Progress Bar (aktif saat mode baca artikel) -->
+  <div class="hs-read-progress-track" id="hs-read-progress-track" hidden>
+    <div class="hs-read-progress-bar" id="hs-read-progress-bar"></div>
+  </div>
+
+  <main class="hs-edu-main">
+    <!-- ====================================================================
+         VIEW 1: KATALOG NEWS & RISET LINGKUNGAN
+         ==================================================================== -->
+    <div id="hs-edu-catalog-view">
+      <!-- Hero Editorial -->
+      <section class="hs-edu-hero">
+        <div class="hs-edu-container">
+          <div class="hs-edu-hero-inner">
+            <span class="hs-edu-eyebrow">📰 NEWS &amp; RISET LINGKUNGAN &bull; HUNISCOPE AI</span>
+            <h1>Edukasi Properti Berbasis Data Geospasial</h1>
+            <p class="hs-edu-hero-sub">
+              Kupas tuntas risiko bencana, kualitas lingkungan mikro, konektivitas kawasan, hingga proyeksi valuasi lahan 2030–2100 sebelum Anda membeli atau mengembangkan properti.
+            </p>
+
+            <div class="hs-edu-search-row">
+              <div class="hs-edu-search-wrap">
+                <input
+                  type="search"
+                  id="hs-edu-search-input"
+                  placeholder="🔍 Cari topik riset (misal: banjir, valuasi, LULC, udara, drainase)..."
+                  aria-label="Cari artikel edukasi properti"
+                  autocomplete="off"
+                />
+              </div>
+              <div class="hs-edu-hero-stats" id="hs-edu-hero-stats">
+                <span>Memuat arsip riset...</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Filter Bar -->
+      <section class="hs-edu-toolbar-section">
+        <div class="hs-edu-container">
+          <div class="hs-edu-toolbar">
+            <div class="hs-edu-cat-tabs" id="hs-edu-cat-tabs" role="tablist" aria-label="Filter kategori artikel">
+              <button type="button" class="hs-edu-cat-btn active" data-category="all">Semua Topik</button>
+              <!-- Kategori tambahan diisi dinamis dari artikel yang termuat -->
+            </div>
+
+            <div class="hs-edu-toolbar-right">
+              <select id="hs-edu-pillar-filter" class="hs-edu-select" aria-label="Filter berdasarkan Pilar HuniScope">
+                <option value="all">Semua 5 Pilar HuniScope</option>
+                <option value="Pilar 1">🛡️ Pilar 1: Aman &amp; Legal</option>
+                <option value="Pilar 2">🌿 Pilar 2: Sehat &amp; Nyaman</option>
+                <option value="Pilar 3">🚉 Pilar 3: Konektivitas</option>
+                <option value="Pilar 4">📈 Pilar 4: Cerdas Investasi</option>
+                <option value="Pilar 5">🌋 Pilar 5: Mitigasi Bencana</option>
+              </select>
+
+              <select id="hs-edu-sort-select" class="hs-edu-select" aria-label="Urutkan artikel">
+                <option value="newest">Terbaru</option>
+                <option value="oldest">Terlama</option>
+                <option value="title">Judul (A–Z)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Konten Katalog: Headline Featured + Grid Artikel -->
+      <section class="hs-edu-feed-section">
+        <div class="hs-edu-container">
+          <!-- Status Loading / Error -->
+          <div id="hs-edu-status-box" class="hs-edu-status-box" hidden></div>
+
+          <!-- Artikel Sorotan Utama (Headline) -->
+          <div id="hs-edu-featured-slot"></div>
+
+          <!-- Grid Artikel Lainnya -->
+          <div class="hs-edu-section-head" id="hs-edu-grid-head" hidden>
+            <h2>Arsip Artikel &amp; Kajian Terbaru</h2>
+            <span id="hs-edu-result-count"></span>
+          </div>
+
+          <div class="hs-edu-grid" id="hs-edu-grid">
+            <!-- Kartu artikel dirender dinamis oleh edukasi.js -->
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ====================================================================
+         VIEW 2: READER VIEW (HALAMAN BACA ARTIKEL LENGKAP)
+         ==================================================================== -->
+    <div id="hs-edu-reader-view" hidden>
+      <div class="hs-edu-container">
+        <!-- Bar Navigasi Atas Reader -->
+        <div class="hs-reader-topbar">
+          <button type="button" id="hs-btn-back-catalog" class="hs-reader-back-btn">
+            &larr; Kembali ke Katalog Edukasi
+          </button>
+
+          <div class="hs-reader-actions">
+            <button type="button" id="hs-btn-copy-link" class="hs-reader-action-btn">
+              🔗 Salin Tautan
+            </button>
+            <button type="button" id="hs-btn-print-article" class="hs-reader-action-btn">
+              🖨️ Cetak / PDF
+            </button>
+          </div>
+        </div>
+
+        <!-- Layout 2 Kolom: Konten Artikel + Sidebar Daftar Isi & CTA -->
+        <div class="hs-reader-layout">
+          <article class="hs-reader-article" id="hs-reader-article">
+            <!-- Diisi dinamis oleh edukasi.js -->
+          </article>
+
+          <aside class="hs-reader-aside">
+            <div class="hs-aside-card" id="hs-reader-toc-card" hidden>
+              <h3>📑 Daftar Isi</h3>
+              <nav class="hs-toc-list" id="hs-reader-toc" aria-label="Daftar isi artikel"></nav>
+            </div>
+
+            <div class="hs-aside-card hs-aside-cta">
+              <span class="hs-aside-badge">🛰️ WEBGIS INSPECTOR</span>
+              <h3>Cek Profil Spasial Lahan Anda</h3>
+              <p>
+                Uji langsung 51 parameter risiko bencana, kualitas udara, konektivitas, dan valuasi lahan di titik lokasi pilihan Anda.
+              </p>
+              <a href="../inspeksi-lahan/index.html" class="hs-aside-btn-primary">
+                🗺️ Buka Peta Inspeksi Lahan &rarr;
+              </a>
+              <button type="button" id="hs-btn-edu-wa" class="hs-aside-btn-wa">
+                💬 Konsultasi Riset via WhatsApp
+              </button>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Artikel Terkait -->
+        <section class="hs-related-section" id="hs-related-section" hidden>
+          <div class="hs-edu-section-head">
+            <h2>Bacaan &amp; Riset Terkait</h2>
+          </div>
+          <div class="hs-edu-grid" id="hs-related-grid"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <script src="../../shared/js/config.js"></script>
+  <script src="../../shared/js/auth-guard.js"></script>
+  <script src="../../shared/js/header.js"></script>
+  <script src="./edukasi.js"></script>
+</body>
+</html>
