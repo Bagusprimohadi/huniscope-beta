@@ -5,7 +5,27 @@
       "featured": true
     },
     {
-      "file": "./data/artikel-2.md",
+      "file": "./data/artikel-2.json",
+      "featured": false
+    },
+    {
+      "file": "./data/artikel-3.json",
+      "featured": false
+    },
+    {
+      "file": "./data/artikel-4.json",
+      "featured": false
+    },
+    {
+      "file": "./data/artikel-5.json",
+      "featured": false
+    },
+    {
+      "file": "./data/artikel-6.json",
+      "featured": false
+    },
+    {
+      "file": "./data/artikel-7.json",
       "featured": false
     }
   ]
