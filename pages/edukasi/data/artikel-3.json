@@ -1,0 +1,41 @@
+{
+  "slug": "kualitas-udara-no2-aerosol-dan-urban-heat-island-properti",
+  "title": "Membaca Kualitas Udara (NO2 & Aerosol) serta Efek Pulau Panas Sebelum Membeli Rumah",
+  "category": "Riset Lingkungan",
+  "pillar": "Pilar 2: Sehat & Nyaman",
+  "date": "2026-12-01",
+  "readTime": "5 menit baca",
+  "author": "Tim Riset Lingkungan HuniScope AI",
+  "coverImage": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1200&q=80",
+  "summary": "Mengapa dua klaster perumahan yang hanya berjarak 2 kilometer bisa memiliki suhu udara dan paparan polutan kendaraan yang jauh berbeda?",
+  "tags": ["Kualitas Udara", "Sentinel-5P", "Urban Heat Island", "Ruang Hijau"],
+  "sections": [
+    {
+      "heading": "Polusi Udara Mikro dan Suhu Panas yang Tersembunyi di Balik Brosur",
+      "paragraphs": [
+        "Saat survei lokasi pada pagi hari atau akhir pekan, lingkungan perumahan sering terasa sejuk dan lengang. Namun pada jam sibuk hari kerja, koridor jalan arteri atau kawasan logistik di sekitar tapak dapat meningkatkan konsentrasi gas **Nitrogen Dioksida (NO2)**, **Karbon Monoksida (CO)**, serta partikulat halus (**Aerosol**).",
+        "Selain kualitas udara, kepadatan atap beton tanpa koridor vegetasi memicu fenomena **Urban Heat Island (UHI)**—kondisi ketika suhu lingkungan mikro terasa 2°C hingga 4°C lebih panas dibandingkan kawasan yang memiliki konektivitas ruang hijau yang utuh."
+      ],
+      "quote": "Kenyamanan termal dan kebersihan udara harian berdampak langsung pada kesehatan pernapasan keluarga sekaligus beban tagihan listrik pendingin ruangan (AC) sepanjang tahun."
+    },
+    {
+      "heading": "4 Indikator Satelit yang Dianalisis di Modul Kualitas Udara & Mikro-Iklim",
+      "paragraphs": [
+        "Dalam evaluasi Pilar 2 HuniScope AI, kualitas atmosfer dan kenyamanan termal tapak dipetakan melalui kombinasi citra penginderaan jauh multi-sensor:"
+      ],
+      "bullets": [
+        "**Indeks Kebersihan NO2 & CO (Sentinel-5P):** Mendeteksi akumulasi emisi gas buang kendaraan bermotor di sekitar koridor jalan utama.",
+        "**Indeks Kebersihan Aerosol & Debu:** Mengukur kejernihan udara dari partikulat melayang yang bersumber dari lalu lintas padat maupun aktivitas konstruksi terbuka.",
+        "**Apparent Heat Index (Kenyamanan Termal):** Menggabungkan suhu permukaan dan kelembapan relatif untuk menilai tingkat gerah pada siang hingga malam hari.",
+        "**Green Space Patchiness (Keterhubungan Ruang Hijau):** Mengukur seberapa utuh tutupan vegetasi di sekitar lokasi sebagai penyaring polutan dan penurun suhu alami."
+      ]
+    },
+    {
+      "heading": "Cara Memanfaatkan Skor Pilar 2 Saat Membandingkan Dua Pilihan Hunian",
+      "paragraphs": [
+        "Bandingkan skor **Indeks Kenyamanan Termal** dan **Kebersihan NO2** antar titik koordinat di WebGIS Inspector. Jika Anda memilih hunian dekat jalan raya demi aksesibilitas, pastikan tapak memiliki *buffer* pepohonan atau orientasi fasad yang tidak langsung menghadap sumber emisi utama."
+      ],
+      "callout": "Catatan Teknis: Tapak dengan skor Keterhubungan Ruang Hijau di atas 70/100 umumnya memiliki sirkulasi angin malam yang lebih sejuk dan daya serap air hujan permukaan yang lebih baik."
+    }
+  ]
+}
