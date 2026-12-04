@@ -27,7 +27,13 @@
       <div class="hs-sidebar-top">
         <div class="hs-sidebar-badge-row">
           <span class="hs-gis-badge">🛰️ WEBGIS TIPE B &bull; FULL INSPECTOR</span>
-          <button type="button" id="hs-btn-collapse-sidebar" class="hs-icon-btn" title="Sembunyikan/Tampilkan Panel Layer">
+          <button
+            type="button"
+            id="hs-btn-collapse-sidebar"
+            class="hs-icon-btn"
+            aria-controls="hs-gis-sidebar"
+            title="Sembunyikan Panel Layer"
+          >
             ◀
           </button>
         </div>
@@ -40,6 +46,7 @@
             type="text"
             id="hs-layer-search-input"
             placeholder="🔍 Cari layer (misal: Banjir, NO2, Kelerengan, LULC)..."
+            aria-label="Cari layer parameter spasial"
             autocomplete="off"
           />
         </div>
@@ -66,7 +73,13 @@
          ==================================================================== -->
     <section class="hs-gis-map-stage">
       <!-- Tombol Buka Panel Kiri saat tersembunyi -->
-      <button type="button" id="hs-btn-expand-sidebar" class="hs-expand-sidebar-btn" hidden>
+      <button
+        type="button"
+        id="hs-btn-expand-sidebar"
+        class="hs-expand-sidebar-btn"
+        aria-controls="hs-gis-sidebar"
+        hidden
+      >
         ☰ Daftar Layer (51)
       </button>
 
@@ -74,9 +87,17 @@
       <div class="hs-map-title-banner" id="hs-map-title-banner">
         <div class="hs-banner-top-row">
           <span class="hs-active-pillar-pill" id="hs-active-pillar-pill">Pilar 5: Mitigasi Bencana &bull; 2. Risiko Bencana</span>
-          <span class="hs-sim-mode-pill">MODE SIMULASI INTERAKTIF AKTIF</span>
+          <div class="hs-banner-right-pills">
+            <span class="hs-sim-mode-pill">MODE SIMULASI INTERAKTIF AKTIF</span>
+            <button type="button" id="hs-btn-reopen-report" class="hs-btn-last-report" hidden>
+              📋 Buka Hasil Terakhir
+            </button>
+            <button type="button" id="hs-btn-toggle-banner" class="hs-btn-toggle-banner" title="Ringkas/Tampilkan Keterangan">
+              Ringkas
+            </button>
+          </div>
         </div>
-        <h2 id="hs-dynamic-map-title">Peta Analisis: Kerentanan Banjir</h2>
+        <h2 id="hs-dynamic-map-title" aria-live="polite">Peta Analisis: Kerentanan Banjir</h2>
         <p class="hs-consolidation-notice">
           Data Nasional Geospasial Huniscope AI sedang dalam tahap konsolidasi, Namun Sistem kerja Huniscope Inspector tetap dapat digunakan dengan cara klik lokasi/lahan properti anda dimanapun anda inginkan untuk melihat Visualisasi Profil Data Geospasial Properti Huniscope
         </p>
@@ -103,7 +124,7 @@
             placeholder="Lat, Lng (misal: -6.225, 106.808)"
             aria-label="Masukkan koordinat latitude dan longitude"
           />
-          <button type="submit" title="Terbang & Inspeksi Koordinat">Inspeksi</button>
+          <button type="submit" title="Terbang &amp; Inspeksi Koordinat">Inspeksi</button>
         </form>
 
         <div class="hs-tool-btn-group">
@@ -113,7 +134,7 @@
           <button type="button" id="hs-tool-h3" class="hs-tool-btn active" title="Tampilkan Zona Sel Heksagon H3 saat klik lokasi">
             ⬡ Grid H3: ON
           </button>
-          <button type="button" id="hs-tool-clear" class="hs-tool-btn" title="Bersihkan Pin & Pengukuran">
+          <button type="button" id="hs-tool-clear" class="hs-tool-btn" title="Bersihkan Pin &amp; Pengukuran">
             🧹 Bersihkan
           </button>
         </div>
@@ -123,7 +144,7 @@
       <div class="hs-map-crosshair" aria-hidden="true">+</div>
 
       <!-- Kanvas Peta Leaflet (OSM Polos) -->
-      <div id="hs-inspector-map"></div>
+      <div id="hs-inspector-map" role="application" aria-label="Peta Interaktif Inspeksi Lahan HuniScope"></div>
 
       <!-- Legenda Skala Skor 0–100 (Kiri Bawah) -->
       <div class="hs-gis-legend-card">
@@ -205,6 +226,7 @@
           id="hs-rep-search-param"
           class="hs-rep-search"
           placeholder="🔎 Filter indikator / makna data..."
+          aria-label="Filter indikator atau makna data"
         />
       </div>
 
